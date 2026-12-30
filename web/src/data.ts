@@ -20,6 +20,8 @@ export interface License {
   defaultPermissions?: Permissions
   zh: Description
   en: Description
+  /** Friendly display alias; the GMPL code and ID remain canonical. */
+  displayName?: { zh: string; en: string }
   permissionNames: Record<Right, string>
   prerequisites: { H: { anyOf: string[] }; F: { allOf: string[]; anyOf: string[] } }
   explicitGrantOnly?: 'YES'

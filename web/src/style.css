@@ -108,6 +108,7 @@ header { position: sticky; inset-block-start: 0; z-index: 10; background: var(--
 .section-name h2 { font-size: 26px; line-height: 1.4; font-weight: 680 }
 .count { color: var(--muted); background: var(--soft); min-width: 32px; padding-inline: 7px; height: 25px; font-size: 14px; font-weight: 600; border-radius: 6px; font-variant-numeric: tabular-nums }
 .required { font-size: 14px; color: var(--muted); margin: 7px 0 21px }
+.license-alias-note { font-size: 13px; color: var(--muted); margin: -13px 0 21px }
 .tools { gap: 24px }
 .legend { gap: 18px; color: var(--muted); font-size: 14px }
 .legend > span { gap: 6px }
@@ -144,13 +145,15 @@ table { border-collapse: separate; border-spacing: 0; width: 100% }
 .matrix tbody tr > * { height: 54px; border-top: 1px solid var(--line) }
 .matrix tbody tr { cursor: pointer }
 .matrix tbody tr:hover > *, .matrix tbody tr:focus-within > * { background: var(--hero) }
-.matrix tbody th a { display: block; width: fit-content; font-size: 15px; font-weight: 620; color: var(--primary); line-height: 1.4 }
+.matrix tbody th a { display: grid; width: fit-content; gap: 2px; font-size: 15px; font-weight: 620; color: var(--primary); line-height: 1.4 }
+.matrix tbody th a .license-code { color: var(--muted); font: 12px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500 }
 .matrix tbody tr:hover > :last-child { color: var(--primary) }
 .empty { text-align: center; margin-top: 20px }
 .compare-bottom { margin-top: 20px; flex-wrap: wrap }
 .compare-bottom a, .back, .file-links a { display: inline-flex; align-items: center; gap: 6px; font-size: 14px }
 .subpage { padding-block: 46px 72px }
 .page-title { font-weight: 710; line-height: 1.35; font-size: 32px; overflow-wrap: anywhere }
+.page-title .license-code, .match h2 .license-code { display: block; margin-top: 4px; color: var(--muted); font: 13px/1.35 ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500 }
 .lead { color: var(--muted); margin-top: 10px; line-height: 1.7 }
 .choose-layout { display: grid; grid-template-columns: 1.4fr 1fr; gap: 7%; align-items: start; margin-top: 36px }
 .choose-layout h2 { font-size: 19px }

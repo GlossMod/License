@@ -10,7 +10,7 @@ const custom = licenses.find((l) => l.kind === 'template')!
 function readBadge(item: License, selection?: Permissions) {
   const path = badgePath(item, selection)
   const svg = readFileSync('public' + path, 'utf8')
-  assert(svg.includes(`<title id="title">GMPL ${item.code} ${item.version} - Attribution required</title>`))
+  assert(svg.includes(`<title id="title">${item.displayName?.en} · GMPL ${item.code} ${item.version} - Attribution required</title>`))
   assert(svg.includes(`>GMPL ${item.version}</text>`))
   assert(svg.includes('>BY</text>'))
   assert.equal(svg.match(/\bhref=/g)?.length, 1)

@@ -42,7 +42,7 @@ try {
   await page.getByRole('button',{name:'Anthropic 自用 · 未授权',exact:true}).click()
   assert.equal(await page.locator('tbody tr').count(),1)
   await page.keyboard.press('Escape')
-  await page.getByRole('link',{name:'BY-NAN',exact:true}).click()
+  await page.locator('tr[data-license="by-nan"] a').first().click()
   await page.locator('.document').waitFor()
   await page.locator('.doc-tabs a').nth(1).click()
   await page.waitForURL('**/legalcode/')

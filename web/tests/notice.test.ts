@@ -125,3 +125,19 @@ test('malformed fields, misleading multiline content and invalid links prevent e
   assert.throws(() => buildNotice(custom, template(licenses[0]), work, emptyPermissions()))
   assert.throws(() => buildNotice(custom, source.replace('AN=NO', 'AN=YES'), work, emptyPermissions()))
 })
+
+test('localized notice slots are filled in the page language', () => {
+  const source = [
+    `GMPL ${custom.code} ${custom.version} | ${custom.id}`,
+    'Game Mod Public License · License Notice',
+    'Mod and version: [   ]', 'Licensor: [   ]', 'Release date: [   ]', 'Covered material: [   ]',
+    'Exclusions: [   ]', 'Author: [   ]', 'Original URL: [   ]', 'Upstream: [   ]', 'Changes: [   ]',
+    'R=NO Standalone redistribution', 'M=NO Modification', 'P=NO Modpacks', 'H=NO Rehosting',
+    'AI=NO AI use', 'AN=NO Anthropic use', 'C=NO Commercial use', 'F=NO Paid distribution',
+  ].join('\n') + '\n'
+  const result = buildNotice(custom, source, work, readOptions('M,P'), '2026-12-30', 'See the release page')
+  assert.match(result.preview, /Mod and version: 北境路标 \(See the release page\)/)
+  assert.match(result.preview, /Author: 青禾/)
+  assert.match(result.preview, /M=YES/)
+  assert.doesNotMatch(result.preview, /\[   \]/)
+})

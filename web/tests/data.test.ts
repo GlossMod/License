@@ -13,6 +13,10 @@ test('all editions have stable JSON, attribution and byte-identical localization
   assert.deepEqual(fixed.map(({ code, zh, en }) => ({ code, zh, en })), catalog)
   assert.equal(new Set(licenses.map((l) => l.id)).size, licenses.length)
   assert.equal(licenses.length, fixed.length + 1)
+  assert.equal(licenses.find((l) => l.code === 'BY')?.displayName?.zh, 'GMPL-Open')
+  assert.equal(licenses.find((l) => l.code === 'BY')?.displayName?.en, 'GMPL-Open')
+  assert.equal(licenses.find((l) => l.code === 'CUSTOM')?.displayName?.zh, 'GMPL-Custom')
+  assert.equal(licenses.find((l) => l.code === 'CUSTOM')?.displayName?.en, 'GMPL-Custom')
   for (const l of licenses) {
     const base = filesBase(l)
     assert.equal(l.id, `GMPL-${l.code}-1.0`)
@@ -120,6 +124,18 @@ test('the selector never substitutes a broader or narrower license, across all 2
     })
     assert.deepEqual(normalize(normalized), normalized)
   }
+})
+
+test('friendly names are aliases and never alter canonical IDs or permissions', () => {
+  for (const license of licenses) {
+    assert.match(license.id, /^GMPL-(?:BY(?:-[A-Z]+)*|CUSTOM)-1\.0$/)
+    assert.ok(license.displayName)
+    assert.notEqual(license.displayName.zh, license.code)
+    assert.notEqual(license.displayName.en, license.code)
+  }
+  const by = licenses.find((license) => license.code === 'BY')!
+  assert.deepEqual(by.permissions, licenses.find((license) => license.id === 'GMPL-BY-1.0')!.permissions)
+  assert.equal(matchLicense(by.permissions!).id, 'GMPL-BY-1.0')
 })
 
 test('commercial use is not paid distribution; AI is not Anthropic eligibility', () => {

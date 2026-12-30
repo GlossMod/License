@@ -31,6 +31,26 @@ const names: Record<Right, string> = {
 }
 const keys = Object.keys(names) as Right[]
 
+// Friendly names are display aliases, not new legal editions or permissions.
+// Keep the canonical GMPL code and ID beside every alias.
+const displayNames: Record<string, { zh: string; en: string }> = {
+  BY: { zh: 'GMPL-Open', en: 'GMPL-Open' },
+  'BY-NC': { zh: 'GMPL-NonCommercial', en: 'GMPL-NonCommercial' },
+  'BY-ND': { zh: 'GMPL-Original', en: 'GMPL-Original' },
+  'BY-NC-ND': { zh: 'GMPL-NonCommercial-Original', en: 'GMPL-NonCommercial-Original' },
+  'BY-NR': { zh: 'GMPL-Personal', en: 'GMPL-Personal' },
+  'BY-NC-NP': { zh: 'GMPL-NonCommercial-Standalone', en: 'GMPL-NonCommercial-Standalone' },
+  'BY-NC-NH': { zh: 'GMPL-NonCommercial-Direct', en: 'GMPL-NonCommercial-Direct' },
+  'BY-NF': { zh: 'GMPL-FreeAccess', en: 'GMPL-FreeAccess' },
+  'BY-NAI': { zh: 'GMPL-NoAI', en: 'GMPL-NoAI' },
+  'BY-NAN': { zh: 'GMPL-NoAnthropic', en: 'GMPL-NoAnthropic' },
+  'BY-NC-NAI-NAN': { zh: 'GMPL-NonCommercial-NoAI', en: 'GMPL-NonCommercial-NoAI' },
+  'BY-NC-PO-NAI-NAN': { zh: 'GMPL-Modpack', en: 'GMPL-Modpack' },
+  'BY-NC-NR-NAI-NAN': { zh: 'GMPL-Personal-Modifiable', en: 'GMPL-Personal-Modifiable' },
+  'BY-NC-ND-NR-NAI-NAN': { zh: 'GMPL-PlayOnly', en: 'GMPL-PlayOnly' },
+  CUSTOM: { zh: 'GMPL-Custom', en: 'GMPL-Custom' },
+}
+
 // Section 4 of each authoritative text is the source of truth, not the suffixes.
 function readPermissions(code: string, text: string): Permissions {
   const sections = text.split(/^## 4\. /m)
@@ -101,7 +121,7 @@ const editions = catalog.map(({ code, zh, en }) => {
     return { deed, legalCode: deed + 'legalcode/' }
   }
   const license = {
-    code, slug, version, id, zh, en,
+    code, slug, version, id, zh, en, displayName: displayNames[code],
     kind: template ? 'template' : 'fixed',
     status: 'draft',
     authoritativeLanguage: 'zh-Hans',

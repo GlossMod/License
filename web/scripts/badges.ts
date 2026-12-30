@@ -77,7 +77,8 @@ function svg(item: License, permissions?: Permissions) {
   const detail = selected
     ? badgeRights.map(r => r + '=' + (selected.includes(r) ? 'YES' : 'NO')).join(', ')
     : item.kind === 'template' ? 'Template; see the work notice for permissions' : item.en.summary
-  const title = `GMPL ${item.code} ${item.version} - Attribution required`
+  const alias = item.displayName?.en ? item.displayName.en + ' · ' : ''
+  const title = `${alias}GMPL ${item.code} ${item.version} - Attribution required`
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="64" viewBox="0 0 ${width} 64" role="img" aria-labelledby="title description" font-family="Arial, Helvetica, sans-serif" font-weight="700" text-anchor="middle" stroke-linejoin="round" stroke-linecap="round">
   <title id="title">${title}</title>
   <desc id="description">${detail.replaceAll('&', '&amp;').replaceAll('<', '&lt;').replaceAll('>', '&gt;')}</desc>

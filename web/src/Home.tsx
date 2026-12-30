@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowRight, Check, ChevronRight, FileJson, FilePenLine, Minus, RotateCcw, Search, SlidersHorizontal, X } from 'lucide-react'
 import { licenses, type Right } from './data'
-import { labels, type Locale } from './labels'
+import { labels, licenseName, type Locale } from './labels'
 import { licensePath } from './paths'
 import { columns, explain } from './PermissionEditor'
 import { badgePath } from './badge'
@@ -26,7 +26,8 @@ function Comparison({ lang }: { lang: Locale }) {
   const navigate = useNavigate()
   const items = licenses.filter(l => {
     const term = search.trim().toLowerCase().replace(/\s+/g, '-')
-    return (l.id.toLowerCase().includes(term) || l[lang === 'zh' ? 'zh' : 'en'].summary.toLowerCase().includes(term))
+    const name = licenseName(l, lang).toLowerCase()
+    return (l.id.toLowerCase().includes(term) || name.includes(term) || l[lang === 'zh' ? 'zh' : 'en'].summary.toLowerCase().includes(term))
       && active.every(r => l.permissions?.[r] === (filters[r] === 'yes'))
   })
   return <section id="compare" className="wrap compare">
@@ -59,6 +60,9 @@ function Comparison({ lang }: { lang: Locale }) {
       </div>
     </div>
     <p className="required">{t.required}</p>
+    <p className="license-alias-note">{lang === 'zh'
+      ? 'GMPL-Open、GMPL-Personal 等是展示名称；法律文本和机器标识仍以 GMPL-BY… 代码为准。'
+      : 'GMPL-Open, GMPL-Personal and similar names are display aliases; the legal text and machine identifier remain the GMPL-BY… code.'}</p>
     {(active.length > 0 || search) && <div className="chips">
       {search && <button onClick={() => setSearch('')}>{search} <X size={13}/></button>}
       {active.map(r => <button key={r} onClick={() => setFilters({...filters,[r]:undefined})}>{t[r]} · {t[filters[r]!]} <X size={13}/></button>)}
@@ -79,7 +83,7 @@ function Comparison({ lang }: { lang: Locale }) {
             return <tr key={l.id} data-license={l.slug} onClick={event => {
               if (!(event.target as Element).closest('a')) navigate(url)
             }}>
-              <th scope="row"><Link to={url}>{l.code}</Link></th>
+              <th scope="row"><Link to={url}><span>{licenseName(l, lang)}</span><small className="license-code">{l.code}</small></Link></th>
               <td className="badge-column">
                 <Link to={url} rel="license" title={t.deed}>
                   <img src={badgePath(l)} alt={'GMPL ' + l.code + ' ' + l.version}/>

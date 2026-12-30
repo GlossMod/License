@@ -14,6 +14,10 @@ export const locales = {
 
 export type Locale = keyof typeof locales
 
+export function licenseName(item: { displayName?: { zh: string; en: string } }, lang: Locale) {
+  return item.displayName?.[lang === 'zh' ? 'zh' : 'en'] || ''
+}
+
 const zh = {
   home: '首页',
   compare: '许可对比',

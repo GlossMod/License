@@ -5,7 +5,7 @@ import { Marked } from 'marked'
 import { filesBase, rights, type License } from './data'
 import { readOptions } from './noticeModel'
 import { documentName, language, licensePath, tag } from './paths'
-import { labels, type Locale } from './labels'
+import { labels, licenseName, type Locale } from './labels'
 import { BadgeEmbed } from './BadgeEmbed'
 
 const grants = import.meta.glob<string>('../../templates/1.0/i18n/*.json', {eager:true, import:'allow'})
@@ -82,7 +82,7 @@ export default function Reader({ item, lang, view, initial }: {
   return <main className="wrap subpage reader">
     <Link className="back" to={'/' + lang + '/#compare'}><ArrowLeft size={16}/>{t.compare}</Link>
     <div className="between">
-      <h1 className="page-title">GMPL {item.code} {item.version}</h1>
+      <h1 className="page-title">{licenseName(item, lang)} <small className="license-code">GMPL {item.code} {item.version}</small></h1>
       <Link className="btn primary" to={'/' + lang + '/notice/?license=' + item.slug + (selection ? '&options=' + options : '')}><FilePenLine size={17}/>{t.create}</Link>
     </div>
     <p className="lead">{t.disclaimer}</p>

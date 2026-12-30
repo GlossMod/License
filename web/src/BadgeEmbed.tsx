@@ -3,7 +3,7 @@ import { Link } from 'react-router-dom'
 import { Check, Copy, Download } from 'lucide-react'
 import { badgeDeed, badgePath, badgeSelection } from './badge'
 import { rights, type License, type Permissions } from './data'
-import { labels, type Locale } from './labels'
+import { labels, licenseName, type Locale } from './labels'
 import { noticeLabels } from './noticeLabels'
 import { origin } from './paths'
 import './badge.css'
@@ -24,7 +24,8 @@ export function BadgeEmbed({ item, lang, permissions }: Props) {
   const deed = badgeDeed(item, lang, permissions)
   const selected = badgeSelection(item, permissions)
   const choices = selected ? ' · ' + rights.map(key => key + '=' + (selected.includes(key) ? 'YES' : 'NO')).join(' ') : ''
-  const alt = 'GMPL ' + item.code + ' ' + item.version + choices
+  const alias = licenseName(item, lang)
+  const alt = (alias ? alias + ' · ' : '') + 'GMPL ' + item.code + ' ' + item.version + choices
   const svg = origin + path
   const url = origin + deed
   const code = {

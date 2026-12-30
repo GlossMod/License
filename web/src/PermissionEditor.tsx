@@ -2,7 +2,7 @@ import { Link, useSearchParams } from 'react-router-dom'
 import * as Switch from '@radix-ui/react-switch'
 import { ArrowRight, BookOpen, RotateCcw, ShieldCheck } from 'lucide-react'
 import { matchLicense, normalize, rights, type Permissions, type Right } from './data'
-import { labels, type Locale } from './labels'
+import { labels, licenseName, type Locale } from './labels'
 import { badgeDeed } from './badge'
 import { BadgeEmbed } from './BadgeEmbed'
 import { readOptions } from './noticeModel'
@@ -83,7 +83,7 @@ export function Choose({ lang }: { lang: Locale }) {
       </section>
       <aside className="match" aria-live="polite">
         <div className="match-label"><ShieldCheck size={20}/>{t.match}</div>
-        <h2>GMPL {license.code} {license.version}</h2>
+        <h2>{licenseName(license, lang)} <small className="license-code">GMPL {license.code} {license.version}</small></h2>
         <p lang={lang === 'zh' ? 'zh-Hans' : 'en'}>{license[lang === 'zh' ? 'zh' : 'en'].summary}</p>
         <dl>
           {[true,false].map(allowed => <div key={String(allowed)}>
