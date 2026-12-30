@@ -1,4 +1,4 @@
-# GMPL M031 1.0 · 라이선스 전문
+# GMPL-Share-NonCommercial-NoAnthropic-M031 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M031-1.0`
 

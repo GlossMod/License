@@ -1,4 +1,4 @@
-GMPL M205 1.0 | GMPL-M205-1.0
+GMPL-Original-NoAI-NoAnthropic-M205 1.0 | GMPL-M205-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

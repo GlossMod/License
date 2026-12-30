@@ -1,4 +1,4 @@
-# GMPL M082 1.0 · Teks Lisensi
+# GMPL-Personal-FreeAccess-NoAnthropic-M082 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M082-1.0`
 

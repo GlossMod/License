@@ -1,4 +1,4 @@
-# GMPL M037 1.0 · ライセンス条文
+# GMPL-Original-NonCommercial-NoRehosting-NoAI-M037 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M037-1.0`
 

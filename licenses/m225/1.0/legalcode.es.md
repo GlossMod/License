@@ -1,4 +1,4 @@
-# GMPL M225 1.0 · Texto legal
+# GMPL-Original-NoRehosting-NoAI-M225 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M225-1.0`
 

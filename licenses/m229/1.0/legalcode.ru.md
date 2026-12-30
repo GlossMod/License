@@ -1,4 +1,4 @@
-# GMPL M229 1.0 · Текст лицензии
+# GMPL-Original-NoRehosting-NoAI-M229 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M229-1.0`
 

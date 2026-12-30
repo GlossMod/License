@@ -1,4 +1,4 @@
-GMPL M066 1.0 | GMPL-M066-1.0
+GMPL-Personal-FreeAccess-NoAI-NoAnthropic-M066 1.0 | GMPL-M066-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

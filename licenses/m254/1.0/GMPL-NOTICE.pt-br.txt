@@ -1,4 +1,4 @@
-GMPL M254 1.0 | GMPL-M254-1.0
+GMPL-Modpack-M254 1.0 | GMPL-M254-1.0
 Game Mod Public License · Aviso de licença do mod
 
 Mod e versão: [   ]

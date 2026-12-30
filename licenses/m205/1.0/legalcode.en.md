@@ -1,4 +1,4 @@
-# GMPL M205 1.0 · Legal Code
+# GMPL-Original-NoAI-NoAnthropic-M205 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M205-1.0`
 

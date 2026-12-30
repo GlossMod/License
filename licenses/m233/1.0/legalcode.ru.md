@@ -1,4 +1,4 @@
-# GMPL M233 1.0 · Текст лицензии
+# GMPL-Original-NoAI-M233 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M233-1.0`
 

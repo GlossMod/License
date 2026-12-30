@@ -1,4 +1,4 @@
-# GMPL M195 1.0 · Resumen de la licencia
+# GMPL-Standalone-NoRehosting-NoAI-NoAnthropic-M195 1.0 · Resumen de la licencia
 
 [Texto legal](legalcode.es.md) · [Aviso de licencia del mod](GMPL-NOTICE.es.txt) · [Todas las licencias](../../../docs/1.0/index.es.md)
 

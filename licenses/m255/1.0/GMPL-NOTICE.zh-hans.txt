@@ -1,4 +1,4 @@
-GMPL M255 1.0 | GMPL-M255-1.0
+GMPL-Open-M255 1.0 | GMPL-M255-1.0
 Game Mod Public License · 作品授权声明
 
 作品名称及版本: [   ]

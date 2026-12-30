@@ -1,4 +1,4 @@
-# GMPL M126 1.0 · Texto legal
+# GMPL-Modpack-FreeAccess-M126 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M126-1.0`
 

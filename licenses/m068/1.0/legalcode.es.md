@@ -1,4 +1,4 @@
-# GMPL M068 1.0 · Texto legal
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic-M068 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M068-1.0`
 

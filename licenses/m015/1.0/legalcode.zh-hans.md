@@ -1,4 +1,4 @@
-# GMPL M015 1.0 · 法律文本
+# GMPL-Share-NonCommercial-NoAI-NoAnthropic-M015 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M015-1.0`
 

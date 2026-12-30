@@ -1,4 +1,4 @@
-# GMPL M109 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoAI-M109 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M109-1.0`
 

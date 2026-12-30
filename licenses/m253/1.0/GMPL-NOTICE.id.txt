@@ -1,4 +1,4 @@
-GMPL M253 1.0 | GMPL-M253-1.0
+GMPL-Original-M253 1.0 | GMPL-M253-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

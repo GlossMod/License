@@ -1,4 +1,4 @@
-# GMPL M063 1.0 · Legal Code
+# GMPL-Share-NonCommercial-M063 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M063-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M000 1.0 · 라이선스 전문
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M000 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M000-1.0`
 

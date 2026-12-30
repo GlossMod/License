@@ -1,4 +1,4 @@
-# GMPL M062 1.0 · Texte juridique
+# GMPL-Modpack-NonCommercial-M062 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M062-1.0`
 

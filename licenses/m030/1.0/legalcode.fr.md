@@ -1,4 +1,4 @@
-# GMPL M030 1.0 · Texte juridique
+# GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M030-1.0`
 

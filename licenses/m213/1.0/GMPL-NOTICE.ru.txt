@@ -1,4 +1,4 @@
-GMPL M213 1.0 | GMPL-M213-1.0
+GMPL-Original-NoRehosting-NoAnthropic-M213 1.0 | GMPL-M213-1.0
 Game Mod Public License · Лицензионное уведомление для мода
 
 Мод и версия: [   ]

@@ -1,4 +1,4 @@
-GMPL M209 1.0 | GMPL-M209-1.0
+GMPL-Original-NoRehosting-NoAnthropic-M209 1.0 | GMPL-M209-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

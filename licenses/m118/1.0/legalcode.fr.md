@@ -1,4 +1,4 @@
-# GMPL M118 1.0 · Texte juridique
+# GMPL-Modpack-FreeAccess-NoRehosting-M118 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M118-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M251 1.0 · Texto legal
+# GMPL-Standalone-M251 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M251-1.0`
 

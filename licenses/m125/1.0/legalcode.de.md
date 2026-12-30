@@ -1,4 +1,4 @@
-# GMPL M125 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-M125 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M125-1.0`
 

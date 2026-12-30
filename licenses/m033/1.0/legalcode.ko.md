@@ -1,4 +1,4 @@
-# GMPL M033 1.0 · 라이선스 전문
+# GMPL-Original-NonCommercial-NoRehosting-NoAI-M033 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M033-1.0`
 

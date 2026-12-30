@@ -1,4 +1,4 @@
-# GMPL M078 1.0 · ライセンス条文
+# GMPL-Modpack-FreeAccess-NoAI-NoAnthropic-M078 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M078-1.0`
 

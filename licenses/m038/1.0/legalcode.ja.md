@@ -1,4 +1,4 @@
-# GMPL M038 1.0 · ライセンス条文
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-M038 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M038-1.0`
 

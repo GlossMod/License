@@ -1,4 +1,4 @@
-# GMPL M050 1.0 · Teks Lisensi
+# GMPL-Personal-NonCommercial-M050 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M050-1.0`
 

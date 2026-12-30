@@ -1,4 +1,4 @@
-# GMPL M116 1.0 · Текст лицензии
+# GMPL-Original-FreeAccess-NoRehosting-M116 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M116-1.0`
 

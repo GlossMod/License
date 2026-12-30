@@ -1,4 +1,4 @@
-# GMPL M110 1.0 · Teks Lisensi
+# GMPL-Modpack-FreeAccess-NoAI-M110 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M110-1.0`
 

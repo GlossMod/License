@@ -1,4 +1,4 @@
-GMPL M017 1.0 | GMPL-M017-1.0
+GMPL-Original-NonCommercial-NoRehosting-NoAnthropic-M017 1.0 | GMPL-M017-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

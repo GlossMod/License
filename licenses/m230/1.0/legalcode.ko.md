@@ -1,4 +1,4 @@
-# GMPL M230 1.0 · 라이선스 전문
+# GMPL-Modpack-NoRehosting-NoAI-M230 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M230-1.0`
 

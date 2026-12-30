@@ -1,4 +1,4 @@
-# GMPL M097 1.0 · Legal Code
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-M097 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M097-1.0`
 

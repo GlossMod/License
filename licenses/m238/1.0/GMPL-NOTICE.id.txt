@@ -1,4 +1,4 @@
-GMPL M238 1.0 | GMPL-M238-1.0
+GMPL-Modpack-NoAI-M238 1.0 | GMPL-M238-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

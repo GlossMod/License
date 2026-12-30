@@ -1,4 +1,4 @@
-# GMPL M220 1.0 · Текст лицензии
+# GMPL-Original-NoAnthropic-M220 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M220-1.0`
 

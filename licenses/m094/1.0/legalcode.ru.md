@@ -1,4 +1,4 @@
-# GMPL M094 1.0 · Текст лицензии
+# GMPL-Modpack-FreeAccess-NoAnthropic-M094 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M094-1.0`
 

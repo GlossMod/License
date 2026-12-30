@@ -1,4 +1,4 @@
-import { useState } from 'react'
+import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
 import { ArrowRight, Check, ChevronRight, FileJson, FilePenLine, Minus, RotateCcw, Search, SlidersHorizontal, X } from 'lucide-react'
 import { licenses, type Right } from './data'
@@ -21,6 +21,7 @@ function Comparison({ lang }: { lang: Locale }) {
   const t = labels[lang]
   const [search, setSearch] = useState('')
   const [filters, setFilters] = useState<Partial<Record<Right, 'yes' | 'no'>>>({})
+  const [page, setPage] = useState(0)
   const active = columns.filter(r => !!filters[r])
   const clear = () => { setFilters({}); setSearch('') }
   const cycleFilter = (right: Right) => {
@@ -34,6 +35,10 @@ function Comparison({ lang }: { lang: Locale }) {
     return (l.id.toLowerCase().includes(term) || name.includes(term) || l[lang === 'zh' ? 'zh' : 'en'].summary.toLowerCase().includes(term))
       && active.every(r => l.permissions?.[r] === (filters[r] === 'yes'))
   })
+  const pageSize = 25
+  const pageCount = Math.max(1, Math.ceil(items.length / pageSize))
+  const visibleItems = items.slice(page * pageSize, (page + 1) * pageSize)
+  useEffect(() => { setPage(0) }, [search, JSON.stringify(filters)])
   return <section id="compare" className="wrap compare">
     <div className="between compare-top">
       <div className="section-name">
@@ -71,7 +76,7 @@ function Comparison({ lang }: { lang: Locale }) {
       {search && <button onClick={() => setSearch('')}>{search} <X size={13}/></button>}
       {active.map(r => <button key={r} onClick={() => setFilters({...filters,[r]:undefined})}>{t[r]} · {t[filters[r]!]} <X size={13}/></button>)}
     </div>}
-    <div className="matrix" tabIndex={0} role="region" aria-label={t.compare}>
+    <div className="matrix" tabIndex={0} role="region" aria-label={t.compare} data-total={items.length}>
       <table>
         <thead><tr>
           <th scope="col">{t.license}</th>
@@ -86,7 +91,7 @@ function Comparison({ lang }: { lang: Locale }) {
           <th scope="col"><span className="sr-only">{t.more}</span></th>
         </tr></thead>
         <tbody>
-          {items.map(l => {
+          {visibleItems.map(l => {
             const url = licensePath(lang, l)
             return <tr key={l.id} data-license={l.slug} onClick={event => {
               if (!(event.target as Element).closest('a')) navigate(url)
@@ -108,6 +113,11 @@ function Comparison({ lang }: { lang: Locale }) {
           })}
         </tbody>
       </table>
+    </div>
+    <div className="pagination" aria-label={lang === 'zh' ? '许可分页' : 'License pages'}>
+      <button className="btn secondary" type="button" aria-label={lang === 'zh' ? '上一页' : 'Previous page'} disabled={page === 0} onClick={() => setPage(value => Math.max(0, value - 1))}>{lang === 'zh' ? '上一页' : 'Previous'}</button>
+      <span>{page + 1} / {pageCount}</span>
+      <button className="btn secondary" type="button" aria-label={lang === 'zh' ? '下一页' : 'Next page'} disabled={page >= pageCount - 1} onClick={() => setPage(value => Math.min(pageCount - 1, value + 1))}>{lang === 'zh' ? '下一页' : 'Next'}</button>
     </div>
     {!items.length && <div className="empty">{t.notFound}<button className="btn ghost" onClick={clear}>{t.clear}</button></div>}
     <div className="compare-bottom">

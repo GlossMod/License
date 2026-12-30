@@ -1,4 +1,4 @@
-# GMPL M236 1.0 · Texto legal
+# GMPL-Original-NoAI-M236 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M236-1.0`
 

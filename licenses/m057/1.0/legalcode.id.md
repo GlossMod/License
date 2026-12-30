@@ -1,4 +1,4 @@
-# GMPL M057 1.0 · Teks Lisensi
+# GMPL-Original-NonCommercial-M057 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M057-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M114 1.0 · Lizenztext
+# GMPL-Personal-FreeAccess-M114 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M114-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M116 1.0 · Resumen de la licencia
+# GMPL-Original-FreeAccess-NoRehosting-M116 1.0 · Resumen de la licencia
 
 [Texto legal](legalcode.es.md) · [Aviso de licencia del mod](GMPL-NOTICE.es.txt) · [Todas las licencias](../../../docs/1.0/index.es.md)
 

@@ -1,4 +1,4 @@
-# GMPL M033 1.0 · Lizenztext
+# GMPL-Original-NonCommercial-NoRehosting-NoAI-M033 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M033-1.0`
 

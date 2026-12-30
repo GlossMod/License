@@ -1,4 +1,4 @@
-# GMPL M235 1.0 · Teks Lisensi
+# GMPL-Standalone-NoAI-M235 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M235-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M196 1.0 · Teks Lisensi
+# GMPL-Original-NoRehosting-NoAI-NoAnthropic-M196 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M196-1.0`
 

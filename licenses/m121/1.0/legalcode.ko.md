@@ -1,4 +1,4 @@
-# GMPL M121 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-M121 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M121-1.0`
 

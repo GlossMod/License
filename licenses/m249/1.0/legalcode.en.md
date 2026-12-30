@@ -1,4 +1,4 @@
-# GMPL M249 1.0 · Legal Code
+# GMPL-Original-M249 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M249-1.0`
 

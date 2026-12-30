@@ -1,4 +1,4 @@
-# GMPL M085 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M085 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M085-1.0`
 

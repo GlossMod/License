@@ -1,4 +1,4 @@
-# GMPL M228 1.0 · Legal Code
+# GMPL-Original-NoRehosting-NoAI-M228 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M228-1.0`
 

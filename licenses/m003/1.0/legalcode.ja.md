@@ -1,4 +1,4 @@
-# GMPL M003 1.0 · ライセンス条文
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-NoAnthropic-M003 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M003-1.0`
 

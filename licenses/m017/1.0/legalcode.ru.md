@@ -1,4 +1,4 @@
-# GMPL M017 1.0 · Текст лицензии
+# GMPL-Original-NonCommercial-NoRehosting-NoAnthropic-M017 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M017-1.0`
 

@@ -1,4 +1,4 @@
-GMPL M236 1.0 | GMPL-M236-1.0
+GMPL-Original-NoAI-M236 1.0 | GMPL-M236-1.0
 Game Mod Public License · Aviso de licença do mod
 
 Mod e versão: [   ]

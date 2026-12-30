@@ -1,4 +1,4 @@
-GMPL M199 1.0 | GMPL-M199-1.0
+GMPL-Share-NoRehosting-NoAI-NoAnthropic-M199 1.0 | GMPL-M199-1.0
 Game Mod Public License · 作品授权声明
 
 作品名称及版本: [   ]

@@ -1,4 +1,4 @@
-GMPL M237 1.0 | GMPL-M237-1.0
+GMPL-Original-NoAI-M237 1.0 | GMPL-M237-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

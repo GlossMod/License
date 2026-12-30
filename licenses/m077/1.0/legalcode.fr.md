@@ -1,4 +1,4 @@
-# GMPL M077 1.0 · Texte juridique
+# GMPL-Original-FreeAccess-NoAI-NoAnthropic-M077 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M077-1.0`
 

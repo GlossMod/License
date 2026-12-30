@@ -1,4 +1,4 @@
-# GMPL M211 1.0 · 法律文本
+# GMPL-Standalone-NoRehosting-NoAnthropic-M211 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M211-1.0`
 

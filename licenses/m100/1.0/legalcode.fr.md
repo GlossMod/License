@@ -1,4 +1,4 @@
-# GMPL M100 1.0 · Texte juridique
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-M100 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M100-1.0`
 

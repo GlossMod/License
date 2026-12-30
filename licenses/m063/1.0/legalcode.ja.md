@@ -1,4 +1,4 @@
-# GMPL M063 1.0 · ライセンス条文
+# GMPL-Share-NonCommercial-M063 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M063-1.0`
 

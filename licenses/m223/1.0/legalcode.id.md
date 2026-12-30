@@ -1,4 +1,4 @@
-# GMPL M223 1.0 · Teks Lisensi
+# GMPL-Share-NoAnthropic-M223 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M223-1.0`
 

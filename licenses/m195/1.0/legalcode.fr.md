@@ -1,4 +1,4 @@
-# GMPL M195 1.0 · Texte juridique
+# GMPL-Standalone-NoRehosting-NoAI-NoAnthropic-M195 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M195-1.0`
 

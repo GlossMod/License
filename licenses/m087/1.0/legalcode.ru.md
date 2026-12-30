@@ -1,4 +1,4 @@
-# GMPL M087 1.0 · Текст лицензии
+# GMPL-Share-FreeAccess-NoRehosting-NoAnthropic-M087 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M087-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M116 1.0 · Texte juridique
+# GMPL-Original-FreeAccess-NoRehosting-M116 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M116-1.0`
 

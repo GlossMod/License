@@ -1,4 +1,4 @@
-# GMPL M223 1.0 · ライセンス条文
+# GMPL-Share-NoAnthropic-M223 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M223-1.0`
 

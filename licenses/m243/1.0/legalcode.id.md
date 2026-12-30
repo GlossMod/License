@@ -1,4 +1,4 @@
-# GMPL M243 1.0 · Teks Lisensi
+# GMPL-Standalone-NoRehosting-M243 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M243-1.0`
 

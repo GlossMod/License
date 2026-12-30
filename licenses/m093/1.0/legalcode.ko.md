@@ -1,4 +1,4 @@
-# GMPL M093 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-NoAnthropic-M093 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M093-1.0`
 

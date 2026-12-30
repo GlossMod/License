@@ -1,4 +1,4 @@
-# GMPL M006 1.0 · Текст лицензии
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-NoAnthropic-M006 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M006-1.0`
 

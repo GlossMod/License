@@ -1,4 +1,4 @@
-# GMPL M219 1.0 · Teks Lisensi
+# GMPL-Standalone-NoAnthropic-M219 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M219-1.0`
 

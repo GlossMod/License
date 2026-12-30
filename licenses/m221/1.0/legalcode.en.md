@@ -1,4 +1,4 @@
-# GMPL M221 1.0 · Legal Code
+# GMPL-Original-NoAnthropic-M221 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M221-1.0`
 

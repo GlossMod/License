@@ -1,4 +1,4 @@
-GMPL M112 1.0 | GMPL-M112-1.0
+GMPL-Original-FreeAccess-M112 1.0 | GMPL-M112-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

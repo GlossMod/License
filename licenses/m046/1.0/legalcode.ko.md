@@ -1,4 +1,4 @@
-# GMPL M046 1.0 · 라이선스 전문
+# GMPL-Modpack-NonCommercial-NoAI-M046 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M046-1.0`
 

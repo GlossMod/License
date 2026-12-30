@@ -35,8 +35,10 @@ function page(path: string, verify: (html: string) => void) {
 
 function compareTable(html: string) {
   const rows = [...html.matchAll(/<tr\b([^>]*\bdata-license=[^>]*)>([\s\S]*?)<\/tr>/gi)]
-  assert.equal(rows.length, licenses.length, 'incomplete comparison table')
-  for (const { slug, permissions } of licenses) {
+  const total = /class="matrix"[^>]*data-total="(\d+)"/.exec(html)?.[1]
+  assert.equal(Number(total), licenses.length, 'incorrect comparison total')
+  assert.equal(rows.length, Math.min(25, licenses.length), 'incomplete comparison page')
+  for (const { slug, permissions } of licenses.slice(0, 25)) {
     const row = rows.find(([, tag]) => attr(tag, 'data-license') === slug)
     assert(row, 'missing row for ' + slug)
     assert(row[2].includes('/licenses/' + slug + '/1.0/badge.svg'), 'missing badge: ' + slug)

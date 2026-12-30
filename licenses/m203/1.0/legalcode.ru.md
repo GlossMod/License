@@ -1,4 +1,4 @@
-# GMPL M203 1.0 · Текст лицензии
+# GMPL-Standalone-NoAI-NoAnthropic-M203 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M203-1.0`
 

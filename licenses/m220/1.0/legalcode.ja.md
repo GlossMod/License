@@ -1,4 +1,4 @@
-# GMPL M220 1.0 · ライセンス条文
+# GMPL-Original-NoAnthropic-M220 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M220-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M022 1.0 · Teks Lisensi
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic-M022 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M022-1.0`
 

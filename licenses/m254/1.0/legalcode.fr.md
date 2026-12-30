@@ -1,4 +1,4 @@
-# GMPL M254 1.0 · Texte juridique
+# GMPL-Modpack-M254 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M254-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M125 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-M125 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M125-1.0`
 

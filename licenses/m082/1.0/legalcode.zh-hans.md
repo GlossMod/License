@@ -1,4 +1,4 @@
-# GMPL M082 1.0 · 法律文本
+# GMPL-Personal-FreeAccess-NoAnthropic-M082 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M082-1.0`
 

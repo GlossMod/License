@@ -1,4 +1,4 @@
-# GMPL M198 1.0 · Текст лицензии
+# GMPL-Modpack-NoRehosting-NoAI-NoAnthropic-M198 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M198-1.0`
 

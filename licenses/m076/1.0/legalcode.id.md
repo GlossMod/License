@@ -1,4 +1,4 @@
-# GMPL M076 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-NoAI-NoAnthropic-M076 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M076-1.0`
 

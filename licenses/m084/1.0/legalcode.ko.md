@@ -1,4 +1,4 @@
-# GMPL M084 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M084 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M084-1.0`
 

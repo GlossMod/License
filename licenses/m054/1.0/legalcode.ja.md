@@ -1,4 +1,4 @@
-# GMPL M054 1.0 · ライセンス条文
+# GMPL-Modpack-NonCommercial-NoRehosting-M054 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M054-1.0`
 

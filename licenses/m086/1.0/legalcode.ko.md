@@ -1,4 +1,4 @@
-# GMPL M086 1.0 · 라이선스 전문
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic-M086 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M086-1.0`
 

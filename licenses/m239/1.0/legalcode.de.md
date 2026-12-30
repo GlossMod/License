@@ -1,4 +1,4 @@
-# GMPL M239 1.0 · Lizenztext
+# GMPL-Share-NoAI-M239 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M239-1.0`
 

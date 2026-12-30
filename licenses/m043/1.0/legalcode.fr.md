@@ -1,4 +1,4 @@
-# GMPL M043 1.0 · Texte juridique
+# GMPL-Standalone-NonCommercial-NoAI-M043 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M043-1.0`
 

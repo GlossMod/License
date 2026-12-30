@@ -1,4 +1,4 @@
-# GMPL M247 1.0 · Texte juridique
+# GMPL-Share-NoRehosting-M247 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M247-1.0`
 

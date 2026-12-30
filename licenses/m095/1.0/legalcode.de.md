@@ -1,4 +1,4 @@
-# GMPL M095 1.0 · Lizenztext
+# GMPL-Share-FreeAccess-NoAnthropic-M095 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M095-1.0`
 

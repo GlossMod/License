@@ -1,4 +1,4 @@
-GMPL M098 1.0 | GMPL-M098-1.0
+GMPL-Personal-FreeAccess-NoAI-M098 1.0 | GMPL-M098-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

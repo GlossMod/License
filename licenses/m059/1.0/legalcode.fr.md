@@ -1,4 +1,4 @@
-# GMPL M059 1.0 · Texte juridique
+# GMPL-Standalone-NonCommercial-M059 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M059-1.0`
 

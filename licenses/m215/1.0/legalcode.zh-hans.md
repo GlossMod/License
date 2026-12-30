@@ -1,4 +1,4 @@
-# GMPL M215 1.0 · 法律文本
+# GMPL-Share-NoRehosting-NoAnthropic-M215 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M215-1.0`
 

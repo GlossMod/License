@@ -1,4 +1,4 @@
-# GMPL M207 1.0 · Texte juridique
+# GMPL-Share-NoAI-NoAnthropic-M207 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M207-1.0`
 

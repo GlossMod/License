@@ -1,4 +1,4 @@
-# GMPL M117 1.0 · Lizenzübersicht
+# GMPL-Original-FreeAccess-NoRehosting-M117 1.0 · Lizenzübersicht
 
 [Lizenztext](legalcode.de.md) · [Lizenzvermerk für die Mod](GMPL-NOTICE.de.txt) · [Alle Lizenzen](../../../docs/1.0/index.de.md)
 

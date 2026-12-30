@@ -1,4 +1,4 @@
-# GMPL M019 1.0 · Текст лицензии
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAnthropic-M019 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M019-1.0`
 

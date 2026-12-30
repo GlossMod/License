@@ -1,4 +1,4 @@
-# GMPL M030 1.0 · ライセンス条文
+# GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M030-1.0`
 

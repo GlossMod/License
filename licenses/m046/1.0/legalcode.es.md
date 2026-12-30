@@ -1,4 +1,4 @@
-# GMPL M046 1.0 · Texto legal
+# GMPL-Modpack-NonCommercial-NoAI-M046 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M046-1.0`
 

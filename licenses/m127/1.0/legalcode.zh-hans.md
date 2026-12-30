@@ -1,4 +1,4 @@
-# GMPL M127 1.0 · 法律文本
+# GMPL-Share-FreeAccess-M127 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M127-1.0`
 

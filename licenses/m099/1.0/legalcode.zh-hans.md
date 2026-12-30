@@ -1,4 +1,4 @@
-# GMPL M099 1.0 · 法律文本
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAI-M099 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M099-1.0`
 

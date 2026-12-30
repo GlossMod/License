@@ -1,4 +1,4 @@
-# GMPL M022 1.0 · 라이선스 전문
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic-M022 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M022-1.0`
 

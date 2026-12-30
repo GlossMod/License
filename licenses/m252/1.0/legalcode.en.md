@@ -1,4 +1,4 @@
-# GMPL M252 1.0 · Legal Code
+# GMPL-Original-M252 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M252-1.0`
 

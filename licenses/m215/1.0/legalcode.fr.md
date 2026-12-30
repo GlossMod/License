@@ -1,4 +1,4 @@
-# GMPL M215 1.0 · Texte juridique
+# GMPL-Share-NoRehosting-NoAnthropic-M215 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M215-1.0`
 

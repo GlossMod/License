@@ -1,4 +1,4 @@
-# GMPL M118 1.0 · Lizenztext
+# GMPL-Modpack-FreeAccess-NoRehosting-M118 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M118-1.0`
 

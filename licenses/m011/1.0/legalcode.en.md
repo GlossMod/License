@@ -1,4 +1,4 @@
-# GMPL M011 1.0 · Legal Code
+# GMPL-Standalone-NonCommercial-NoAI-NoAnthropic-M011 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M011-1.0`
 

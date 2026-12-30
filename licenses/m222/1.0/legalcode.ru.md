@@ -1,4 +1,4 @@
-# GMPL M222 1.0 · Текст лицензии
+# GMPL-Modpack-NoAnthropic-M222 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M222-1.0`
 

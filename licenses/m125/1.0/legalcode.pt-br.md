@@ -1,4 +1,4 @@
-# GMPL M125 1.0 · Texto legal
+# GMPL-Original-FreeAccess-M125 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M125-1.0`
 

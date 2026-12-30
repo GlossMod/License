@@ -1,4 +1,4 @@
-# GMPL M236 1.0 · Текст лицензии
+# GMPL-Original-NoAI-M236 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M236-1.0`
 

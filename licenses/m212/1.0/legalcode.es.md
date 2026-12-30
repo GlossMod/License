@@ -1,4 +1,4 @@
-# GMPL M212 1.0 · Texto legal
+# GMPL-Original-NoRehosting-NoAnthropic-M212 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M212-1.0`
 

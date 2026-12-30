@@ -1,4 +1,4 @@
-# GMPL M121 1.0 · Texte juridique
+# GMPL-Original-FreeAccess-M121 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M121-1.0`
 

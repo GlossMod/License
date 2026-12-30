@@ -1,4 +1,4 @@
-# GMPL M235 1.0 · Текст лицензии
+# GMPL-Standalone-NoAI-M235 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M235-1.0`
 

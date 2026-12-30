@@ -1,4 +1,4 @@
-# GMPL M030 1.0 · Текст лицензии
+# GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M030-1.0`
 

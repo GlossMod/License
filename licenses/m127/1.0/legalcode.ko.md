@@ -1,4 +1,4 @@
-# GMPL M127 1.0 · 라이선스 전문
+# GMPL-Share-FreeAccess-M127 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M127-1.0`
 

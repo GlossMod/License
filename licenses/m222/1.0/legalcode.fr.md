@@ -1,4 +1,4 @@
-# GMPL M222 1.0 · Texte juridique
+# GMPL-Modpack-NoAnthropic-M222 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M222-1.0`
 

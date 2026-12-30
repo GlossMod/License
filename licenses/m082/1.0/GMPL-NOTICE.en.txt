@@ -1,4 +1,4 @@
-GMPL M082 1.0 | GMPL-M082-1.0
+GMPL-Personal-FreeAccess-NoAnthropic-M082 1.0 | GMPL-M082-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

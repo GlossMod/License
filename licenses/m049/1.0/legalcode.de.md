@@ -1,4 +1,4 @@
-# GMPL M049 1.0 · Lizenztext
+# GMPL-Original-NonCommercial-NoRehosting-M049 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M049-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M245 1.0 · Texto legal
+# GMPL-Original-NoRehosting-M245 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M245-1.0`
 

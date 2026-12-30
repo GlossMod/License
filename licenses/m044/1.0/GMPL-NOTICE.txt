@@ -1,4 +1,4 @@
-GMPL M044 1.0 | GMPL-M044-1.0
+GMPL-Original-NonCommercial-NoAI-M044 1.0 | GMPL-M044-1.0
 游戏模组公共许可协议 / Game Mod Public License
 作品授权声明 / Mod License Notice
 

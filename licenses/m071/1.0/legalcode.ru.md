@@ -1,4 +1,4 @@
-# GMPL M071 1.0 · Текст лицензии
+# GMPL-Share-FreeAccess-NoRehosting-NoAI-NoAnthropic-M071 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M071-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M230 1.0 · Lizenztext
+# GMPL-Modpack-NoRehosting-NoAI-M230 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M230-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M031 1.0 · Legal Code
+# GMPL-Share-NonCommercial-NoAnthropic-M031 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M031-1.0`
 

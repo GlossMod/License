@@ -1,4 +1,4 @@
-GMPL M091 1.0 | GMPL-M091-1.0
+GMPL-Standalone-FreeAccess-NoAnthropic-M091 1.0 | GMPL-M091-1.0
 Game Mod Public License · Avis de licence du mod
 
 Mod et version: [   ]

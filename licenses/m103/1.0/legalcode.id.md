@@ -1,4 +1,4 @@
-# GMPL M103 1.0 · Teks Lisensi
+# GMPL-Share-FreeAccess-NoRehosting-NoAI-M103 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M103-1.0`
 

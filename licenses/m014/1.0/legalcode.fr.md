@@ -1,4 +1,4 @@
-# GMPL M014 1.0 · Texte juridique
+# GMPL-Modpack-NonCommercial-NoAI-NoAnthropic-M014 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M014-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M092 1.0 · Texte juridique
+# GMPL-Original-FreeAccess-NoAnthropic-M092 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M092-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M038 1.0 · Legal Code
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-M038 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M038-1.0`
 

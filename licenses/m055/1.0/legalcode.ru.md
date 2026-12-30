@@ -1,4 +1,4 @@
-# GMPL M055 1.0 · Текст лицензии
+# GMPL-Share-NonCommercial-NoRehosting-M055 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M055-1.0`
 

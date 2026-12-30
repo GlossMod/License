@@ -1,4 +1,4 @@
-# GMPL M044 1.0 · Lizenztext
+# GMPL-Original-NonCommercial-NoAI-M044 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M044-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M211 1.0 · Lizenztext
+# GMPL-Standalone-NoRehosting-NoAnthropic-M211 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M211-1.0`
 

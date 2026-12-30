@@ -1,4 +1,4 @@
-# GMPL M038 1.0 · Texte juridique
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-M038 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M038-1.0`
 

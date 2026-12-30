@@ -1,4 +1,4 @@
-# GMPL M207 1.0 · License Deed
+# GMPL-Share-NoAI-NoAnthropic-M207 1.0 · License Deed
 
 [Legal Code](legalcode.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt) · [All licenses](../../../docs/1.0/index.en.md)
 

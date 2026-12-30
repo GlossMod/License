@@ -1,4 +1,4 @@
-# GMPL M123 1.0 · Текст лицензии
+# GMPL-Standalone-FreeAccess-M123 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M123-1.0`
 

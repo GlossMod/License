@@ -1,4 +1,4 @@
-# GMPL M111 1.0 · Lizenztext
+# GMPL-Share-FreeAccess-NoAI-M111 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M111-1.0`
 

@@ -1,4 +1,4 @@
-GMPL M031 1.0 | GMPL-M031-1.0
+GMPL-Share-NonCommercial-NoAnthropic-M031 1.0 | GMPL-M031-1.0
 Game Mod Public License · Лицензионное уведомление для мода
 
 Мод и версия: [   ]

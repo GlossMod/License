@@ -1,4 +1,4 @@
-# GMPL M083 1.0 · Lizenztext
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAnthropic-M083 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M083-1.0`
 

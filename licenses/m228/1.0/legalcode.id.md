@@ -1,4 +1,4 @@
-# GMPL M228 1.0 · Teks Lisensi
+# GMPL-Original-NoRehosting-NoAI-M228 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M228-1.0`
 

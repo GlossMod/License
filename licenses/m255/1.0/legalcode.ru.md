@@ -1,4 +1,4 @@
-# GMPL M255 1.0 · Текст лицензии
+# GMPL-Open-M255 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M255-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M081 1.0 · ライセンス条文
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M081 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M081-1.0`
 

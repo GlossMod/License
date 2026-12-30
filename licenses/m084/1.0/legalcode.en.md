@@ -1,4 +1,4 @@
-# GMPL M084 1.0 · Legal Code
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M084 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M084-1.0`
 

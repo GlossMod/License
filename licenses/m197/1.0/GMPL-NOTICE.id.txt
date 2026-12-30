@@ -1,4 +1,4 @@
-GMPL M197 1.0 | GMPL-M197-1.0
+GMPL-Original-NoRehosting-NoAI-NoAnthropic-M197 1.0 | GMPL-M197-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

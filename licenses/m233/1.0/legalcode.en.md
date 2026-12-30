@@ -1,4 +1,4 @@
-# GMPL M233 1.0 · Legal Code
+# GMPL-Original-NoAI-M233 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M233-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M110 1.0 · 라이선스 전문
+# GMPL-Modpack-FreeAccess-NoAI-M110 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M110-1.0`
 

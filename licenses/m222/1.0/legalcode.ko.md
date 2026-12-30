@@ -1,4 +1,4 @@
-# GMPL M222 1.0 · 라이선스 전문
+# GMPL-Modpack-NoAnthropic-M222 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M222-1.0`
 

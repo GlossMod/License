@@ -1,4 +1,4 @@
-# GMPL M227 1.0 · Texte juridique
+# GMPL-Standalone-NoRehosting-NoAI-M227 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M227-1.0`
 

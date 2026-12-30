@@ -1,4 +1,4 @@
-# GMPL M094 1.0 · Teks Lisensi
+# GMPL-Modpack-FreeAccess-NoAnthropic-M094 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M094-1.0`
 

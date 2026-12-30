@@ -1,4 +1,4 @@
-GMPL M255 1.0 | GMPL-M255-1.0
+GMPL-Open-M255 1.0 | GMPL-M255-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

@@ -1,4 +1,4 @@
-# GMPL M209 1.0 · Текст лицензии
+# GMPL-Original-NoRehosting-NoAnthropic-M209 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M209-1.0`
 

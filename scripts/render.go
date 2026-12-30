@@ -35,14 +35,22 @@ func matrixEditions() []edition {
 	var result []edition
 	for mask := 0; mask < 256; mask++ {
 		granted := make(map[string]bool)
-		for i, key := range rights { granted[key] = mask&(1<<i) != 0 }
+		for i, key := range rights {
+			granted[key] = mask&(1<<i) != 0
+		}
 		distribution := granted["R"] || granted["P"]
 		granted["H"] = granted["H"] && distribution
 		granted["F"] = granted["F"] && granted["C"] && distribution
 		bits := 0
-		for i, key := range rights { if granted[key] { bits |= 1 << i } }
+		for i, key := range rights {
+			if granted[key] {
+				bits |= 1 << i
+			}
+		}
 		key := fmt.Sprintf("M%03d", bits)
-		if seen[key] { continue }
+		if seen[key] {
+			continue
+		}
 		seen[key] = true
 		matrixGranted[key] = granted
 		result = append(result, edition{Code: key,
@@ -59,6 +67,48 @@ type terms struct {
 	Granted              map[string]bool
 }
 
+func matrixDisplayName(code string, granted map[string]bool) string {
+	parts := []string{}
+	all := true
+	for _, key := range rights {
+		if !granted[key] {
+			all = false
+			break
+		}
+	}
+	if all {
+		parts = append(parts, "Open")
+	} else {
+		switch {
+		case !granted["M"]:
+			parts = append(parts, "Original")
+		case !granted["R"] && !granted["P"]:
+			parts = append(parts, "Personal")
+		case granted["R"] && !granted["P"]:
+			parts = append(parts, "Standalone")
+		case granted["P"] && !granted["R"]:
+			parts = append(parts, "Modpack")
+		default:
+			parts = append(parts, "Share")
+		}
+		if !granted["C"] {
+			parts = append(parts, "NonCommercial")
+		} else if !granted["F"] {
+			parts = append(parts, "FreeAccess")
+		}
+		if !granted["H"] && (granted["R"] || granted["P"]) {
+			parts = append(parts, "NoRehosting")
+		}
+		if !granted["AI"] {
+			parts = append(parts, "NoAI")
+		}
+		if !granted["AN"] {
+			parts = append(parts, "NoAnthropic")
+		}
+	}
+	return "GMPL-" + strings.Join(parts, "-") + "-" + code
+}
+
 // Start with BY and apply each restriction before deriving the dependent rights.
 func licenseTerms(code string) (terms, error) {
 	t := terms{
@@ -71,8 +121,13 @@ func licenseTerms(code string) (terms, error) {
 	}
 	if strings.HasPrefix(code, "M") {
 		granted, ok := matrixGranted[code]
-		if !ok { return terms{}, fmt.Errorf("unknown matrix edition %q", code) }
-		for key, value := range granted { t.Granted[key] = value }
+		if !ok {
+			return terms{}, fmt.Errorf("unknown matrix edition %q", code)
+		}
+		for key, value := range granted {
+			t.Granted[key] = value
+		}
+		t.Name = matrixDisplayName(code, granted) + " " + version
 		return t, nil
 	}
 	parts := strings.Split(code, "-")
@@ -206,7 +261,9 @@ func loadLocales(dir string, catalog []edition) ([]locale, error) {
 			l.T["editions"] = summaries
 		} else if editions, ok := l.T["editions"].(map[string]any); ok {
 			for _, e := range catalog {
-				if _, exists := editions[e.Code]; !exists { editions[e.Code] = []any{"Fixed permission combination.", "Check the permission table."} }
+				if _, exists := editions[e.Code]; !exists {
+					editions[e.Code] = []any{"Fixed permission combination.", "Check the permission table."}
+				}
 			}
 		}
 		locales = append(locales, l)

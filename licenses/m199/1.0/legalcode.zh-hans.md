@@ -1,4 +1,4 @@
-# GMPL M199 1.0 · 法律文本
+# GMPL-Share-NoRehosting-NoAI-NoAnthropic-M199 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M199-1.0`
 

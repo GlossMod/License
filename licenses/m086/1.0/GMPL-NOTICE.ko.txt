@@ -1,4 +1,4 @@
-GMPL M086 1.0 | GMPL-M086-1.0
+GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic-M086 1.0 | GMPL-M086-1.0
 Game Mod Public License · 모드 이용허락 고지문
 
 모드 이름과 버전: [   ]

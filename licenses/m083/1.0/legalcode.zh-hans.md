@@ -1,4 +1,4 @@
-# GMPL M083 1.0 · 法律文本
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAnthropic-M083 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M083-1.0`
 

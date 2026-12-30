@@ -1,4 +1,4 @@
-# GMPL M244 1.0 · Teks Lisensi
+# GMPL-Original-NoRehosting-M244 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M244-1.0`
 

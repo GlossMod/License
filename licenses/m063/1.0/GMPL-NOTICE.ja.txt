@@ -1,4 +1,4 @@
-GMPL M063 1.0 | GMPL-M063-1.0
+GMPL-Share-NonCommercial-M063 1.0 | GMPL-M063-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

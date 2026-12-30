@@ -1,4 +1,4 @@
-# GMPL M255 1.0 · 法律文本
+# GMPL-Open-M255 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M255-1.0`
 

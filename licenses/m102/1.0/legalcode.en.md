@@ -1,4 +1,4 @@
-# GMPL M102 1.0 · Legal Code
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-M102 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M102-1.0`
 

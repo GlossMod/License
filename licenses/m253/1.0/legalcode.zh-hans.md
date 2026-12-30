@@ -1,4 +1,4 @@
-# GMPL M253 1.0 · 法律文本
+# GMPL-Original-M253 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M253-1.0`
 

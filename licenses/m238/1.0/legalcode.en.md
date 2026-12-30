@@ -1,4 +1,4 @@
-# GMPL M238 1.0 · Legal Code
+# GMPL-Modpack-NoAI-M238 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M238-1.0`
 

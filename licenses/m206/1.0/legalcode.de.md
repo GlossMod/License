@@ -1,4 +1,4 @@
-# GMPL M206 1.0 · Lizenztext
+# GMPL-Modpack-NoAI-NoAnthropic-M206 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M206-1.0`
 

@@ -1,4 +1,4 @@
-GMPL M048 1.0 | GMPL-M048-1.0
+GMPL-Original-NonCommercial-M048 1.0 | GMPL-M048-1.0
 Game Mod Public License · Лицензионное уведомление для мода
 
 Мод и версия: [   ]

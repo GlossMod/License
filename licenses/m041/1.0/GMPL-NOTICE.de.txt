@@ -1,4 +1,4 @@
-GMPL M041 1.0 | GMPL-M041-1.0
+GMPL-Original-NonCommercial-NoAI-M041 1.0 | GMPL-M041-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

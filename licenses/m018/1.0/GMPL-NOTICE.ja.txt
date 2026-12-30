@@ -1,4 +1,4 @@
-GMPL M018 1.0 | GMPL-M018-1.0
+GMPL-Personal-NonCommercial-NoAnthropic-M018 1.0 | GMPL-M018-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

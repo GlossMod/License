@@ -1,4 +1,4 @@
-# GMPL M089 1.0 · ライセンス条文
+# GMPL-Original-FreeAccess-NoAnthropic-M089 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M089-1.0`
 

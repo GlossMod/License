@@ -1,4 +1,4 @@
-# GMPL M054 1.0 · Résumé de la licence
+# GMPL-Modpack-NonCommercial-NoRehosting-M054 1.0 · Résumé de la licence
 
 [Texte juridique](legalcode.fr.md) · [Avis de licence du mod](GMPL-NOTICE.fr.txt) · [Toutes les licences](../../../docs/1.0/index.fr.md)
 

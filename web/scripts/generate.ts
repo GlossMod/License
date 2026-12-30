@@ -77,6 +77,25 @@ function templateDefaults(notice: string): Permissions {
   return Object.fromEntries(keys.map((k) => [k, false])) as Permissions
 }
 
+function matrixDisplayName(code: string, permissions: Permissions) {
+  const all = keys.every(key => permissions[key])
+  const parts: string[] = []
+  if (all) parts.push('Open')
+  else {
+    if (!permissions.M) parts.push('Original')
+    else if (!permissions.R && !permissions.P) parts.push('Personal')
+    else if (permissions.R && !permissions.P) parts.push('Standalone')
+    else if (permissions.P && !permissions.R) parts.push('Modpack')
+    else parts.push('Share')
+    if (!permissions.C) parts.push('NonCommercial')
+    else if (!permissions.F) parts.push('FreeAccess')
+    if (!permissions.H && (permissions.R || permissions.P)) parts.push('NoRehosting')
+    if (!permissions.AI) parts.push('NoAI')
+    if (!permissions.AN) parts.push('NoAnthropic')
+  }
+  return `GMPL-${parts.join('-')}-${code}`
+}
+
 function writeJson(path: string, value: unknown) {
   writeFileSync(path, JSON.stringify(value, null, 2) + '\n')
 }
@@ -99,7 +118,7 @@ for (const slug of readdirSync('../licenses')) {
   if (!existsSync(source)) continue
   const noticePath = join(source, 'GMPL-NOTICE.txt')
   if (!existsSync(noticePath)) continue
-  const code = readFileSync(noticePath, 'utf8').match(/^GMPL ([A-Z0-9-]+) 1\.0 \|/)?.[1]
+  const code = readFileSync(noticePath, 'utf8').match(/\| GMPL-([A-Z0-9-]+)-1\.0\s*$/m)?.[1]
   if (!code || known.has(code) || code === 'CUSTOM') continue
   const description = (tag: string) => {
     const deed = readFileSync(join(source, `deed.${tag}.md`), 'utf8')
@@ -123,7 +142,7 @@ const editions = catalog.map(({ code, zh, en }) => {
   const template = code === 'CUSTOM'
   const legal = readFileSync(join(source, 'legalcode.zh-hans.md'), 'utf8')
   const notice = readFileSync(join(source, 'GMPL-NOTICE.txt'), 'utf8')
-  assert(legal.includes(id) && notice.startsWith(`GMPL ${code} ${version} | ${id}\n`), id)
+  assert(legal.includes(id) && notice.includes(`GMPL-${code}-${version}`), id)
   const permissions = template ? null : readPermissions(code, legal)
   if (permissions) {
     // Stop the build if only one of the source documents was updated.
@@ -137,7 +156,7 @@ const editions = catalog.map(({ code, zh, en }) => {
     return { deed, legalCode: deed + 'legalcode/' }
   }
   const license = {
-    code, slug, version, id, zh, en, displayName: displayNames[code] ?? { zh: `GMPL-${code}`, en: `GMPL-${code}` },
+    code, slug, version, id, zh, en, displayName: displayNames[code] ?? (permissions ? { zh: matrixDisplayName(code, permissions), en: matrixDisplayName(code, permissions) } : { zh: `GMPL-${code}`, en: `GMPL-${code}` }),
     kind: template ? 'template' : 'fixed',
     status: 'draft',
     authoritativeLanguage: 'zh-Hans',

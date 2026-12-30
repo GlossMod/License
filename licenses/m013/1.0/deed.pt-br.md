@@ -1,4 +1,4 @@
-# GMPL M013 1.0 · Resumo da licença
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M013 1.0 · Resumo da licença
 
 [Texto legal](legalcode.pt-br.md) · [Aviso de licença do mod](GMPL-NOTICE.pt-br.txt) · [Todas as licenças](../../../docs/1.0/index.pt-br.md)
 

@@ -1,4 +1,4 @@
-# GMPL M230 1.0 · License Deed
+# GMPL-Modpack-NoRehosting-NoAI-M230 1.0 · License Deed
 
 [Legal Code](legalcode.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt) · [All licenses](../../../docs/1.0/index.en.md)
 

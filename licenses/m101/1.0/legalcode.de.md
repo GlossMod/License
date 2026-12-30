@@ -1,4 +1,4 @@
-# GMPL M101 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-M101 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M101-1.0`
 

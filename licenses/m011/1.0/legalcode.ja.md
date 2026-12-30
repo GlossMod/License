@@ -1,4 +1,4 @@
-# GMPL M011 1.0 · ライセンス条文
+# GMPL-Standalone-NonCommercial-NoAI-NoAnthropic-M011 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M011-1.0`
 

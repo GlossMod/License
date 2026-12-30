@@ -1,4 +1,4 @@
-# GMPL M000 1.0 · Lizenztext
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M000 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M000-1.0`
 

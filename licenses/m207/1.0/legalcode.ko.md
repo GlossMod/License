@@ -1,4 +1,4 @@
-# GMPL M207 1.0 · 라이선스 전문
+# GMPL-Share-NoAI-NoAnthropic-M207 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M207-1.0`
 

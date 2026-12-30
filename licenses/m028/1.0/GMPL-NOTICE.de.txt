@@ -1,4 +1,4 @@
-GMPL M028 1.0 | GMPL-M028-1.0
+GMPL-Original-NonCommercial-NoAnthropic-M028 1.0 | GMPL-M028-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

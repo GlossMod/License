@@ -1,4 +1,4 @@
-# GMPL M231 1.0 · Lizenztext
+# GMPL-Share-NoRehosting-NoAI-M231 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M231-1.0`
 

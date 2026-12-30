@@ -1,4 +1,4 @@
-# GMPL M225 1.0 · ライセンス条文
+# GMPL-Original-NoRehosting-NoAI-M225 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M225-1.0`
 

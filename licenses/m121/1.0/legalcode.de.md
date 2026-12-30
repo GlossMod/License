@@ -1,4 +1,4 @@
-# GMPL M121 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-M121 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M121-1.0`
 

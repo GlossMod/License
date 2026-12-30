@@ -1,4 +1,4 @@
-GMPL M038 1.0 | GMPL-M038-1.0
+GMPL-Modpack-NonCommercial-NoRehosting-NoAI-M038 1.0 | GMPL-M038-1.0
 Game Mod Public License · Avis de licence du mod
 
 Mod et version: [   ]

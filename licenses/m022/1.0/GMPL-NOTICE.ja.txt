@@ -1,4 +1,4 @@
-GMPL M022 1.0 | GMPL-M022-1.0
+GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic-M022 1.0 | GMPL-M022-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

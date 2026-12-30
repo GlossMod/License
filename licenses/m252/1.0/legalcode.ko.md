@@ -1,4 +1,4 @@
-# GMPL M252 1.0 · 라이선스 전문
+# GMPL-Original-M252 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M252-1.0`
 

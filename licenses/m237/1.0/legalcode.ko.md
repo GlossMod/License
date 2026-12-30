@@ -1,4 +1,4 @@
-# GMPL M237 1.0 · 라이선스 전문
+# GMPL-Original-NoAI-M237 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M237-1.0`
 

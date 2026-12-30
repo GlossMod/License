@@ -1,4 +1,4 @@
-# GMPL M207 1.0 · 法律文本
+# GMPL-Share-NoAI-NoAnthropic-M207 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M207-1.0`
 

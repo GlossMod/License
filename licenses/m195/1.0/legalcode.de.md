@@ -1,4 +1,4 @@
-# GMPL M195 1.0 · Lizenztext
+# GMPL-Standalone-NoRehosting-NoAI-NoAnthropic-M195 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M195-1.0`
 

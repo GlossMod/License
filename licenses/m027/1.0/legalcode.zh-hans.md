@@ -1,4 +1,4 @@
-# GMPL M027 1.0 · 法律文本
+# GMPL-Standalone-NonCommercial-NoAnthropic-M027 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M027-1.0`
 

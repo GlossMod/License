@@ -1,4 +1,4 @@
-# GMPL M017 1.0 · Legal Code
+# GMPL-Original-NonCommercial-NoRehosting-NoAnthropic-M017 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M017-1.0`
 

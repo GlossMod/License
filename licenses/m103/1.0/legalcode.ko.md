@@ -1,4 +1,4 @@
-# GMPL M103 1.0 · 라이선스 전문
+# GMPL-Share-FreeAccess-NoRehosting-NoAI-M103 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M103-1.0`
 

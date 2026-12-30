@@ -1,4 +1,4 @@
-# GMPL M116 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-NoRehosting-M116 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M116-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M080 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoAnthropic-M080 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M080-1.0`
 

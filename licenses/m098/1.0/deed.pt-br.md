@@ -1,4 +1,4 @@
-# GMPL M098 1.0 · Resumo da licença
+# GMPL-Personal-FreeAccess-NoAI-M098 1.0 · Resumo da licença
 
 [Texto legal](legalcode.pt-br.md) · [Aviso de licença do mod](GMPL-NOTICE.pt-br.txt) · [Todas as licenças](../../../docs/1.0/index.pt-br.md)
 

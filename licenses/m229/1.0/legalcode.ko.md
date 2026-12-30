@@ -1,4 +1,4 @@
-# GMPL M229 1.0 · 라이선스 전문
+# GMPL-Original-NoRehosting-NoAI-M229 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M229-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M059 1.0 · Текст лицензии
+# GMPL-Standalone-NonCommercial-M059 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M059-1.0`
 

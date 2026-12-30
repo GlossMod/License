@@ -1,4 +1,4 @@
-# GMPL M219 1.0 · Texto legal
+# GMPL-Standalone-NoAnthropic-M219 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M219-1.0`
 

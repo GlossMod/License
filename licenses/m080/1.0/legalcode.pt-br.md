@@ -1,4 +1,4 @@
-# GMPL M080 1.0 · Texto legal
+# GMPL-Original-FreeAccess-NoAnthropic-M080 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M080-1.0`
 

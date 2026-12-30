@@ -1,4 +1,4 @@
-# GMPL M045 1.0 · Текст лицензии
+# GMPL-Original-NonCommercial-NoAI-M045 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M045-1.0`
 

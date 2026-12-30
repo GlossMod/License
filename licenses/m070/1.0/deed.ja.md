@@ -1,4 +1,4 @@
-# GMPL M070 1.0 · ライセンスの概要
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic-M070 1.0 · ライセンスの概要
 
 [ライセンス条文](legalcode.ja.md) · [Modの利用許諾表示](GMPL-NOTICE.ja.txt) · [ライセンス一覧](../../../docs/1.0/index.ja.md)
 

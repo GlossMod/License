@@ -1,4 +1,4 @@
-# GMPL M068 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic-M068 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M068-1.0`
 

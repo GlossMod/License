@@ -1,4 +1,4 @@
-# GMPL M214 1.0 · 라이선스 전문
+# GMPL-Modpack-NoRehosting-NoAnthropic-M214 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M214-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M048 1.0 · ライセンス条文
+# GMPL-Original-NonCommercial-M048 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M048-1.0`
 

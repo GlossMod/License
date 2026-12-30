@@ -1,4 +1,4 @@
-# GMPL M107 1.0 · 法律文本
+# GMPL-Standalone-FreeAccess-NoAI-M107 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M107-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL M070 1.0 · Текст лицензии
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic-M070 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M070-1.0`
 

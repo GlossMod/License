@@ -1,4 +1,4 @@
-# GMPL M086 1.0 · Текст лицензии
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic-M086 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M086-1.0`
 

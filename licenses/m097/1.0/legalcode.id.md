@@ -1,4 +1,4 @@
-# GMPL M097 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-M097 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M097-1.0`
 

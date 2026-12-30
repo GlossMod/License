@@ -1,4 +1,4 @@
-# GMPL M114 1.0 · Teks Lisensi
+# GMPL-Personal-FreeAccess-M114 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M114-1.0`
 

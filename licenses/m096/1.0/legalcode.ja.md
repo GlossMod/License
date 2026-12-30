@@ -1,4 +1,4 @@
-# GMPL M096 1.0 · ライセンス条文
+# GMPL-Original-FreeAccess-NoAI-M096 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M096-1.0`
 

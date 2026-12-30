@@ -1,4 +1,4 @@
-# GMPL M222 1.0 · 法律文本
+# GMPL-Modpack-NoAnthropic-M222 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M222-1.0`
 

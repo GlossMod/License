@@ -1,4 +1,4 @@
-# GMPL M062 1.0 · Legal Code
+# GMPL-Modpack-NonCommercial-M062 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M062-1.0`
 

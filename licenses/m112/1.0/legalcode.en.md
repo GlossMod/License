@@ -1,4 +1,4 @@
-# GMPL M112 1.0 · Legal Code
+# GMPL-Original-FreeAccess-M112 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M112-1.0`
 

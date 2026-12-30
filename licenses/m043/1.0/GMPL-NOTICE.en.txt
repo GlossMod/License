@@ -1,4 +1,4 @@
-GMPL M043 1.0 | GMPL-M043-1.0
+GMPL-Standalone-NonCommercial-NoAI-M043 1.0 | GMPL-M043-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

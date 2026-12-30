@@ -1,4 +1,4 @@
-# GMPL M046 1.0 · Legal Code
+# GMPL-Modpack-NonCommercial-NoAI-M046 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M046-1.0`
 

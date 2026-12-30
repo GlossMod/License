@@ -1,4 +1,4 @@
-# GMPL M032 1.0 · Texte juridique
+# GMPL-Original-NonCommercial-NoAI-M032 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M032-1.0`
 

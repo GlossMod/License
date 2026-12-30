@@ -1,4 +1,4 @@
-# GMPL M002 1.0 · ライセンス条文
+# GMPL-Personal-NonCommercial-NoAI-NoAnthropic-M002 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M002-1.0`
 

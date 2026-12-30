@@ -1,4 +1,4 @@
-# GMPL M067 1.0 · 라이선스 전문
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAI-NoAnthropic-M067 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M067-1.0`
 

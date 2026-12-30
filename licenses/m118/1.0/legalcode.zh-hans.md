@@ -1,4 +1,4 @@
-# GMPL M118 1.0 · 法律文本
+# GMPL-Modpack-FreeAccess-NoRehosting-M118 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M118-1.0`
 

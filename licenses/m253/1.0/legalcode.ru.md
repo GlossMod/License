@@ -1,4 +1,4 @@
-# GMPL M253 1.0 · Текст лицензии
+# GMPL-Original-M253 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M253-1.0`
 

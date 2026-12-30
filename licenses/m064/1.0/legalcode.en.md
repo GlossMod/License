@@ -1,4 +1,4 @@
-# GMPL M064 1.0 · Legal Code
+# GMPL-Original-FreeAccess-NoAI-NoAnthropic-M064 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M064-1.0`
 

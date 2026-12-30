@@ -1,4 +1,4 @@
-# GMPL M098 1.0 · Texte juridique
+# GMPL-Personal-FreeAccess-NoAI-M098 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M098-1.0`
 

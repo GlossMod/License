@@ -1,4 +1,4 @@
-# GMPL M247 1.0 · 라이선스 전문
+# GMPL-Share-NoRehosting-M247 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M247-1.0`
 

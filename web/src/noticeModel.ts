@@ -44,7 +44,7 @@ export function buildNotice(
   referenceText = '见发布页或随包说明 / See the release page or bundled notes',
 ) {
   const defaultReference = '见发布页或随包说明 / See the release page or bundled notes'
-  if (!template.startsWith(`GMPL ${license.code} ${license.version} | ${license.id}\n`)) {
+  if (!template.split('\n', 1)[0].includes(`| ${license.id}`)) {
     throw new Error('Mismatched GMPL notice template')
   }
   const work = { name: input.name?.trim() ?? '', author: input.author?.trim() ?? '', url: input.url?.trim() ?? '' }

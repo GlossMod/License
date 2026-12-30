@@ -1,4 +1,4 @@
-# GMPL M043 1.0 · Teks Lisensi
+# GMPL-Standalone-NonCommercial-NoAI-M043 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M043-1.0`
 

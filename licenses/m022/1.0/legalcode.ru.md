@@ -1,4 +1,4 @@
-# GMPL M022 1.0 · Текст лицензии
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic-M022 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M022-1.0`
 

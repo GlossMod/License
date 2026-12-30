@@ -28,7 +28,8 @@ try {
   assert.equal(await page.locator('.registrations a').count(), 2)
   assert.equal(await page.locator('.compare-bottom a').last().innerText(), 'JSON code')
   assert(await page.locator('img').evaluateAll(imgs => imgs.every(i => i instanceof HTMLImageElement && i.complete && i.naturalWidth > 0)))
-  for (const l of licenses) {
+  assert.equal(await page.locator('.matrix').getAttribute('data-total'), String(licenses.length))
+  for (const l of licenses.slice(0,25)) {
     const row = page.locator('tr[data-license="' + l.slug + '"]')
     assert.equal(await row.locator('.badge-column img').getAttribute('src'), '/licenses/' + l.slug + '/1.0/badge.svg')
     assert.equal(await row.locator('.badge-column a').getAttribute('href'), '/zh/licenses/' + l.slug + '/1.0/')
@@ -40,7 +41,7 @@ try {
   await page.getByRole('button',{name:'筛选'}).click()
   await page.getByRole('button',{name:'AI 使用 · 允许',exact:true}).click()
   await page.getByRole('button',{name:'Anthropic 自用 · 未授权',exact:true}).click()
-  assert.equal(await page.locator('tbody tr').count(), licenses.filter(l => l.permissions?.AI && !l.permissions?.AN).length)
+  assert.equal(await page.locator('tbody tr').count(), Math.min(25, licenses.filter(l => l.permissions?.AI && !l.permissions?.AN).length))
   await page.keyboard.press('Escape')
   await page.locator('tr[data-license="by-nan"] a').first().click()
   await page.locator('.document').waitFor()

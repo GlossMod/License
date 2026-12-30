@@ -1,4 +1,4 @@
-# GMPL M119 1.0 · Texte juridique
+# GMPL-Share-FreeAccess-NoRehosting-M119 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M119-1.0`
 

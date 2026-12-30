@@ -1,4 +1,4 @@
-# GMPL M237 1.0 · Texte juridique
+# GMPL-Original-NoAI-M237 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M237-1.0`
 

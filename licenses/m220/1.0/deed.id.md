@@ -1,4 +1,4 @@
-# GMPL M220 1.0 · Ringkasan Lisensi
+# GMPL-Original-NoAnthropic-M220 1.0 · Ringkasan Lisensi
 
 [Teks Lisensi](legalcode.id.md) · [Pemberitahuan Lisensi Mod](GMPL-NOTICE.id.txt) · [Semua lisensi](../../../docs/1.0/index.id.md)
 

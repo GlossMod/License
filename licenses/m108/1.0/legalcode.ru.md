@@ -1,4 +1,4 @@
-# GMPL M108 1.0 · Текст лицензии
+# GMPL-Original-FreeAccess-NoAI-M108 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M108-1.0`
 
