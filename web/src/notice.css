@@ -67,6 +67,16 @@
   line-height: 1.55;
   scroll-margin-top: 120px;
 }
+.license-picker { position: relative; z-index: 3 }
+.license-picker input { padding-right: 44px !important }
+.license-picker-toggle { position: absolute; right: 1px; top: 1px; width: 40px; height: 40px; display: grid; place-items: center; color: var(--muted); border-radius: 6px }
+.license-picker-toggle:hover { color: var(--primary); background: var(--soft) }
+.notice-license-native { position: absolute !important; width: 1px !important; height: 1px !important; opacity: 0 !important; pointer-events: none !important; overflow: hidden }
+.license-options { position: absolute; top: calc(100% + 7px); left: 0; right: 0; max-height: 360px; overflow: auto; padding: 5px; background: var(--surface); border: 1px solid var(--line); border-radius: 8px; box-shadow: var(--elevate) }
+.license-options button { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; width: 100%; padding: 9px 11px; color: var(--ink); text-align: left; border-radius: 5px }
+.license-options button:hover, .license-options button[aria-selected=true] { background: var(--tint); color: var(--primary) }
+.license-options button small { flex: none; color: var(--muted); font: 12px ui-monospace, monospace }
+.license-options-empty { padding: 13px 11px; color: var(--muted); font-size: 14px }
 
 .notice-form :is(input, select):focus {
   outline: 3px solid var(--tint);

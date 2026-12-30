@@ -91,16 +91,29 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
   const [params, setParams] = useSearchParams()
   const [submitted, setSubmitted] = useState(false)
   const [copyState, setCopyState] = useState<'idle' | 'success' | 'error'>('idle')
+  const [licenseSearch, setLicenseSearch] = useState('')
+  const [licenseOpen, setLicenseOpen] = useState(false)
   // A prerendered document cannot know the visitor's date or time zone.
   const date = useSyncExternalStore(watchDate, localDate, () => '')
   const license = params.getAll('license').length === 1
     ? licenses.find(item => item.slug === params.get('license')) : undefined
   const template = license && templateFor(license, lang)
+  const selectedLicenseLabel = license ? `${licenseName(license, lang)} · GMPL ${license.code} ${license.version}` : ''
+  useEffect(() => {
+    setLicenseSearch(selectedLicenseLabel)
+    setLicenseOpen(false)
+  }, [selectedLicenseLabel])
   const options = readOptions(params.getAll('options').length === 1 ? params.get('options') : null)
   const notice = license && template && buildNotice(
     license, template.text, fields, options, date, references[lang] ?? references.en,
   )
   const legal = license && `/${lang}/licenses/${license.slug}/${license.version}/legalcode/`
+  const searchTerm = licenseSearch.trim().toLowerCase()
+  const filteredLicenses = licenses.filter(item => {
+    if (!searchTerm || searchTerm === selectedLicenseLabel.toLowerCase()) return true
+    const name = licenseName(item, lang).toLowerCase()
+    return [name, item.code.toLowerCase(), item.id.toLowerCase(), item[lang === 'zh' ? 'zh' : 'en'].summary.toLowerCase()].some(value => value.includes(searchTerm))
+  }).slice(0, 60)
 
   useEffect(() => { setCopyState('idle') }, [notice?.preview])
 
@@ -167,7 +180,25 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
               <h2><label htmlFor="notice-license">{text.license}</label></h2>
               <Link to={`/${lang}/choose/`}>{text.choose} <ArrowUpRight size={15} /></Link>
             </div>
-            <select id="notice-license" value={license?.slug ?? ''} required onChange={e => setLicense(e.target.value)}>
+            <div className="license-picker">
+              <input id="notice-license-search" role="combobox" aria-label={text.license} aria-expanded={licenseOpen}
+                aria-controls="notice-license-options" autoComplete="off" value={licenseSearch}
+                placeholder={text.select} onFocus={() => setLicenseOpen(true)}
+                onChange={event => { setLicenseSearch(event.target.value); setLicenseOpen(true) }}
+                onKeyDown={event => {
+                  if (event.key === 'Escape') { setLicenseSearch(selectedLicenseLabel); setLicenseOpen(false) }
+                  if (event.key === 'Enter' && filteredLicenses[0]) { setLicense(filteredLicenses[0].slug); setLicenseOpen(false) }
+                }} />
+              <button type="button" className="license-picker-toggle" aria-label={text.select} onClick={() => setLicenseOpen(value => !value)}><ChevronDown size={17}/></button>
+              {licenseOpen && <div id="notice-license-options" className="license-options" role="listbox">
+                {!filteredLicenses.length && <div className="license-options-empty">{labels[lang].notFound}</div>}
+                {filteredLicenses.map(item => <button type="button" role="option" aria-selected={item.slug === license?.slug} key={item.id}
+                  onMouseDown={event => event.preventDefault()} onClick={() => { setLicense(item.slug); setLicenseOpen(false) }}>
+                  <strong>{licenseName(item, lang)}</strong><small>GMPL {item.code} {item.version}</small>
+                </button>)}
+              </div>}
+            </div>
+            <select id="notice-license" className="notice-license-native" value={license?.slug ?? ''} required onChange={e => setLicense(e.target.value)} aria-hidden="true" tabIndex={-1}>
               <option value="">{text.select}</option>
               {licenses.map(item => <option key={item.id} value={item.slug}>{licenseName(item, lang)} · GMPL {item.code} {item.version}</option>)}
             </select>
