@@ -27,7 +27,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['复制带链接的 SVG 徽章', '根据发布平台支持的格式，在选择器中直接复制 HTML 或 Markdown 代码。代码已包含徽章图片和摘要链接。'],
     example: '示例',
     release: ['嵌入发布页', '将代码粘贴到 Mod 介绍或 README，预览并点击徽章核对链接。下载前还须显著列出作者和原作者署名、各自的作品原址、完整许可标识、重要限制及法律文本入口。'],
-    bundle: ['随包附上声明和法律文本', '徽章不能代替授权声明。在授权声明页填写作品版本和你有权许可的文件，自动生成 GMPL-NOTICE.txt，连同同版 legalcode.zh-hans.md 一起发布。适用范围和权限以声明和法律文本为准。'],
+    bundle: ['随包附上声明和法律文本', '徽章不能代替授权声明。填写作品名和作者即可生成 GMPL-NOTICE.txt，网址选填，日期自动填入。请在发布页或随包说明中标明作品版本和授权范围，将声明与对应的 legalcode.zh-hans.md 随包附上，无需手动维护长文。'],
     previous: '采用旧版 GMPL-1.0 的作品仍适用发布时的条款和声明。',
     glossary: '许可标识速查',
     terms: {
@@ -49,7 +49,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Copy the linked SVG badge', 'Copy the HTML or Markdown snippet directly from the chooser, depending on what your platform supports. It includes the badge and a link to the Deed.'],
     example: 'Example',
     release: ['Embed it on your release page', 'Paste the code into the Mod description or README. Preview the page and test the link. Before download, prominently display all author and upstream credits, their release URLs, the full license ID, key restrictions and a link to the Legal Code.'],
-    bundle: ['Include the notice and Legal Code', 'A badge does not replace your notice. On the license notice page, enter the version and files you can license. Generate GMPL-NOTICE.txt and ship it with the matching legalcode.zh-hans.md. The notice and Legal Code determine scope and permissions.'],
+    bundle: ['Include the notice and Legal Code', 'A badge does not replace the notice. Enter the Mod name and author to generate GMPL-NOTICE.txt. The URL is optional and the date is filled in automatically. Specify the version and scope on the release page or in the bundled notes. Include the notice and matching legalcode.zh-hans.md without rewriting the terms.'],
     previous: 'Releases under the earlier GMPL-1.0 keep their original terms and notice.',
     glossary: 'License codes',
     terms: {
@@ -71,7 +71,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['リンク付き SVG バッジをコピーする', '公開先が対応する形式に合わせて、選択画面から HTML または Markdown のコードをコピーします。バッジと概要へのリンクが含まれています。'],
     example: '例',
     release: ['公開ページに埋め込む', 'Mod の説明欄か README に貼り付け、プレビューでリンク先を確認します。ダウンロード前に作者と各原作者の名前、各公開元 URL、完全なライセンス識別子、主な制限、本文へのリンクを目立つ場所に示します。'],
-    bundle: ['声明と本文を同梱する', 'バッジは許諾声明の代わりにはなりません。声明のページでバージョンと許諾できるファイルを入力し、生成された GMPL-NOTICE.txt と同じ版の legalcode.zh-hans.md を同梱します。対象範囲と許諾内容は声明と本文で決まります。'],
+    bundle: ['声明と本文を同梱する', 'バッジは許諾声明の代わりにはなりません。作品名と作者名で GMPL-NOTICE.txt を生成できます。URL は任意で、日付は自動入力されます。公開ページか同梱の説明に作品のバージョンと許諾範囲を明記し、声明と対応する legalcode.zh-hans.md を同梱してください。条文の書き写しは不要です。'],
     previous: '旧版 GMPL-1.0 の作品には、公開時の条文と声明が引き続き適用されます。',
     glossary: '識別子の意味',
     terms: {
@@ -93,7 +93,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['링크가 포함된 SVG 배지 복사', '게시 플랫폼에 맞춰 선택 화면에서 HTML 또는 Markdown 코드를 바로 복사하세요. 배지 이미지와 요약 링크가 함께 들어 있습니다.'],
     example: '예시',
     release: ['배포 페이지에 삽입', '모드 설명이나 README에 코드를 붙여 넣고 미리 보기에서 링크를 확인하세요. 다운로드 전에 제작자와 각 원작자의 이름, 각 작품의 원본 주소, 전체 라이선스 식별자, 주요 제한 사항과 전문 링크를 눈에 띄게 표시하세요.'],
-    bundle: ['사용 허가서와 전문 첨부', '배지는 사용 허가서를 대신하지 않습니다. 사용 허가서 페이지에서 버전과 허가할 권리가 있는 파일을 입력하세요. 자동 생성된 GMPL-NOTICE.txt와 같은 버전의 legalcode.zh-hans.md를 동봉하세요. 범위와 권한은 허가서와 전문에 따릅니다.'],
+    bundle: ['사용 허가서와 전문 첨부', '배지는 사용 허가서를 대신하지 않습니다. 작품명과 제작자 이름을 입력하면 GMPL-NOTICE.txt가 생성됩니다. URL은 선택 사항이며 날짜는 자동으로 입력됩니다. 배포 페이지나 동봉한 안내문에 작품 버전과 허용 범위를 명시하고 허가서와 해당 legalcode.zh-hans.md를 함께 배포하세요. 약관 전문을 따로 작성할 필요는 없습니다.'],
     previous: '이전 버전 GMPL-1.0의 작품에는 배포 당시의 약관과 사용 허가서가 적용됩니다.',
     glossary: '라이선스 기호',
     terms: {
@@ -115,7 +115,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Copia la insignia SVG con enlace', 'Copia el código HTML o Markdown directamente desde el selector, según lo que admita tu plataforma. Incluye la imagen y el enlace al resumen.'],
     example: 'Ejemplo',
     release: ['Insértala en la página de publicación', 'Pega el código en la descripción del mod o en el README y prueba el enlace en la vista previa. Antes de la descarga, destaca los créditos de todos los autores y autores originales, sus URL, el identificador completo, las restricciones clave y un enlace al texto legal.'],
-    bundle: ['Adjunta el aviso y el texto legal', 'La insignia no sustituye al aviso. En la página del aviso, indica la versión y los archivos que puedes licenciar. Genera GMPL-NOTICE.txt y distribúyelo con el legalcode.zh-hans.md de la misma edición. El aviso y el texto legal determinan el alcance y los permisos.'],
+    bundle: ['Adjunta el aviso y el texto legal', 'La insignia no sustituye al aviso. Escribe el nombre del mod y el autor para generar GMPL-NOTICE.txt. La URL es opcional y la fecha se completa automáticamente. Especifica la versión y el alcance en la página de publicación o en las notas adjuntas. Incluye el aviso y el archivo legalcode.zh-hans.md correspondiente sin tener que transcribir las condiciones.'],
     previous: 'Las obras de la versión anterior GMPL-1.0 conservan el aviso y los términos originales.',
     glossary: 'Códigos de licencia',
     terms: {
@@ -137,7 +137,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Copier le badge SVG avec son lien', 'Copiez le code HTML ou Markdown directement depuis le sélecteur, selon le format accepté par votre plateforme. Il contient le badge et le lien vers le résumé.'],
     example: 'Exemple',
     release: ['Insérer le badge sur la page du mod', 'Collez le code dans la description ou le README et testez le lien dans l’aperçu. Avant le téléchargement, affichez clairement les crédits de tous les auteurs et auteurs d’origine, leurs URL, l’identifiant complet, les principales restrictions et un lien vers le texte juridique.'],
-    bundle: ['Joindre l’avis et le texte juridique', 'Le badge ne remplace pas l’avis. Sur la page de l’avis, indiquez la version et les fichiers que vous pouvez placer sous licence. Générez GMPL-NOTICE.txt et joignez le fichier legalcode.zh-hans.md de la même édition. L’avis et le texte juridique définissent la portée et les droits accordés.'],
+    bundle: ['Joindre l’avis et le texte juridique', 'Le badge ne remplace pas l’avis. Saisissez le nom du mod et de l’auteur pour générer GMPL-NOTICE.txt. L’URL est facultative et la date est remplie automatiquement. Précisez la version et la portée de la licence sur la page du mod ou dans les notes jointes. Joignez l’avis et le fichier legalcode.zh-hans.md correspondant, sans recopier les conditions.'],
     previous: 'Les œuvres sous la version antérieure GMPL-1.0 conservent leurs conditions et leur avis d’origine.',
     glossary: 'Codes de licence',
     terms: {
@@ -159,7 +159,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Verlinktes SVG-Badge kopieren', 'Kopiere den HTML- oder Markdown-Code direkt aus der Lizenzwahl, je nachdem, was deine Plattform unterstützt. Er enthält das Badge und den Link zur Kurzfassung.'],
     example: 'Beispiel',
     release: ['Auf der Mod-Seite einbinden', 'Füge den Code in die Beschreibung oder README ein und prüfe den Link in der Vorschau. Zeige vor dem Download alle Urheber einschließlich der ursprünglichen Autoren, ihre Veröffentlichungslinks, die vollständige Lizenzkennung, wichtige Einschränkungen und den Link zum Lizenztext deutlich an.'],
-    bundle: ['Lizenzhinweis und Text beilegen', 'Das Badge ersetzt nicht den Lizenzhinweis. Gib auf der Seite für den Lizenzhinweis die Version und die Dateien an, die du lizenzieren darfst. Lege die erzeugte GMPL-NOTICE.txt und die zugehörige legalcode.zh-hans.md bei. Hinweis und Lizenztext bestimmen Umfang und Rechte.'],
+    bundle: ['Lizenzhinweis und Text beilegen', 'Das Badge ersetzt den Lizenzhinweis nicht. Gib den Namen der Mod und des Urhebers ein, um GMPL-NOTICE.txt zu erstellen. Die URL ist optional, das Datum wird automatisch eingetragen. Nenne Version und Lizenzumfang auf der Mod-Seite oder in den beiliegenden Hinweisen. Lege den Lizenzhinweis und die passende legalcode.zh-hans.md bei, ohne die Bedingungen abzuschreiben.'],
     previous: 'Für Werke unter der früheren Version GMPL-1.0 gelten der ursprüngliche Lizenztext und Hinweis weiter.',
     glossary: 'Lizenzkürzel',
     terms: {
@@ -181,7 +181,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Copie o selo SVG com link', 'Copie o código HTML ou Markdown diretamente do seletor, conforme o formato aceito pela plataforma. O código inclui o selo e o link para o resumo.'],
     example: 'Exemplo',
     release: ['Insira o selo na página do mod', 'Cole o código na descrição ou no README e teste o link na prévia. Antes do download, destaque os créditos de todos os autores e autores originais, seus endereços de publicação, o identificador completo, as principais restrições e o link para o texto legal.'],
-    bundle: ['Inclua o aviso e o texto legal', 'O selo não substitui o aviso. Na página do aviso de licença, informe a versão e os arquivos que você pode licenciar. Gere GMPL-NOTICE.txt e inclua o arquivo legalcode.zh-hans.md da mesma edição. O aviso e o texto legal definem o escopo e as permissões.'],
+    bundle: ['Inclua o aviso e o texto legal', 'O selo não substitui o aviso. Informe o nome do mod e o autor para gerar GMPL-NOTICE.txt. A URL é opcional e a data é preenchida automaticamente. Indique a versão e o escopo da licença na página do mod ou nas notas que acompanham os arquivos. Inclua o aviso e o arquivo legalcode.zh-hans.md correspondente, sem precisar transcrever os termos.'],
     previous: 'As obras sob a versão anterior GMPL-1.0 mantêm os termos e o aviso originais.',
     glossary: 'Códigos da licença',
     terms: {
@@ -203,7 +203,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Скопируйте значок SVG со ссылкой', 'Прямо на странице подбора лицензии скопируйте код HTML или Markdown в зависимости от возможностей площадки. Код содержит значок и ссылку на краткое описание.'],
     example: 'Пример',
     release: ['Вставьте код на страницу мода', 'Добавьте код в описание или README и проверьте ссылку в режиме предпросмотра. До скачивания на видном месте укажите авторов, включая авторов исходных работ, ссылки на их публикации, полный идентификатор, основные ограничения и ссылку на текст лицензии.'],
-    bundle: ['Приложите уведомление и текст лицензии', 'Значок не заменяет уведомление. На странице уведомления укажите версию и файлы, которые вы вправе лицензировать. Приложите созданный GMPL-NOTICE.txt и соответствующий legalcode.zh-hans.md. Область действия и разрешения определяют уведомление и текст лицензии.'],
+    bundle: ['Приложите уведомление и текст лицензии', 'Значок не заменяет уведомление. Введите название мода и имя автора, чтобы создать GMPL-NOTICE.txt. Ссылка необязательна, дата подставляется автоматически. Укажите версию мода и область действия лицензии на странице публикации или в сопроводительных материалах. Приложите уведомление и соответствующий файл legalcode.zh-hans.md. Переписывать условия не нужно.'],
     previous: 'Для модов под прежней версией GMPL-1.0 сохраняются исходные условия и уведомление.',
     glossary: 'Коды лицензии',
     terms: {
@@ -225,7 +225,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Salin lencana SVG beserta tautannya', 'Salin kode HTML atau Markdown langsung dari pemilih lisensi sesuai format yang didukung platform. Kode berisi lencana dan tautan ke ringkasan.'],
     example: 'Contoh',
     release: ['Sematkan di halaman rilis', 'Tempel kode di deskripsi mod atau README, lalu uji tautan di pratinjau. Sebelum pengunduhan, tampilkan dengan jelas nama semua kreator dan kreator asli, URL rilis masing-masing, identitas lengkap lisensi, batasan utama dan tautan ke teks hukum.'],
-    bundle: ['Sertakan pernyataan dan teks hukum', 'Lencana tidak menggantikan pernyataan. Di halaman pernyataan lisensi, masukkan versi dan berkas yang berhak Anda lisensikan. Sertakan GMPL-NOTICE.txt yang dibuat otomatis bersama legalcode.zh-hans.md dari edisi yang sama. Cakupan dan izin mengikuti pernyataan dan teks hukum.'],
+    bundle: ['Sertakan pernyataan dan teks hukum', 'Lencana tidak menggantikan pernyataan. Isi nama mod dan kreator untuk membuat GMPL-NOTICE.txt. URL bersifat opsional dan tanggal terisi otomatis. Cantumkan versi mod dan cakupan lisensi di halaman rilis atau catatan dalam paket. Sertakan pernyataan dan berkas legalcode.zh-hans.md yang sesuai tanpa perlu menyalin ulang ketentuan.'],
     previous: 'Karya dengan versi lama GMPL-1.0 tetap mengikuti ketentuan dan pernyataan saat dirilis.',
     glossary: 'Kode lisensi',
     terms: {
@@ -247,7 +247,7 @@ const text: Record<Locale, GuideText> = {
     copy: ['Copia il badge SVG con il link', 'Copia il codice HTML o Markdown direttamente dal selettore, secondo il formato supportato dalla piattaforma. Il codice include il badge e il link al riepilogo.'],
     example: 'Esempio',
     release: ['Inseriscilo nella pagina della mod', 'Incolla il codice nella descrizione o nel README e prova il link nell’anteprima. Prima del download evidenzia i crediti degli autori e di ogni autore originale, gli URL di pubblicazione, l’identificatore completo, i limiti principali e un link al testo legale.'],
-    bundle: ['Allega avviso e testo legale', 'Il badge non sostituisce l’avviso. Nella pagina dell’avviso indica la versione e i file che puoi concedere in licenza. Genera GMPL-NOTICE.txt e allegalo insieme a legalcode.zh-hans.md della stessa edizione. L’avviso e il testo legale definiscono l’ambito e i permessi.'],
+    bundle: ['Allega avviso e testo legale', 'Il badge non sostituisce l’avviso. Inserisci il nome della mod e dell’autore per generare GMPL-NOTICE.txt. L’URL è facoltativo e la data viene compilata automaticamente. Indica versione e ambito della licenza nella pagina della mod o nelle note allegate. Includi l’avviso e il file legalcode.zh-hans.md corrispondente senza dover trascrivere le condizioni.'],
     previous: 'Le opere con la versione precedente GMPL-1.0 mantengono le condizioni e l’avviso originali.',
     glossary: 'Codici di licenza',
     terms: {
