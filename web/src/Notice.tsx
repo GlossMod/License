@@ -135,7 +135,8 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
       return
     }
     if (format !== 'copy') {
-      download(format === 'json' ? notice.workJSON : notice.preview, format, template?.file.replace(/\.txt$/, '') ?? 'GMPL-NOTICE')
+      download(format === 'json' ? notice.workJSON : notice.preview, format,
+        'license')
       return
     }
     try {

@@ -127,6 +127,7 @@ try {
   assert.equal(await page.evaluate(() => navigator.clipboard.readText()),preview)
   for (const index of [1,2]) {
     const [download] = await Promise.all([page.waitForEvent('download'),page.locator('.notice-actions button').nth(index).click()])
+    assert.equal(download.suggestedFilename(), index === 1 ? 'license.txt' : 'license.json')
     const file = await readFile(await download.path(),'utf8')
     if (index === 1) assert.equal(file,preview)
     else {
