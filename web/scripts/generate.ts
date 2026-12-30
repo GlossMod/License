@@ -1,0 +1,144 @@
+import assert from 'node:assert/strict'
+import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
+import { join } from 'node:path'
+import type { License, Permissions, Right } from '../src/data'
+
+const version = '1.0'
+const origin = 'https://license.glossmod.com'
+const output = 'public/licenses'
+const requiredFiles = [
+  'legalcode.zh-hans.md', 'legalcode.en.md', 'deed.zh-hans.md', 'deed.en.md', 'GMPL-NOTICE.txt',
+]
+const documentPattern = /^(?:(?:deed|legalcode)\.[a-z0-9-]+\.md|GMPL-NOTICE(?:\.[a-z0-9-]+)?\.txt)$/i
+
+function documents(directory: string, pattern: RegExp) {
+  return readdirSync(directory, { withFileTypes: true })
+    .filter((f) => f.isFile() && pattern.test(f.name))
+    .map((f) => f.name)
+    .sort()
+}
+
+const names: Record<Right, string> = {
+  R: 'Standalone redistribution',
+  M: 'Modification',
+  P: 'Modpack distribution',
+  H: 'Rehosting',
+  AI: 'AI use',
+  AN: 'Use by Anthropic for its own purposes',
+  C: 'Commercial use',
+  F: 'Paid distribution',
+}
+const keys = Object.keys(names) as Right[]
+
+// Section 4 of each authoritative text is the source of truth, not the suffixes.
+function readPermissions(code: string, text: string): Permissions {
+  const sections = text.split(/^## 4\. /m)
+  assert.equal(sections.length, 2, `${code}: missing or duplicate permission section`)
+  const section = sections[1].split(/^## 5\. /m)[0]
+  const rows = section.split('\n').filter((line) => line.startsWith('|')).slice(2)
+  assert.equal(rows.length, keys.length, `${code}: unexpected permission table`)
+  const result: Partial<Permissions> = {}
+  for (const line of rows) {
+    const row = line.match(/^\| [^|]+（([A-Z]+)） \| (允许|未授权) \|$/)
+    assert(row, `${code}: unrecognized permission row: ${line}`)
+    const key = row[1] as Right
+    assert(keys.includes(key) && !(key in result), `${code}: invalid or duplicate permission ${key}`)
+    result[key] = row[2] === '允许'
+  }
+  assert(keys.every((key) => key in result), `${code}: incomplete permission table`)
+  return result as Permissions
+}
+
+function templateDefaults(notice: string): Permissions {
+  const defaults = Array.from(notice.matchAll(/^([A-Z]+)=(YES|NO)\s/gm))
+  assert.deepEqual(defaults.map((m) => m[1]), keys)
+  assert(defaults.every((m) => m[2] === 'NO'), 'CUSTOM must not grant any option by default')
+  return Object.fromEntries(keys.map((k) => [k, false])) as Permissions
+}
+
+function writeJson(path: string, value: unknown) {
+  writeFileSync(path, JSON.stringify(value, null, 2) + '\n')
+}
+
+// The bilingual draft gives this example in prose; the multilingual one has a scenario table.
+function customDescription(tag: string) {
+  const deed = readFileSync(`../licenses/custom/${version}/deed.${tag}.md`, 'utf8').replaceAll('`', '')
+  const summary = deed.match(/^\*\*([^*\n]+YES[^*\n]+)\*\*/m)?.[1]
+  const example = deed.match(/^\| ([^|]+ \| M \+ R \+ H \| [^|]+) \|$/m)?.[1]
+    ?? deed.replaceAll('**', '').match(/^(?:例如，|For example, )[^\n]*?H=YES[。.]/m)?.[0]
+  assert(summary && example, `Unknown CUSTOM Deed format: ${tag}`)
+  return { summary, example }
+}
+
+type Entry = Pick<License, 'code' | 'zh' | 'en'>
+const catalog: Entry[] = JSON.parse(readFileSync(`../templates/${version}/catalog.json`, 'utf8'))
+catalog.push({ code: 'CUSTOM', zh: customDescription('zh-hans'), en: customDescription('en') })
+assert.equal(new Set(catalog.map((entry) => entry.code)).size, catalog.length, 'Duplicate edition')
+
+const editions = catalog.map(({ code, zh, en }) => {
+  assert(/^(BY(-[A-Z]+)*|CUSTOM)$/.test(code), 'Invalid edition code')
+  const slug = code.toLowerCase()
+  const id = `GMPL-${code}-${version}`
+  const source = join('../licenses', slug, version)
+  const target = join(output, slug, version)
+  const files = documents(source, documentPattern)
+  for (const file of requiredFiles) assert(files.includes(file), `${id}: missing ${file}`)
+  const template = code === 'CUSTOM'
+  const legal = readFileSync(join(source, 'legalcode.zh-hans.md'), 'utf8')
+  const notice = readFileSync(join(source, 'GMPL-NOTICE.txt'), 'utf8')
+  assert(legal.includes(id) && notice.startsWith(`GMPL ${code} ${version} | ${id}\n`), id)
+  const permissions = template ? null : readPermissions(code, legal)
+  if (permissions) {
+    // Stop the build if only one of the source documents was updated.
+    const decisions = Array.from(notice.matchAll(/: (允许 \/ Granted|未授权 \/ Not granted)$/gm), (m) => m[1])
+    assert.deepEqual(decisions, keys.map((k) => permissions[k] ? '允许 / Granted' : '未授权 / Not granted'),
+      `${id}: notice and Chinese Legal Code disagree`)
+  }
+  const base = `${origin}/licenses/${slug}/${version}/`
+  const docs = (lang: 'zh' | 'en') => {
+    const deed = `${origin}/${lang}/licenses/${slug}/${version}/`
+    return { deed, legalCode: deed + 'legalcode/' }
+  }
+  const license = {
+    code, slug, version, id, zh, en,
+    kind: template ? 'template' : 'fixed',
+    status: 'draft',
+    authoritativeLanguage: 'zh-Hans',
+    attributionRequired: true,
+    workNoticeRequired: true,
+    permissionNames: names,
+    permissions,
+    ...(template && {
+      defaultPermissions: templateDefaults(notice),
+      explicitGrantOnly: 'YES',
+      missingUnclearOrContradictory: 'not granted',
+    }),
+    prerequisites: {
+      H: { anyOf: ['R', 'P'] },
+      F: { allOf: ['C'], anyOf: ['R', 'P'] },
+    },
+    links: {
+      files: Object.fromEntries(files.map((file) => [file, base + file])),
+      json: base + 'license.json',
+      noticeTemplate: base + 'GMPL-NOTICE.txt',
+      authoritativeText: base + 'legalcode.zh-hans.md',
+      zh: docs('zh'),
+      en: docs('en'),
+    },
+  } satisfies License
+  mkdirSync(target, { recursive: true })
+  for (const file of files) copyFileSync(join(source, file), join(target, file))
+  writeJson(join(target, 'license.json'), license)
+  return license
+})
+
+mkdirSync(join(output, version), { recursive: true })
+writeJson(join(output, version, 'index.json'), editions)
+const indexes = join('docs', version)
+if (existsSync(join('..', indexes))) {
+  mkdirSync(join('public', indexes), { recursive: true })
+  for (const file of documents(join('..', indexes), /^index\.[a-z0-9-]+\.md$/i)) {
+    copyFileSync(join('..', indexes, file), join('public', indexes, file))
+  }
+}
+console.log(`GMPL ${version}: generated ${editions.length} license records and original documents`)

@@ -1,0 +1,7 @@
+node_modules/
+public/licenses/
+public/docs/
+dist/
+.ssr/
+output/
+.DS_Store

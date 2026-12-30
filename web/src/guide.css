@@ -1,0 +1,106 @@
+.guide-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1.22fr) minmax(0, 1fr);
+  align-items: start;
+  gap: 5%;
+  margin-top: 38px;
+  overflow-wrap: anywhere;
+}
+
+.guide-layout h2 {
+  margin: 0;
+  font-size: 18px;
+  font-weight: 650;
+  line-height: 1.5;
+}
+
+.guide-steps {
+  display: grid;
+  gap: 30px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+
+.guide-steps li {
+  display: grid;
+  grid-template-columns: 29px minmax(0, 1fr);
+  gap: 15px;
+}
+
+.guide-steps li > span {
+  display: grid;
+  place-items: center;
+  height: 29px;
+  background: var(--tint);
+  border-radius: 50%;
+  color: var(--primary);
+  font-size: 15px;
+  font-weight: 650;
+}
+
+.guide-steps p {
+  margin: 8px 0 0;
+  color: var(--muted);
+  font-size: 15px;
+  line-height: 1.85;
+}
+
+.guide-steps .btn {
+  margin-top: 14px;
+  font-size: 14px;
+  max-width: 100%;
+  white-space: normal;
+}
+
+.guide-note {
+  display: flex;
+  gap: 10px;
+  border-top: 1px solid var(--line);
+  margin-top: 28px;
+  padding-top: 18px;
+  color: var(--muted);
+  font-size: 14px;
+  line-height: 1.7;
+}
+
+.guide-note svg {
+  flex-shrink: 0;
+  margin-top: 3px;
+}
+
+.guide-glossary {
+  padding-left: 11%;
+  border-left: 1px solid var(--line);
+}
+
+.guide-glossary :is(h2, a) {
+  display: inline-flex;
+  align-items: center;
+  gap: 9px;
+}
+
+.guide-glossary :is(svg, dt, a) { color: var(--primary); }
+.guide-glossary dl { margin: 12px 0; }
+
+.guide-glossary dl > div {
+  display: grid;
+  grid-template-columns: 42px minmax(0, 1fr);
+  gap: 10px;
+  padding: 10px 0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.guide-glossary dl > div + div { border-top: 1px solid var(--line); }
+.guide-glossary dt { font: 600 14px/1.7 ui-monospace, SFMono-Regular, Consolas, monospace; }
+.guide-glossary dd { margin: 0; }
+.guide-glossary a { font-size: 14px; font-weight: 550; }
+.guide-glossary a:hover { text-decoration: underline; }
+
+@media (max-width: 880px) {
+  .guide-layout { grid-template-columns: minmax(0, 1fr); gap: 36px; margin-top: 28px; }
+  .guide-glossary { border-left: none; padding-left: 0; }
+  .guide-steps { gap: 24px; }
+  .guide-steps li { gap: 12px; }
+}

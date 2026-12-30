@@ -1,0 +1,120 @@
+import { useState } from 'react'
+import { Link, useNavigate } from 'react-router-dom'
+import { ArrowRight, Check, ChevronRight, FileJson, FilePenLine, Minus, RotateCcw, Search, SlidersHorizontal, X } from 'lucide-react'
+import { licenses, type Right } from './data'
+import { labels, type Locale } from './labels'
+import { licensePath } from './paths'
+import { columns, explain } from './PermissionEditor'
+import { Hint, Pop } from './ui'
+
+type State = 'yes' | 'no' | 'custom'
+const states: State[] = ['yes', 'no', 'custom']
+
+function Mark({ value }: { value: State }) {
+  const Icon = value === 'yes' ? Check : value === 'no' ? X : Minus
+  return <span className={'mark ' + value}><Icon aria-hidden size={15} strokeWidth={3}/></span>
+}
+
+function Comparison({ lang }: { lang: Locale }) {
+  const t = labels[lang]
+  const [search, setSearch] = useState('')
+  const [filters, setFilters] = useState<Partial<Record<Right, 'yes' | 'no'>>>({})
+  const active = columns.filter(r => !!filters[r])
+  const clear = () => { setFilters({}); setSearch('') }
+  const navigate = useNavigate()
+  const items = licenses.filter(l => {
+    const term = search.trim().toLowerCase().replace(/\s+/g, '-')
+    return (l.id.toLowerCase().includes(term) || l[lang === 'zh' ? 'zh' : 'en'].summary.toLowerCase().includes(term))
+      && active.every(r => l.permissions?.[r] === (filters[r] === 'yes'))
+  })
+  return <section id="compare" className="wrap compare">
+    <div className="between compare-top">
+      <div className="section-name">
+        <h2>{t.compare}</h2><span className="count" aria-live="polite">{items.length}</span>
+      </div>
+      <div className="tools">
+        <div className="legend">
+          {states.map(s => <span key={s}><Mark value={s}/>{t[s]}</span>)}
+        </div>
+        <Pop label={t.filter} trigger={<button className={'btn secondary filter' + (search || active.length ? ' active' : '')}>
+          <SlidersHorizontal size={16}/>{t.filter}{active.length > 0 && ' (' + active.length + ')'}
+        </button>}>
+          <div className="filters">
+            <div className="between"><strong>{t.filter}</strong><button className="btn ghost" onClick={clear}><RotateCcw size={14}/>{t.clear}</button></div>
+            <label className="search"><Search size={17}/><input type="search" aria-label={t.search} placeholder={t.search} value={search} onChange={e => setSearch(e.target.value)}/></label>
+            {columns.map(r => <div className="filter-row" key={r}>
+              <span>{t[r]}</span>
+              <div role="group" aria-label={t[r]}>
+                {(['any','yes','no'] as const).map(s => <button key={s}
+                  aria-label={t[r] + ' · ' + t[s]} aria-pressed={(filters[r] ?? 'any') === s}
+                  onClick={() => setFilters({ ...filters, [r]: s === 'any' ? undefined : s })}>
+                  {s === 'any' ? t.any : <Mark value={s}/>}
+                </button>)}
+              </div>
+            </div>)}
+          </div>
+        </Pop>
+      </div>
+    </div>
+    <p className="required">{t.required}</p>
+    {(active.length > 0 || search) && <div className="chips">
+      {search && <button onClick={() => setSearch('')}>{search} <X size={13}/></button>}
+      {active.map(r => <button key={r} onClick={() => setFilters({...filters,[r]:undefined})}>{t[r]} · {t[filters[r]!]} <X size={13}/></button>)}
+    </div>}
+    <div className="matrix" tabIndex={0} role="region" aria-label={t.compare}>
+      <table>
+        <thead><tr>
+          <th scope="col">{t.license}</th>
+          {columns.map(r => <th key={r} scope="col"><Hint text={explain(lang,r)}>
+            <button className="right-name" aria-label={t[r]}>{t[r]}</button>
+          </Hint></th>)}
+          <th scope="col"><span className="sr-only">{t.more}</span></th>
+        </tr></thead>
+        <tbody>
+          {items.map(l => {
+            const url = licensePath(lang, l)
+            return <tr key={l.id} data-license={l.slug} onClick={event => {
+              if (!(event.target as Element).closest('a')) navigate(url)
+            }}>
+              <th scope="row"><Link to={url}>{l.code}</Link></th>
+              {columns.map(r => {
+                const s = l.permissions ? (l.permissions[r] ? 'yes' : 'no') : 'custom'
+                return <td key={r} data-right={r} data-state={s} title={t[r] + ' · ' + t[s]}>
+                  <Mark value={s}/><span className="sr-only">{t[s]}</span>
+                </td>
+              })}
+              <td><ChevronRight size={17} aria-hidden/></td>
+            </tr>
+          })}
+        </tbody>
+      </table>
+    </div>
+    {!items.length && <div className="empty">{t.notFound}<button className="btn ghost" onClick={clear}>{t.clear}</button></div>}
+    <div className="compare-bottom">
+      <Link to={'/' + lang + '/guide/'}>{t.guide}<ArrowRight size={16}/></Link>
+      <a href="/licenses/1.0/index.json"><FileJson size={16}/>{t.machine} · JSON</a>
+    </div>
+  </section>
+}
+
+export default function Home({ lang }: { lang: Locale }) {
+  const t = labels[lang]
+  return <main>
+    <section className="hero">
+      <div className="wrap hero-in">
+        <div className="hero-text">
+          <h1><span className="brand-name">GMPL <span className="draft">v1.0 {t.draft}</span></span>
+            <span className="full-name">{t.title}</span>
+          </h1>
+          <p>{t.intro}</p>
+          <div className="actions">
+            <Link className="btn primary" to={'/' + lang + '/choose/'}>{t.start}<ArrowRight size={18}/></Link>
+            <Link className="btn secondary" to={'/' + lang + '/notice/'}><FilePenLine size={17}/>{t.create}</Link>
+          </div>
+        </div>
+        <img className="emblem" width="330" height="322" alt="" fetchPriority="high" src="/gmpl.png"/>
+      </div>
+    </section>
+    <Comparison lang={lang}/>
+  </main>
+}

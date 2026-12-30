@@ -1,0 +1,58 @@
+name: Publish GMPL
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - 'web/**'
+      - 'templates/**'
+      - 'licenses/**'
+      - 'scripts/**'
+      - 'docs/**'
+      - '.github/workflows/license-site.yml'
+
+permissions:
+  contents: read
+
+concurrency:
+  group: gmpl-pages
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: stable
+          cache: false
+      - run: go run scripts/render.go -check
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - name: Build and verify the site
+        working-directory: web
+        run: |
+          corepack enable
+          yarn install --frozen-lockfile
+          yarn test
+          yarn build
+          yarn verify
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: web/dist
+
+  deploy:
+    needs: build
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

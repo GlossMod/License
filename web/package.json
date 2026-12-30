@@ -1,0 +1,35 @@
+{
+  "name": "gmpl-site",
+  "private": true,
+  "type": "module",
+  "packageManager": "yarn@1.22.22",
+  "scripts": {
+    "generate": "tsx scripts/generate.ts",
+    "dev": "yarn generate && vite",
+    "test": "yarn generate && tsx --test tests/*.test.ts",
+    "verify": "tsx scripts/verify.ts",
+    "browser": "tsx scripts/browser.ts",
+    "build": "yarn generate && tsc --noEmit && vite build && vite build --ssr src/render.tsx --outDir .ssr && node .ssr/render.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@radix-ui/react-popover": "^1.1.15",
+    "@radix-ui/react-switch": "^1.2.6",
+    "@radix-ui/react-tooltip": "^1.2.8",
+    "lucide-react": "^0.544.0",
+    "marked": "^16.3.0",
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0",
+    "react-router-dom": "^7.9.4"
+  },
+  "devDependencies": {
+    "@types/node": "^22.18.0",
+    "@types/react": "^19.2.0",
+    "@types/react-dom": "^19.2.0",
+    "@vitejs/plugin-react": "^5.0.4",
+    "playwright": "^1.56.0",
+    "tsx": "^4.20.6",
+    "typescript": "~5.9.3",
+    "vite": "^7.1.12"
+  }
+}
