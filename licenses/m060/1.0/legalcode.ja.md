@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M060 1.0 · ライセンス条文
+# GMPL-Original-NonCommercial 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M060-1.0`
 

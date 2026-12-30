@@ -1,4 +1,4 @@
-GMPL-Standalone-FreeAccess-M123 1.0 | GMPL-M123-1.0
+GMPL-Standalone-FreeAccess 1.0 | GMPL-M123-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

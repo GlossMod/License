@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-NoAI-M230 1.0 · Legal Code
+# GMPL-Modpack-NoRehosting-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M230-1.0`
 

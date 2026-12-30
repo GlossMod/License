@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoAI-M047 1.0 · Текст лицензии
+# GMPL-Share-NonCommercial-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M047-1.0`
 

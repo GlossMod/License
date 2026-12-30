@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAI-M109 1.0 · Legal Code
+# GMPL-Original-FreeAccess-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M109-1.0`
 

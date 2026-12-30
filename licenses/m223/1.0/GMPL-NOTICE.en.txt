@@ -1,4 +1,4 @@
-GMPL-Share-NoAnthropic-M223 1.0 | GMPL-M223-1.0
+GMPL-Share-NoAnthropic 1.0 | GMPL-M223-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

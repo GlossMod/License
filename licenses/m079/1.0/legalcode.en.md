@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoAI-NoAnthropic-M079 1.0 · Legal Code
+# GMPL-Share-FreeAccess-NoAI-NoAnthropic 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M079-1.0`
 

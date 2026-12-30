@@ -1,4 +1,4 @@
-GMPL-Original-NoAnthropic-M221 1.0 | GMPL-M221-1.0
+GMPL-Original-NoAnthropic 1.0 | GMPL-M221-1.0
 Game Mod Public License · Aviso de licença do mod
 
 Mod e versão: [   ]

@@ -1,4 +1,4 @@
-GMPL-Modpack-FreeAccess-NoAI-NoAnthropic-M078 1.0 | GMPL-M078-1.0
+GMPL-Modpack-FreeAccess-NoAI-NoAnthropic 1.0 | GMPL-M078-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

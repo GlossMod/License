@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-M237 1.0 · 라이선스 요약
+# GMPL-Original-NoAI 1.0 · 라이선스 요약
 
 [라이선스 전문](legalcode.ko.md) · [모드 이용허락 고지문](GMPL-NOTICE.ko.txt) · [전체 라이선스](../../../docs/1.0/index.ko.md)
 

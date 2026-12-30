@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M204 1.0 · 라이선스 전문
+# GMPL-Original-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M204-1.0`
 

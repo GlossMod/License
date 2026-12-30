@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-M123 1.0 · Legal Code
+# GMPL-Standalone-FreeAccess 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M123-1.0`
 

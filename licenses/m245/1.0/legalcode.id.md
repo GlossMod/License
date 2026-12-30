@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-M245 1.0 · Teks Lisensi
+# GMPL-Original-NoRehosting 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M245-1.0`
 

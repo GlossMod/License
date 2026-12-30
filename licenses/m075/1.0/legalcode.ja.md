@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoAI-NoAnthropic-M075 1.0 · ライセンス条文
+# GMPL-Standalone-FreeAccess-NoAI-NoAnthropic 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M075-1.0`
 

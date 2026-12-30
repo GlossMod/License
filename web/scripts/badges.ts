@@ -34,7 +34,7 @@ const symbols: Record<string, string> = {
   CUSTOM: `<path d="M-9-6H9M-9 0H9M-9 6H9"/><g fill="${paper}"><circle cx="3" cy="-6" r="2.4"/><circle cx="-4" r="2.4"/><circle cx="4" cy="6" r="2.4"/></g>`,
 }
 
-function symbol(code: string, x: number) {
+function symbol(code: string, x: number, label = code) {
   const matrix = /^M\d{3}$/.test(code)
   assert(Object.hasOwn(symbols, code) || matrix, `Unknown GMPL badge symbol: ${code}`)
   const slash = code.startsWith('N')
@@ -42,7 +42,7 @@ function symbol(code: string, x: number) {
     : ''
   return `<g transform="translate(${x} 23)" stroke="${ink}" stroke-width="2.4" fill="none">
     ${matrix ? '<path d="M-9-9h18v18h-18zM-9 0h18M0-9v18"/>' : symbols[code]}${slash}<circle r="16.5" stroke-width="2.8"/>
-    ${text(0, 34, code, code === 'CUSTOM' ? 12 : 13)}
+    ${text(0, 34, label, matrix ? 5.5 : code === 'CUSTOM' ? 12 : 13)}
   </g>`
 }
 
@@ -66,7 +66,8 @@ function svg(item: License, permissions?: Permissions) {
   const icons = codes.map(code => {
     const width = code === 'CUSTOM' ? 64 : 44
     edge += width
-    return symbol(code, edge - width / 2)
+    const label = /^M\d{3}$/.test(code) ? item.displayName?.en?.replace(/^GMPL-/, '') ?? code : code
+    return symbol(code, edge - width / 2, label)
   }).join('\n')
   const board = selected ? `<g transform="translate(${edge + 2} 0)">
     <rect y="3" width="184" height="58" rx="3" fill="${paper}"/>

@@ -1,4 +1,4 @@
-# GMPL-Personal-NonCommercial-NoAnthropic-M018 1.0 · Texto legal
+# GMPL-Personal-NonCommercial-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M018-1.0`
 

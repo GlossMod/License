@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAI-M096 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoAI 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M096-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Modpack-M254 1.0 · ライセンス条文
+# GMPL-Modpack 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M254-1.0`
 

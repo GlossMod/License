@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-M244 1.0 · 라이선스 전문
+# GMPL-Original-NoRehosting 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M244-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Personal-FreeAccess-NoAI-M098 1.0 · License Deed
+# GMPL-Personal-FreeAccess-NoAI 1.0 · License Deed
 
 [Legal Code](legalcode.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt) · [All licenses](../../../docs/1.0/index.en.md)
 

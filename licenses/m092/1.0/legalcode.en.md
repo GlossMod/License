@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAnthropic-M092 1.0 · Legal Code
+# GMPL-Original-FreeAccess-NoAnthropic 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M092-1.0`
 

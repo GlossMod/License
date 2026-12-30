@@ -1,4 +1,4 @@
-GMPL-Modpack-NonCommercial-NoAI-M046 1.0 | GMPL-M046-1.0
+GMPL-Modpack-NonCommercial-NoAI 1.0 | GMPL-M046-1.0
 Game Mod Public License · Aviso de licença do mod
 
 Mod e versão: [   ]

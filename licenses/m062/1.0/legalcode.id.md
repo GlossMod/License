@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-M062 1.0 · Teks Lisensi
+# GMPL-Modpack-NonCommercial 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M062-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Standalone-NonCommercial-NoAnthropic-M027 1.0 | GMPL-M027-1.0
+GMPL-Standalone-NonCommercial-NoAnthropic 1.0 | GMPL-M027-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

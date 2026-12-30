@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoAnthropic-M027 1.0 · Teks Lisensi
+# GMPL-Standalone-NonCommercial-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M027-1.0`
 

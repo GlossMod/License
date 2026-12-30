@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-M116 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-NoRehosting 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M116-1.0`
 

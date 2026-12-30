@@ -1,4 +1,4 @@
-GMPL-Original-FreeAccess-M125 1.0 | GMPL-M125-1.0
+GMPL-Original-FreeAccess 1.0 | GMPL-M125-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

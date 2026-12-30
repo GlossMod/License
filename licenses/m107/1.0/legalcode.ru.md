@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoAI-M107 1.0 · Текст лицензии
+# GMPL-Standalone-FreeAccess-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M107-1.0`
 

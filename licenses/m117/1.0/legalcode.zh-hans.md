@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-M117 1.0 · 法律文本
+# GMPL-Original-FreeAccess-NoRehosting 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M117-1.0`
 

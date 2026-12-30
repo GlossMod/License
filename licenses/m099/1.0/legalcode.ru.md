@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-NoAI-M099 1.0 · Текст лицензии
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M099-1.0`
 

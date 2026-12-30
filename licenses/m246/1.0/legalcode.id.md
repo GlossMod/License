@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-M246 1.0 · Teks Lisensi
+# GMPL-Modpack-NoRehosting 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M246-1.0`
 

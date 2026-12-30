@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoAI-NoAnthropic-M011 1.0 · 라이선스 전문
+# GMPL-Standalone-NonCommercial-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M011-1.0`
 

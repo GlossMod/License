@@ -1,4 +1,4 @@
-GMPL-Original-NonCommercial-NoAI-NoAnthropic-M000 1.0 | GMPL-M000-1.0
+GMPL-Original-NonCommercial-NoAI-NoAnthropic 1.0 | GMPL-M000-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoRehosting-NoAnthropic-M019 1.0 · Texte juridique
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M019-1.0`
 

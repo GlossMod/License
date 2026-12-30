@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M000 1.0 · Texte juridique
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M000-1.0`
 

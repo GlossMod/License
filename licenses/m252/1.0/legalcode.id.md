@@ -1,4 +1,4 @@
-# GMPL-Original-M252 1.0 · Teks Lisensi
+# GMPL-Original 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M252-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-NoAI-NoAnthropic-M195 1.0 · 라이선스 전문
+# GMPL-Standalone-NoRehosting-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M195-1.0`
 

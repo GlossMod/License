@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M204 1.0 · Texto legal
+# GMPL-Original-NoAI-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M204-1.0`
 

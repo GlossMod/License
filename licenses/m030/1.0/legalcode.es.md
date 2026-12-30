@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 · Texto legal
+# GMPL-Modpack-NonCommercial-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M030-1.0`
 

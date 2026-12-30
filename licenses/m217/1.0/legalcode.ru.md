@@ -1,4 +1,4 @@
-# GMPL-Original-NoAnthropic-M217 1.0 · Текст лицензии
+# GMPL-Original-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M217-1.0`
 

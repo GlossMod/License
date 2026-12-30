@@ -1,4 +1,4 @@
-# GMPL-Share-NoRehosting-NoAI-NoAnthropic-M199 1.0 · Teks Lisensi
+# GMPL-Share-NoRehosting-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M199-1.0`
 

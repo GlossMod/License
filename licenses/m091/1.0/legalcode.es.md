@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoAnthropic-M091 1.0 · Texto legal
+# GMPL-Standalone-FreeAccess-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M091-1.0`
 

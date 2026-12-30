@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-M059 1.0 · ライセンス条文
+# GMPL-Standalone-NonCommercial 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M059-1.0`
 

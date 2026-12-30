@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoAI-M110 1.0 · ライセンス条文
+# GMPL-Modpack-FreeAccess-NoAI 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M110-1.0`
 

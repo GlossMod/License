@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAI-M096 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M096-1.0`
 

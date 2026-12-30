@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoAI-NoAnthropic-M078 1.0 · 라이선스 전문
+# GMPL-Modpack-FreeAccess-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M078-1.0`
 

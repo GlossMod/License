@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M201 1.0 · 法律文本
+# GMPL-Original-NoAI-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M201-1.0`
 

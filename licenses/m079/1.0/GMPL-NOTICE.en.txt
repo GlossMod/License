@@ -1,4 +1,4 @@
-GMPL-Share-FreeAccess-NoAI-NoAnthropic-M079 1.0 | GMPL-M079-1.0
+GMPL-Share-FreeAccess-NoAI-NoAnthropic 1.0 | GMPL-M079-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

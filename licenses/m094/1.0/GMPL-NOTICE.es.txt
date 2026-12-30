@@ -1,4 +1,4 @@
-GMPL-Modpack-FreeAccess-NoAnthropic-M094 1.0 | GMPL-M094-1.0
+GMPL-Modpack-FreeAccess-NoAnthropic 1.0 | GMPL-M094-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

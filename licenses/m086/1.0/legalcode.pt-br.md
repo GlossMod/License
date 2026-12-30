@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic-M086 1.0 · Texto legal
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M086-1.0`
 

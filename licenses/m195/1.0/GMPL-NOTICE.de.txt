@@ -1,4 +1,4 @@
-GMPL-Standalone-NoRehosting-NoAI-NoAnthropic-M195 1.0 | GMPL-M195-1.0
+GMPL-Standalone-NoRehosting-NoAI-NoAnthropic 1.0 | GMPL-M195-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

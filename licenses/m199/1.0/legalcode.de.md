@@ -1,4 +1,4 @@
-# GMPL-Share-NoRehosting-NoAI-NoAnthropic-M199 1.0 · Lizenztext
+# GMPL-Share-NoRehosting-NoAI-NoAnthropic 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M199-1.0`
 

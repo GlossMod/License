@@ -93,7 +93,7 @@ function matrixDisplayName(code: string, permissions: Permissions) {
     if (!permissions.AI) parts.push('NoAI')
     if (!permissions.AN) parts.push('NoAnthropic')
   }
-  return `GMPL-${parts.join('-')}-${code}`
+  return `GMPL-${parts.join('-')}`
 }
 
 function writeJson(path: string, value: unknown) {

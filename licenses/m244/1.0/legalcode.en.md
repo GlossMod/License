@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-M244 1.0 · Legal Code
+# GMPL-Original-NoRehosting 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M244-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Share-FreeAccess-NoAnthropic-M095 1.0 | GMPL-M095-1.0
+GMPL-Share-FreeAccess-NoAnthropic 1.0 | GMPL-M095-1.0
 Game Mod Public License · 모드 이용허락 고지문
 
 모드 이름과 버전: [   ]

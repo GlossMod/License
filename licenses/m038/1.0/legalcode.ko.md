@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-M038 1.0 · 라이선스 전문
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M038-1.0`
 

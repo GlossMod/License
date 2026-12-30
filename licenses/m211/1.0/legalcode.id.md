@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-NoAnthropic-M211 1.0 · Teks Lisensi
+# GMPL-Standalone-NoRehosting-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M211-1.0`
 

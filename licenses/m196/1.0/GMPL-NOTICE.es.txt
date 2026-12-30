@@ -1,4 +1,4 @@
-GMPL-Original-NoRehosting-NoAI-NoAnthropic-M196 1.0 | GMPL-M196-1.0
+GMPL-Original-NoRehosting-NoAI-NoAnthropic 1.0 | GMPL-M196-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

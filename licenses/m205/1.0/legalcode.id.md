@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M205 1.0 · Teks Lisensi
+# GMPL-Original-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M205-1.0`
 

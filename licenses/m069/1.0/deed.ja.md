@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic-M069 1.0 · ライセンスの概要
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · ライセンスの概要
 
 [ライセンス条文](legalcode.ja.md) · [Modの利用許諾表示](GMPL-NOTICE.ja.txt) · [ライセンス一覧](../../../docs/1.0/index.ja.md)
 

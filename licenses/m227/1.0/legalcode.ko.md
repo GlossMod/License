@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-NoAI-M227 1.0 · 라이선스 전문
+# GMPL-Standalone-NoRehosting-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M227-1.0`
 

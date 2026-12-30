@@ -1,4 +1,4 @@
-# GMPL-Original-NoAnthropic-M221 1.0 · Teks Lisensi
+# GMPL-Original-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M221-1.0`
 

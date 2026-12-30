@@ -1,4 +1,4 @@
-GMPL-Original-FreeAccess-NoRehosting-M113 1.0 | GMPL-M113-1.0
+GMPL-Original-FreeAccess-NoRehosting 1.0 | GMPL-M113-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

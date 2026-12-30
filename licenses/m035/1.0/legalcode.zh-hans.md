@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-M035 1.0 · 法律文本
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAI 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M035-1.0`
 

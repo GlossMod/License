@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 · Teks Lisensi
+# GMPL-Modpack-NonCommercial-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M030-1.0`
 

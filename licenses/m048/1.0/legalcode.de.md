@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M048 1.0 · Lizenztext
+# GMPL-Original-NonCommercial 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M048-1.0`
 

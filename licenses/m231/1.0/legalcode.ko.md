@@ -1,4 +1,4 @@
-# GMPL-Share-NoRehosting-NoAI-M231 1.0 · 라이선스 전문
+# GMPL-Share-NoRehosting-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M231-1.0`
 

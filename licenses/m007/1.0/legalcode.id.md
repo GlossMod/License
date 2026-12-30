@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoRehosting-NoAI-NoAnthropic-M007 1.0 · Teks Lisensi
+# GMPL-Share-NonCommercial-NoRehosting-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M007-1.0`
 

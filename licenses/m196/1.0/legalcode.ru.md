@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-NoAI-NoAnthropic-M196 1.0 · Текст лицензии
+# GMPL-Original-NoRehosting-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M196-1.0`
 

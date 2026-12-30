@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoRehosting-M119 1.0 · Lizenztext
+# GMPL-Share-FreeAccess-NoRehosting 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M119-1.0`
 

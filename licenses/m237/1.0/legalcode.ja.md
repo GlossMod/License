@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-M237 1.0 · ライセンス条文
+# GMPL-Original-NoAI 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M237-1.0`
 

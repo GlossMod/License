@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M061 1.0 · 法律文本
+# GMPL-Original-NonCommercial 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M061-1.0`
 

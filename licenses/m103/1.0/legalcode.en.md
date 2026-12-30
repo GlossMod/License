@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoRehosting-NoAI-M103 1.0 · Legal Code
+# GMPL-Share-FreeAccess-NoRehosting-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M103-1.0`
 

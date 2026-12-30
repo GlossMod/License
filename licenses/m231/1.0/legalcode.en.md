@@ -1,4 +1,4 @@
-# GMPL-Share-NoRehosting-NoAI-M231 1.0 · Legal Code
+# GMPL-Share-NoRehosting-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M231-1.0`
 

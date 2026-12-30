@@ -1,4 +1,4 @@
-GMPL-Standalone-NonCommercial-NoRehosting-NoAI-M035 1.0 | GMPL-M035-1.0
+GMPL-Standalone-NonCommercial-NoRehosting-NoAI 1.0 | GMPL-M035-1.0
 Game Mod Public License · Aviso de licencia del mod
 
 Mod y versión: [   ]

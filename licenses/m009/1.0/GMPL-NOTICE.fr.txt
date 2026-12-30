@@ -1,4 +1,4 @@
-GMPL-Original-NonCommercial-NoAI-NoAnthropic-M009 1.0 | GMPL-M009-1.0
+GMPL-Original-NonCommercial-NoAI-NoAnthropic 1.0 | GMPL-M009-1.0
 Game Mod Public License · Avis de licence du mod
 
 Mod et version: [   ]

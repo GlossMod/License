@@ -1,4 +1,4 @@
-# GMPL-Personal-NonCommercial-NoAI-M034 1.0 · Teks Lisensi
+# GMPL-Personal-NonCommercial-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M034-1.0`
 

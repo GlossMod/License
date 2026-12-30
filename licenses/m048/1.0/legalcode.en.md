@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M048 1.0 · Legal Code
+# GMPL-Original-NonCommercial 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M048-1.0`
 

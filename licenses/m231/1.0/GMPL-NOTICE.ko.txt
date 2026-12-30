@@ -1,4 +1,4 @@
-GMPL-Share-NoRehosting-NoAI-M231 1.0 | GMPL-M231-1.0
+GMPL-Share-NoRehosting-NoAI 1.0 | GMPL-M231-1.0
 Game Mod Public License · 모드 이용허락 고지문
 
 모드 이름과 버전: [   ]

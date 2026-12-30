@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic-M070 1.0 · Legal Code
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M070-1.0`
 

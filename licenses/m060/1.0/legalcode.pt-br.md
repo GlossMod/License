@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M060 1.0 · Texto legal
+# GMPL-Original-NonCommercial 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M060-1.0`
 

@@ -29,7 +29,8 @@ test('every base badge uses its own edition code and points to its Deed', () => 
     const svg = readBadge(item)
     const abbreviations = Array.from(svg.matchAll(/<text [^>]+y="34"[^>]*>([A-Z0-9]+)<\/text>/g), (m) => m[1])
     if (item.kind === 'fixed') {
-      assert.deepEqual(abbreviations, item.code.split('-'))
+      if (/^M\d{3}$/.test(item.code)) assert(svg.includes(item.displayName!.en.replace(/^GMPL-/, '')))
+      else assert.deepEqual(abbreviations, item.code.split('-'))
       assert.equal(badgePath(item, emptyPermissions()), path)
       assert.equal(badgeDeed(item, 'jp', emptyPermissions()), '/jp' + filesBase(item))
     } else {

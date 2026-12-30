@@ -1,4 +1,4 @@
-# GMPL-Share-NoAI-NoAnthropic-M207 1.0 · Legal Code
+# GMPL-Share-NoAI-NoAnthropic 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M207-1.0`
 

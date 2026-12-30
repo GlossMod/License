@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-M127 1.0 · Текст лицензии
+# GMPL-Share-FreeAccess 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M127-1.0`
 

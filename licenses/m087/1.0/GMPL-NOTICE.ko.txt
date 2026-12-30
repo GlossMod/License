@@ -1,4 +1,4 @@
-GMPL-Share-FreeAccess-NoRehosting-NoAnthropic-M087 1.0 | GMPL-M087-1.0
+GMPL-Share-FreeAccess-NoRehosting-NoAnthropic 1.0 | GMPL-M087-1.0
 Game Mod Public License · 모드 이용허락 고지문
 
 모드 이름과 버전: [   ]

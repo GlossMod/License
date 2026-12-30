@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoRehosting-NoAI-NoAnthropic-M071 1.0 · Teks Lisensi
+# GMPL-Share-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M071-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-M124 1.0 · 法律文本
+# GMPL-Original-FreeAccess 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M124-1.0`
 

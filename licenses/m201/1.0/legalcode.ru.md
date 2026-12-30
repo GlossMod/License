@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M201 1.0 · Текст лицензии
+# GMPL-Original-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M201-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-NoAI-NoAnthropic-M193 1.0 · 法律文本
+# GMPL-Original-NoRehosting-NoAI-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M193-1.0`
 

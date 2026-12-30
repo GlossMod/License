@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-NoAnthropic-M214 1.0 · Текст лицензии
+# GMPL-Modpack-NoRehosting-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M214-1.0`
 

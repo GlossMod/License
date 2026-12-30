@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAI-NoAnthropic-M073 1.0 · 라이선스 전문
+# GMPL-Original-FreeAccess-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M073-1.0`
 

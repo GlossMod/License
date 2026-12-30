@@ -1,4 +1,4 @@
-GMPL-Standalone-NoRehosting-M243 1.0 | GMPL-M243-1.0
+GMPL-Standalone-NoRehosting 1.0 | GMPL-M243-1.0
 Game Mod Public License · 作品授权声明
 
 作品名称及版本: [   ]

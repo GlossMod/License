@@ -1,4 +1,4 @@
-# GMPL-Open-M255 1.0 · Texte juridique
+# GMPL-Open 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M255-1.0`
 

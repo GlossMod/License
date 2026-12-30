@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-M243 1.0 · Lizenztext
+# GMPL-Standalone-NoRehosting 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M243-1.0`
 

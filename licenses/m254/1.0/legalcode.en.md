@@ -1,4 +1,4 @@
-# GMPL-Modpack-M254 1.0 · Legal Code
+# GMPL-Modpack 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M254-1.0`
 

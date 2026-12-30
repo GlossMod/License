@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-M118 1.0 · 라이선스 전문
+# GMPL-Modpack-FreeAccess-NoRehosting 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M118-1.0`
 

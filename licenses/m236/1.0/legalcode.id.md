@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-M236 1.0 · Teks Lisensi
+# GMPL-Original-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M236-1.0`
 

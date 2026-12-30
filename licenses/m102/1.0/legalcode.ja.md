@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-M102 1.0 · ライセンス条文
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M102-1.0`
 

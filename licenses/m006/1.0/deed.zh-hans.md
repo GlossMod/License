@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-NoAnthropic-M006 1.0 · 许可摘要（Deed）
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAI-NoAnthropic 1.0 · 许可摘要（Deed）
 
 [法律文本](legalcode.zh-hans.md) · [作品授权声明](GMPL-NOTICE.zh-hans.txt) · [许可列表](../../../docs/1.0/index.zh-hans.md)
 

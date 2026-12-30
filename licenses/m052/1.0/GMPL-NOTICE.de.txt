@@ -1,4 +1,4 @@
-GMPL-Original-NonCommercial-NoRehosting-M052 1.0 | GMPL-M052-1.0
+GMPL-Original-NonCommercial-NoRehosting 1.0 | GMPL-M052-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

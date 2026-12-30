@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-M241 1.0 · Текст лицензии
+# GMPL-Original-NoRehosting 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M241-1.0`
 

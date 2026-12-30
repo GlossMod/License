@@ -1,4 +1,4 @@
-GMPL-Original-NoAI-NoAnthropic-M201 1.0 | GMPL-M201-1.0
+GMPL-Original-NoAI-NoAnthropic 1.0 | GMPL-M201-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoAI-NoAnthropic-M014 1.0 · ライセンス条文
+# GMPL-Modpack-NonCommercial-NoAI-NoAnthropic 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M014-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Modpack-NonCommercial-NoAnthropic-M030 1.0 | GMPL-M030-1.0
+GMPL-Modpack-NonCommercial-NoAnthropic 1.0 | GMPL-M030-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

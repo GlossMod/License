@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-M237 1.0 · Legal Code
+# GMPL-Original-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M237-1.0`
 

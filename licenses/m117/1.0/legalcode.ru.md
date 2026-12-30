@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-M117 1.0 · Текст лицензии
+# GMPL-Original-FreeAccess-NoRehosting 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M117-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-M236 1.0 · 라이선스 전문
+# GMPL-Original-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M236-1.0`
 

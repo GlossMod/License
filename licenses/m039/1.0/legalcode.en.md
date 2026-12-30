@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoRehosting-NoAI-M039 1.0 · Legal Code
+# GMPL-Share-NonCommercial-NoRehosting-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M039-1.0`
 

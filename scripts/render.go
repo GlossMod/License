@@ -106,7 +106,7 @@ func matrixDisplayName(code string, granted map[string]bool) string {
 			parts = append(parts, "NoAnthropic")
 		}
 	}
-	return "GMPL-" + strings.Join(parts, "-") + "-" + code
+	return "GMPL-" + strings.Join(parts, "-")
 }
 
 // Start with BY and apply each restriction before deriving the dependent rights.

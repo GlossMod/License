@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoAI-M238 1.0 · Текст лицензии
+# GMPL-Modpack-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M238-1.0`
 

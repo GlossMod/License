@@ -1,4 +1,4 @@
-GMPL-Modpack-NonCommercial-NoRehosting-NoAI-NoAnthropic-M006 1.0 | GMPL-M006-1.0
+GMPL-Modpack-NonCommercial-NoRehosting-NoAI-NoAnthropic 1.0 | GMPL-M006-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

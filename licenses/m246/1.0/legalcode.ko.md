@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-M246 1.0 · 라이선스 전문
+# GMPL-Modpack-NoRehosting 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M246-1.0`
 

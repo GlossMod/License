@@ -1,4 +1,4 @@
-GMPL-Original-FreeAccess-NoAI-NoAnthropic-M073 1.0 | GMPL-M073-1.0
+GMPL-Original-FreeAccess-NoAI-NoAnthropic 1.0 | GMPL-M073-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

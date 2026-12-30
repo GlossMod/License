@@ -1,4 +1,4 @@
-GMPL-Original-FreeAccess-NoAI-M096 1.0 | GMPL-M096-1.0
+GMPL-Original-FreeAccess-NoAI 1.0 | GMPL-M096-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M081 1.0 · Texto legal
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M081-1.0`
 

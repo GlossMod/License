@@ -1,4 +1,4 @@
-GMPL-Standalone-NoAnthropic-M219 1.0 | GMPL-M219-1.0
+GMPL-Standalone-NoAnthropic 1.0 | GMPL-M219-1.0
 Game Mod Public License · Aviso de licença do mod
 
 Mod e versão: [   ]

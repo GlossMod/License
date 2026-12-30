@@ -1,4 +1,4 @@
-# GMPL-Personal-NonCommercial-NoAnthropic-M018 1.0 · Lizenztext
+# GMPL-Personal-NonCommercial-NoAnthropic 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M018-1.0`
 

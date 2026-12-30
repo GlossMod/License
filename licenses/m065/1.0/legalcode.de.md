@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic-M065 1.0 · Lizenztext
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M065-1.0`
 

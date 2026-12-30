@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoAI-NoAnthropic-M203 1.0 · Lizenztext
+# GMPL-Standalone-NoAI-NoAnthropic 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M203-1.0`
 

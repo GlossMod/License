@@ -1,4 +1,4 @@
-# GMPL-Share-NoAI-M239 1.0 · 法律文本
+# GMPL-Share-NoAI 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M239-1.0`
 

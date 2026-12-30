@@ -1,4 +1,4 @@
-GMPL-Personal-FreeAccess-M114 1.0 | GMPL-M114-1.0
+GMPL-Personal-FreeAccess 1.0 | GMPL-M114-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

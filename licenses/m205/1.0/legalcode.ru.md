@@ -1,4 +1,4 @@
-# GMPL-Original-NoAI-NoAnthropic-M205 1.0 · Текст лицензии
+# GMPL-Original-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M205-1.0`
 

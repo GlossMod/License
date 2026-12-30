@@ -1,4 +1,4 @@
-# GMPL-Original-M253 1.0 · ライセンス条文
+# GMPL-Original 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M253-1.0`
 

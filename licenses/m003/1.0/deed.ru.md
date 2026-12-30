@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-NoAnthropic-M003 1.0 · Краткое описание лицензии
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-NoAnthropic 1.0 · Краткое описание лицензии
 
 [Текст лицензии](legalcode.ru.md) · [Лицензионное уведомление для мода](GMPL-NOTICE.ru.txt) · [Все лицензии](../../../docs/1.0/index.ru.md)
 

@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoRehosting-NoAI-M039 1.0 · Текст лицензии
+# GMPL-Share-NonCommercial-NoRehosting-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M039-1.0`
 

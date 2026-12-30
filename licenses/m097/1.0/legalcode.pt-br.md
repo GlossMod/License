@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-M097 1.0 · Texto legal
+# GMPL-Original-FreeAccess-NoRehosting-NoAI 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M097-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Personal-NonCommercial-NoAI-NoAnthropic-M002 1.0 · Текст лицензии
+# GMPL-Personal-NonCommercial-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M002-1.0`
 

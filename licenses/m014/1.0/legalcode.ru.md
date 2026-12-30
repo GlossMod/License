@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoAI-NoAnthropic-M014 1.0 · Текст лицензии
+# GMPL-Modpack-NonCommercial-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M014-1.0`
 

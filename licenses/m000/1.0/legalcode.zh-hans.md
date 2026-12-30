@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M000 1.0 · 法律文本
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M000-1.0`
 

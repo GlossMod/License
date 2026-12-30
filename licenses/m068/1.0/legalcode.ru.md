@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic-M068 1.0 · Текст лицензии
+# GMPL-Original-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M068-1.0`
 

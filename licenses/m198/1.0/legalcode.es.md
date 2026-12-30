@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-NoAI-NoAnthropic-M198 1.0 · Texto legal
+# GMPL-Modpack-NoRehosting-NoAI-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M198-1.0`
 

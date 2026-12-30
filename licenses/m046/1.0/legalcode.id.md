@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoAI-M046 1.0 · Teks Lisensi
+# GMPL-Modpack-NonCommercial-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M046-1.0`
 

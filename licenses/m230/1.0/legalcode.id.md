@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-NoAI-M230 1.0 · Teks Lisensi
+# GMPL-Modpack-NoRehosting-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M230-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic-M022 1.0 · Texto legal
+# GMPL-Modpack-NonCommercial-NoRehosting-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M022-1.0`
 

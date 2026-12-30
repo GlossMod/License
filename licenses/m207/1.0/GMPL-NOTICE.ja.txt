@@ -1,4 +1,4 @@
-GMPL-Share-NoAI-NoAnthropic-M207 1.0 | GMPL-M207-1.0
+GMPL-Share-NoAI-NoAnthropic 1.0 | GMPL-M207-1.0
 Game Mod Public License · Modの利用許諾表示
 
 Mod名とバージョン: [   ]

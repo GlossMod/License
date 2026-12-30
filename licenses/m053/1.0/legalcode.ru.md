@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoRehosting-M053 1.0 · Текст лицензии
+# GMPL-Original-NonCommercial-NoRehosting 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M053-1.0`
 

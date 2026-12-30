@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoRehosting-M246 1.0 · Текст лицензии
+# GMPL-Modpack-NoRehosting 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M246-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Personal-NonCommercial-M050 1.0 | GMPL-M050-1.0
+GMPL-Personal-NonCommercial 1.0 | GMPL-M050-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

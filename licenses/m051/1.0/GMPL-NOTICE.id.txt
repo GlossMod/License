@@ -1,4 +1,4 @@
-GMPL-Standalone-NonCommercial-NoRehosting-M051 1.0 | GMPL-M051-1.0
+GMPL-Standalone-NonCommercial-NoRehosting 1.0 | GMPL-M051-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

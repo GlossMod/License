@@ -1,4 +1,4 @@
-GMPL-Standalone-NonCommercial-NoAI-NoAnthropic-M011 1.0 | GMPL-M011-1.0
+GMPL-Standalone-NonCommercial-NoAI-NoAnthropic 1.0 | GMPL-M011-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoAI-M235 1.0 · Legal Code
+# GMPL-Standalone-NoAI 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M235-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Standalone-NonCommercial-NoAI-NoAnthropic-M011 1.0 | GMPL-M011-1.0
+GMPL-Standalone-NonCommercial-NoAI-NoAnthropic 1.0 | GMPL-M011-1.0
 Game Mod Public License · 作品授权声明
 
 作品名称及版本: [   ]

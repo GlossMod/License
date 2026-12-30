@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoAI-M047 1.0 · 法律文本
+# GMPL-Share-NonCommercial-NoAI 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M047-1.0`
 

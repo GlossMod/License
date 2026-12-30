@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-M118 1.0 · Teks Lisensi
+# GMPL-Modpack-FreeAccess-NoRehosting 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M118-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Original-M252 1.0 | GMPL-M252-1.0
+GMPL-Original 1.0 | GMPL-M252-1.0
 Game Mod Public License · Pemberitahuan Lisensi Mod
 
 Mod dan versi: [   ]

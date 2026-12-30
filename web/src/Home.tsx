@@ -96,7 +96,7 @@ function Comparison({ lang }: { lang: Locale }) {
             return <tr key={l.id} data-license={l.slug} onClick={event => {
               if (!(event.target as Element).closest('a')) navigate(url)
             }}>
-              <th scope="row"><Link to={url}><span>{licenseName(l, lang)}</span><small className="license-code">{l.code}</small></Link></th>
+              <th scope="row"><Link to={url}><span>{licenseName(l, lang)}</span></Link></th>
               <td className="badge-column">
                 <Link to={url} rel="license" title={t.deed}>
                   <img src={badgePath(l)} alt={'GMPL ' + l.code + ' ' + l.version}/>

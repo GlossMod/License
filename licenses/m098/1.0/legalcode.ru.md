@@ -1,4 +1,4 @@
-# GMPL-Personal-FreeAccess-NoAI-M098 1.0 · Текст лицензии
+# GMPL-Personal-FreeAccess-NoAI 1.0 · Текст лицензии
 
 Game Mod Public License · `GMPL-M098-1.0`
 

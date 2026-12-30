@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-M113 1.0 · Texto legal
+# GMPL-Original-FreeAccess-NoRehosting 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M113-1.0`
 

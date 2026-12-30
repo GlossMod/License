@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-NoAnthropic-M211 1.0 · 라이선스 전문
+# GMPL-Standalone-NoRehosting-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M211-1.0`
 

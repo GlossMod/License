@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoAI-NoAnthropic-M009 1.0 · Legal Code
+# GMPL-Original-NonCommercial-NoAI-NoAnthropic 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M009-1.0`
 

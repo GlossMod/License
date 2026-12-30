@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoAI-M045 1.0 · ライセンス条文
+# GMPL-Original-NonCommercial-NoAI 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M045-1.0`
 

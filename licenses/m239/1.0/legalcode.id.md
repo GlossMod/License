@@ -1,4 +1,4 @@
-# GMPL-Share-NoAI-M239 1.0 · Teks Lisensi
+# GMPL-Share-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M239-1.0`
 

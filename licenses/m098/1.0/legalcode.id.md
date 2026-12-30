@@ -1,4 +1,4 @@
-# GMPL-Personal-FreeAccess-NoAI-M098 1.0 · Teks Lisensi
+# GMPL-Personal-FreeAccess-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M098-1.0`
 

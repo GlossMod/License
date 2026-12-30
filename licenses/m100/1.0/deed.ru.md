@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-M100 1.0 · Краткое описание лицензии
+# GMPL-Original-FreeAccess-NoRehosting-NoAI 1.0 · Краткое описание лицензии
 
 [Текст лицензии](legalcode.ru.md) · [Лицензионное уведомление для мода](GMPL-NOTICE.ru.txt) · [Все лицензии](../../../docs/1.0/index.ru.md)
 

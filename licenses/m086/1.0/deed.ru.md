@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic-M086 1.0 · Краткое описание лицензии
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAnthropic 1.0 · Краткое описание лицензии
 
 [Текст лицензии](legalcode.ru.md) · [Лицензионное уведомление для мода](GMPL-NOTICE.ru.txt) · [Все лицензии](../../../docs/1.0/index.ru.md)
 

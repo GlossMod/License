@@ -1,4 +1,4 @@
-# GMPL-Share-NoAnthropic-M223 1.0 · Texte juridique
+# GMPL-Share-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M223-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Modpack-M254 1.0 · Teks Lisensi
+# GMPL-Modpack 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M254-1.0`
 

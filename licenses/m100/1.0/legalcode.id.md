@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAI-M100 1.0 · Teks Lisensi
+# GMPL-Original-FreeAccess-NoRehosting-NoAI 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M100-1.0`
 

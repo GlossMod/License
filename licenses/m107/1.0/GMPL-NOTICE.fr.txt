@@ -1,4 +1,4 @@
-GMPL-Standalone-FreeAccess-NoAI-M107 1.0 | GMPL-M107-1.0
+GMPL-Standalone-FreeAccess-NoAI 1.0 | GMPL-M107-1.0
 Game Mod Public License · Avis de licence du mod
 
 Mod et version: [   ]

@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-M063 1.0 · Teks Lisensi
+# GMPL-Share-NonCommercial 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M063-1.0`
 

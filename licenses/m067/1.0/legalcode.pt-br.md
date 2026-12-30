@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-NoAI-NoAnthropic-M067 1.0 · Texto legal
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Texto legal
 
 Game Mod Public License · `GMPL-M067-1.0`
 

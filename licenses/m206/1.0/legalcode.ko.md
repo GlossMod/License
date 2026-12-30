@@ -1,4 +1,4 @@
-# GMPL-Modpack-NoAI-NoAnthropic-M206 1.0 · 라이선스 전문
+# GMPL-Modpack-NoAI-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M206-1.0`
 

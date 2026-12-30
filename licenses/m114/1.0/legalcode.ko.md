@@ -1,4 +1,4 @@
-# GMPL-Personal-FreeAccess-M114 1.0 · 라이선스 전문
+# GMPL-Personal-FreeAccess 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M114-1.0`
 

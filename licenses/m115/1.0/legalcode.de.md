@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-M115 1.0 · Lizenztext
+# GMPL-Standalone-FreeAccess-NoRehosting 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M115-1.0`
 

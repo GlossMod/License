@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoAI-M111 1.0 · 라이선스 전문
+# GMPL-Share-FreeAccess-NoAI 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M111-1.0`
 

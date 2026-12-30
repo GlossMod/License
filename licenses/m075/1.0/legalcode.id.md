@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoAI-NoAnthropic-M075 1.0 · Teks Lisensi
+# GMPL-Standalone-FreeAccess-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M075-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic-M070 1.0 · Teks Lisensi
+# GMPL-Modpack-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M070-1.0`
 

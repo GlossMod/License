@@ -1,4 +1,4 @@
-# GMPL-Modpack-NonCommercial-M062 1.0 · Lizenztext
+# GMPL-Modpack-NonCommercial 1.0 · Lizenztext
 
 Game Mod Public License · `GMPL-M062-1.0`
 

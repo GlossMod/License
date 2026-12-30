@@ -1,4 +1,4 @@
-# GMPL-Standalone-NoRehosting-M243 1.0 · Legal Code
+# GMPL-Standalone-NoRehosting 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M243-1.0`
 

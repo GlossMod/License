@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoAI-NoAnthropic-M015 1.0 · Texte juridique
+# GMPL-Share-NonCommercial-NoAI-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M015-1.0`
 

@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-M115 1.0 · Legal Code
+# GMPL-Standalone-FreeAccess-NoRehosting 1.0 · Legal Code
 
 Game Mod Public License · `GMPL-M115-1.0`
 

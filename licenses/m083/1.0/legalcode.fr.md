@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-NoAnthropic-M083 1.0 · Texte juridique
+# GMPL-Standalone-FreeAccess-NoRehosting-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M083-1.0`
 

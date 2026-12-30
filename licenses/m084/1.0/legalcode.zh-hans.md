@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic-M084 1.0 · 法律文本
+# GMPL-Original-FreeAccess-NoRehosting-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M084-1.0`
 

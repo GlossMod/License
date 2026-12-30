@@ -1,4 +1,4 @@
-# GMPL-Original-M249 1.0 · Teks Lisensi
+# GMPL-Original 1.0 · Teks Lisensi
 
 Game Mod Public License · `GMPL-M249-1.0`
 

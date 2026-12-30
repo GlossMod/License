@@ -1,4 +1,4 @@
-GMPL-Modpack-NoAI-NoAnthropic-M206 1.0 | GMPL-M206-1.0
+GMPL-Modpack-NoAI-NoAnthropic 1.0 | GMPL-M206-1.0
 Game Mod Public License · 모드 이용허락 고지문
 
 모드 이름과 버전: [   ]

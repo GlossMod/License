@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-M241 1.0 · 法律文本
+# GMPL-Original-NoRehosting 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M241-1.0`
 

@@ -1,4 +1,4 @@
-GMPL-Original-NoRehosting-M241 1.0 | GMPL-M241-1.0
+GMPL-Original-NoRehosting 1.0 | GMPL-M241-1.0
 Game Mod Public License · Lizenzvermerk für die Mod
 
 Mod und Version: [   ]

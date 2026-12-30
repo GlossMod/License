@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoRehosting-NoAI-NoAnthropic-M071 1.0 · Texte juridique
+# GMPL-Share-FreeAccess-NoRehosting-NoAI-NoAnthropic 1.0 · Texte juridique
 
 Game Mod Public License · `GMPL-M071-1.0`
 

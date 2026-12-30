@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoAnthropic-M029 1.0 · 라이선스 전문
+# GMPL-Original-NonCommercial-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M029-1.0`
 

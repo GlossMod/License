@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-NoRehosting-NoAnthropic-M017 1.0 · ライセンス条文
+# GMPL-Original-NonCommercial-NoRehosting-NoAnthropic 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M017-1.0`
 

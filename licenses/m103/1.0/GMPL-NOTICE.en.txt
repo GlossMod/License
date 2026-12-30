@@ -1,4 +1,4 @@
-GMPL-Share-FreeAccess-NoRehosting-NoAI-M103 1.0 | GMPL-M103-1.0
+GMPL-Share-FreeAccess-NoRehosting-NoAI 1.0 | GMPL-M103-1.0
 Game Mod Public License · Mod License Notice
 
 Mod and version: [   ]

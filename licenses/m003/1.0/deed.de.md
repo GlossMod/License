@@ -1,4 +1,4 @@
-# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-NoAnthropic-M003 1.0 · Lizenzübersicht
+# GMPL-Standalone-NonCommercial-NoRehosting-NoAI-NoAnthropic 1.0 · Lizenzübersicht
 
 [Lizenztext](legalcode.de.md) · [Lizenzvermerk für die Mod](GMPL-NOTICE.de.txt) · [Alle Lizenzen](../../../docs/1.0/index.de.md)
 

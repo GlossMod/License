@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-NoAnthropic-M209 1.0 · 라이선스 전문
+# GMPL-Original-NoRehosting-NoAnthropic 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M209-1.0`
 

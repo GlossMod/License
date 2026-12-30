@@ -1,4 +1,4 @@
-# GMPL-Original-NoAnthropic-M217 1.0 · 法律文本
+# GMPL-Original-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M217-1.0`
 

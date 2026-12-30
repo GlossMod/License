@@ -1,4 +1,4 @@
-# GMPL-Original-NonCommercial-M057 1.0 · 라이선스 전문
+# GMPL-Original-NonCommercial 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M057-1.0`
 

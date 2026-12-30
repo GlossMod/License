@@ -1,4 +1,4 @@
-# GMPL-Share-FreeAccess-NoRehosting-M119 1.0 · ライセンスの概要
+# GMPL-Share-FreeAccess-NoRehosting 1.0 · ライセンスの概要
 
 [ライセンス条文](legalcode.ja.md) · [Modの利用許諾表示](GMPL-NOTICE.ja.txt) · [ライセンス一覧](../../../docs/1.0/index.ja.md)
 

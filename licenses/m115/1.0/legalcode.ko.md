@@ -1,4 +1,4 @@
-# GMPL-Standalone-FreeAccess-NoRehosting-M115 1.0 · 라이선스 전문
+# GMPL-Standalone-FreeAccess-NoRehosting 1.0 · 라이선스 전문
 
 Game Mod Public License · `GMPL-M115-1.0`
 

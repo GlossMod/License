@@ -1,4 +1,4 @@
-# GMPL-Original-FreeAccess-NoAI-NoAnthropic-M076 1.0 · 法律文本
+# GMPL-Original-FreeAccess-NoAI-NoAnthropic 1.0 · 法律文本
 
 Game Mod Public License · `GMPL-M076-1.0`
 

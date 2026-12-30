@@ -1,4 +1,4 @@
-# GMPL-Share-NonCommercial-NoRehosting-NoAI-M039 1.0 · ライセンス条文
+# GMPL-Share-NonCommercial-NoRehosting-NoAI 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M039-1.0`
 

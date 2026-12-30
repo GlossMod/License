@@ -1,4 +1,4 @@
-# GMPL-Original-NoRehosting-NoAnthropic-M213 1.0 · ライセンス条文
+# GMPL-Original-NoRehosting-NoAnthropic 1.0 · ライセンス条文
 
 Game Mod Public License · `GMPL-M213-1.0`
 
