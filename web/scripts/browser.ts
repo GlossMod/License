@@ -40,7 +40,7 @@ try {
   await page.getByRole('button',{name:'筛选'}).click()
   await page.getByRole('button',{name:'AI 使用 · 允许',exact:true}).click()
   await page.getByRole('button',{name:'Anthropic 自用 · 未授权',exact:true}).click()
-  assert.equal(await page.locator('tbody tr').count(),1)
+  assert.equal(await page.locator('tbody tr').count(), licenses.filter(l => l.permissions?.AI && !l.permissions?.AN).length)
   await page.keyboard.press('Escape')
   await page.locator('tr[data-license="by-nan"] a').first().click()
   await page.locator('.document').waitFor()
@@ -75,8 +75,10 @@ try {
   await sw('单独转载').click()
   await page.locator('.match h2').filter({hasText:'BY-NC-PO-NAI-NAN'}).waitFor()
   await sw('AI 使用').click()
-  await page.locator('.match h2').filter({hasText:'CUSTOM'}).waitFor()
+  await page.locator('.match h2').filter({hasText:'M030'}).waitFor()
   await screenshot('chooser')
+  await goto('/zh/licenses/custom/1.0/?options=M,P,H,AI')
+  await page.locator('.reader .badge-embed').waitFor()
   const previewPath = '/licenses/custom/1.0/badge-m-p-h-ai.svg'
   const target = '/zh/licenses/custom/1.0/?options=M,P,H,AI'
   const badge = page.locator('.badge-embed')

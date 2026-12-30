@@ -1,0 +1,31 @@
+GMPL M098 1.0 | GMPL-M098-1.0
+Game Mod Public License · Aviso de licencia del mod
+
+Mod y versión: [   ]
+Licenciante: [   ]
+Fecha de publicación: [   ]
+Archivos y directorios cubiertos: [   ]
+Exclusiones y licencias de terceros: [   ]
+Autor: [   ]
+URL de publicación original: [   ]
+Obras de origen, autores y URL originales: [   ]
+Responsable de la modificación, cambios y URL de publicación: [   ]
+
+Atribución y procedencia (BY)
+El Licenciante ofrece el material identificado bajo la licencia siguiente: GMPL-M098-1.0
+
+Los permisos de esta edición quedan fijados en la sección 4. Modificar una lista de opciones no los altera. Cualquier autorización distinta debe identificarse por separado y no puede presentarse como si fuera esta edición.
+
+R · Redistribución por separado: No concedido
+M · Modificación: Concedido
+P · Distribución en paquetes de mods: No concedido
+H · Alojamiento alternativo: No concedido
+AI · Uso de IA: No concedido
+AN · Uso propio de Anthropic: Concedido
+C · Uso comercial: Concedido
+F · Distribución de pago: No concedido
+
+La entrega por separado requiere R; la entrega únicamente en un paquete requiere P en su lugar. Ofrecer ambas modalidades requiere ambos permisos. Compartir una copia modificada exige además M. Una fuente de descarga nueva requiere H junto con R o P, según corresponda. La distribución de pago exige además C y F. El procesamiento comercial mediante IA exige C y AI; AN no sustituye a ninguno.
+Conserve con los archivos los créditos, las fuentes, este aviso y el texto legal completo en chino.
+Texto legal: legalcode.es.md
+Esta traducción es informativa. Prevalece el texto legal en chino. (legalcode.zh-hans.md)

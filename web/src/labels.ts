@@ -15,7 +15,7 @@ export const locales = {
 export type Locale = keyof typeof locales
 
 export function licenseName(item: { displayName?: { zh: string; en: string } }, lang: Locale) {
-  return item.displayName?.[lang === 'zh' ? 'zh' : 'en'] || ''
+  return item.displayName?.[lang === 'zh' ? 'zh' : 'en'] || 'GMPL-License'
 }
 
 const zh = {

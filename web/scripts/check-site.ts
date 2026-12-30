@@ -92,13 +92,13 @@ function reader(license: License, lang: string, variant: string, file: string) {
   })
 }
 
-assert.equal(licenses.length, 15, 'expected 14 fixed licenses and CUSTOM')
+assert.equal(licenses.length, 175, 'expected 174 fixed licenses and CUSTOM')
 for (const lang of ['zh', 'en']) page('/' + lang + '/', compareTable)
 check('/zh/licenses/no-such-license/1.0/', () => {}, 404)
 const index = '/licenses/1.0/index.json'
 check(index, (body) => assert(body.equals(readFileSync(generated(index))), 'catalog bytes differ'))
 for (const license of licenses) {
-  if (quick && !['by-nc', 'custom'].includes(license.slug)) continue
+  if (quick && !['by-nc', 'm000', 'custom'].includes(license.slug)) continue
   const base = filesBase(license)
   check(base + 'badge.svg', body => {
     assert(body.equals(readFileSync(generated(base + 'badge.svg'))), 'wrong badge')

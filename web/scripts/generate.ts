@@ -93,11 +93,27 @@ function customDescription(tag: string) {
 
 type Entry = Pick<License, 'code' | 'zh' | 'en'>
 const catalog: Entry[] = JSON.parse(readFileSync(`../templates/${version}/catalog.json`, 'utf8'))
+const known = new Set(catalog.map(entry => entry.code))
+for (const slug of readdirSync('../licenses')) {
+  const source = join('../licenses', slug, version)
+  if (!existsSync(source)) continue
+  const noticePath = join(source, 'GMPL-NOTICE.txt')
+  if (!existsSync(noticePath)) continue
+  const code = readFileSync(noticePath, 'utf8').match(/^GMPL ([A-Z0-9-]+) 1\.0 \|/)?.[1]
+  if (!code || known.has(code) || code === 'CUSTOM') continue
+  const description = (tag: string) => {
+    const deed = readFileSync(join(source, `deed.${tag}.md`), 'utf8')
+    const summary = deed.match(/^\*\*([^*\n]+)\*\*/m)?.[1] ?? `GMPL ${code} fixed permission combination.`
+    return { summary, example: summary }
+  }
+  catalog.push({ code, zh: description('zh-hans'), en: description('en') })
+  known.add(code)
+}
 catalog.push({ code: 'CUSTOM', zh: customDescription('zh-hans'), en: customDescription('en') })
 assert.equal(new Set(catalog.map((entry) => entry.code)).size, catalog.length, 'Duplicate edition')
 
 const editions = catalog.map(({ code, zh, en }) => {
-  assert(/^(BY(-[A-Z]+)*|CUSTOM)$/.test(code), 'Invalid edition code')
+  assert(/^(BY(-[A-Z]+)*|M\d{3}|CUSTOM)$/.test(code), 'Invalid edition code')
   const slug = code.toLowerCase()
   const id = `GMPL-${code}-${version}`
   const source = join('../licenses', slug, version)
@@ -121,7 +137,7 @@ const editions = catalog.map(({ code, zh, en }) => {
     return { deed, legalCode: deed + 'legalcode/' }
   }
   const license = {
-    code, slug, version, id, zh, en, displayName: displayNames[code],
+    code, slug, version, id, zh, en, displayName: displayNames[code] ?? { zh: `GMPL-${code}`, en: `GMPL-${code}` },
     kind: template ? 'template' : 'fixed',
     status: 'draft',
     authoritativeLanguage: 'zh-Hans',

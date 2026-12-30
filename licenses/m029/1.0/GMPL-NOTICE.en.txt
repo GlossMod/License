@@ -1,0 +1,31 @@
+GMPL M029 1.0 | GMPL-M029-1.0
+Game Mod Public License · Mod License Notice
+
+Mod and version: [   ]
+Licensor: [   ]
+Release date: [   ]
+Covered files and directories: [   ]
+Exclusions and third-party licenses: [   ]
+Author: [   ]
+Original release URL: [   ]
+Upstream works, authors and original URLs: [   ]
+Modifier, changes and release URL: [   ]
+
+Attribution and provenance (BY)
+The Licensor offers the identified material under the following license: GMPL-M029-1.0
+
+This edition fixes the permissions in Section 4. An edited checklist cannot change them. A different grant must be identified separately and cannot be passed off as this edition.
+
+R · Standalone redistribution: Granted
+M · Modification: Not granted
+P · Modpack distribution: Granted
+H · Rehosting: Granted
+AI · AI use: Granted
+AN · Anthropic's own use: Not granted
+C · Commercial use: Not granted
+F · Paid distribution: Not granted
+
+Standalone delivery requires R; delivery only within a pack requires P instead. Offering both requires both. Sharing a modified copy additionally requires M. A new download source requires H as well as the applicable R or P. Paid distribution additionally requires C and F. Commercial AI processing requires both C and AI; AN does not substitute for either.
+Keep the credits, sources, this notice and the full Chinese legal text with the files.
+Legal Code: legalcode.en.md
+This is a reference translation. The Chinese legal text governs. (legalcode.zh-hans.md)

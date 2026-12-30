@@ -35,12 +35,13 @@ const symbols: Record<string, string> = {
 }
 
 function symbol(code: string, x: number) {
-  assert(Object.hasOwn(symbols, code), `Unknown GMPL badge symbol: ${code}`)
+  const matrix = /^M\d{3}$/.test(code)
+  assert(Object.hasOwn(symbols, code) || matrix, `Unknown GMPL badge symbol: ${code}`)
   const slash = code.startsWith('N')
     ? `<path d="M-11-11 11 11" stroke="${paper}" stroke-width="4.5"/><path d="M-11-11 11 11" stroke-width="2.8"/>`
     : ''
   return `<g transform="translate(${x} 23)" stroke="${ink}" stroke-width="2.4" fill="none">
-    ${symbols[code]}${slash}<circle r="16.5" stroke-width="2.8"/>
+    ${matrix ? '<path d="M-9-9h18v18h-18zM-9 0h18M0-9v18"/>' : symbols[code]}${slash}<circle r="16.5" stroke-width="2.8"/>
     ${text(0, 34, code, code === 'CUSTOM' ? 12 : 13)}
   </g>`
 }

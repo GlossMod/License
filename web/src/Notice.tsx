@@ -9,7 +9,7 @@ import { BadgeEmbed } from './BadgeEmbed'
 import { PermissionEditor } from './PermissionEditor'
 import './notice.css'
 
-const templates = import.meta.glob<string>('../../licenses/*/*/GMPL-NOTICE*.txt', {
+const templates = import.meta.glob<string>('../../licenses/*/*/GMPL-NOTICE.txt', {
   query: '?raw', import: 'default', eager: true,
 })
 
@@ -50,8 +50,6 @@ function fallbackTemplate(license: (typeof licenses)[number], lang: Locale) {
 function templateFor(license: (typeof licenses)[number], lang: Locale) {
   const tag = fileTags[lang]
   const base = `../../licenses/${license.slug}/${license.version}/`
-  const localized = tag && templates[base + 'GMPL-NOTICE.' + tag + '.txt']
-  if (localized) return { text: localized, file: 'GMPL-NOTICE.' + tag + '.txt' }
   if (lang === 'zh' && templates[base + 'GMPL-NOTICE.txt']) return { text: templates[base + 'GMPL-NOTICE.txt'], file: 'GMPL-NOTICE.txt' }
   return { text: fallbackTemplate(license, lang), file: 'GMPL-NOTICE.' + (tag ?? 'en') + '.txt' }
 }

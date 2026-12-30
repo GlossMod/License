@@ -1,0 +1,36 @@
+GMPL M027 1.0 | GMPL-M027-1.0
+游戏模组公共许可协议 / Game Mod Public License
+作品授权声明 / Mod License Notice
+
+作品及版本 / Mod and version: [作品名、版本号]
+许可人 / Licensor: [权利人或获授权的许可人]
+发布日期 / Release date: [YYYY-MM-DD]
+授权范围 / Covered material: [列明文件、目录或适用范围]
+排除内容及许可 / Exclusions and licenses: [第三方内容及适用许可；没有则填“无”]
+
+BY · 必须署名 / Attribution required
+作者 / Author: [作者署名]
+作品发布地址 / Original release URL: [作品发布页完整网址]
+上游作品、原作者及原址 / Upstream work, author and URL: [每部作品单列一行；原创且无上游则填“无”]
+修改者及改动 / Modified by and changes: [如无修改则填“无”]
+
+许可人对上述范围内的作品采用 GMPL-M027-1.0，以随附法律文本为准。
+The licensor offers the covered material under GMPL-M027-1.0.
+本版权限固定，不可用改动下表的方式更改。
+The terms are fixed by the accompanying Legal Code.
+
+单独转载 / Standalone redistribution: 允许 / Granted
+修改 / Modification: 允许 / Granted
+整合包分发 / Modpack distribution: 未授权 / Not granted
+重新托管 / Rehosting: 允许 / Granted
+AI 使用 / AI use: 允许 / Granted
+Anthropic 自用 / Anthropic's own use: 未授权 / Not granted
+商业使用 / Commercial use: 未授权 / Not granted
+收费分发 / Paid distribution: 未授权 / Not granted
+
+单独提供须有 R，随整合包提供须有 P。另设下载源须加 H，收费分发须加 C 和 F。
+Standalone distribution requires R; modpacks require P. Add H for rehosting.
+Add both C and F for paid distribution.
+
+请保留署名、来源、本声明及随附的协议全文 legalcode.zh-hans.md。
+Keep the credits, sources, this notice and the full terms in legalcode.zh-hans.md.
