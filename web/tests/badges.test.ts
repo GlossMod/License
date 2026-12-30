@@ -12,6 +12,7 @@ function readBadge(item: License, selection?: Permissions) {
   const svg = readFileSync('public' + path, 'utf8')
   assert(svg.includes(`<title id="title">${item.displayName?.en} · GMPL ${item.code} ${item.version} - Attribution required</title>`))
   assert(svg.includes(`>GMPL ${item.version}</text>`))
+  assert(svg.includes('>BY</text>'))
   assert.equal(svg.match(/\bhref=/g)?.length, 1)
   assert(svg.includes(`<a href="${origin}${badgeDeed(item, 'zh', selection)}" target="_blank" rel="noopener noreferrer">`))
   assert.doesNotMatch(svg, /<script|<image|<foreignObject|<style|@font-face|url\(|\son\w+=/i)
@@ -28,14 +29,7 @@ test('every base badge uses its own edition code and points to its Deed', () => 
     const svg = readBadge(item)
     const abbreviations = Array.from(svg.matchAll(/<text [^>]+y="34"[^>]*>([A-Z]+)<\/text>/g), (m) => m[1])
     if (item.kind === 'fixed') {
-      if (item.code.split('-').length > 3) {
-        assert.deepEqual(abbreviations, [])
-        assert(svg.includes(item.displayName!.en))
-        assert(svg.includes(`GMPL ${item.code} ${item.version}`))
-      } else {
-        assert.deepEqual(abbreviations, item.code.split('-'))
-        assert(svg.includes('>BY</text>'))
-      }
+      assert.deepEqual(abbreviations, item.code.split('-'))
       assert.equal(badgePath(item, emptyPermissions()), path)
       assert.equal(badgeDeed(item, 'jp', emptyPermissions()), '/jp' + filesBase(item))
     } else {
