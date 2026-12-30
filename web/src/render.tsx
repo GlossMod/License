@@ -41,7 +41,7 @@ function write(path: string, file: string, contentPath = path) {
 }
 
 for (const lang of languages) {
-  const suffixes = ['', 'choose/', 'notice/', 'guide/']
+  const suffixes = ['', 'choose/', 'notice/', 'guide/', 'faq/']
   for (const item of licenses) {
     const base = filesBase(item).slice(1)
     suffixes.push(base, base + 'legalcode/', base + 'json/')

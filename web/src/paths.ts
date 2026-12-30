@@ -60,16 +60,21 @@ const homeSeo: Record<Locale, { title: string; description: string }> = {
   },
 }
 
+const faqDescriptions: Partial<Record<Locale, string>> = {
+  zh: '关于 GMPL 游戏模组公共许可协议的常见问题：如何使用、许可效力、授权限制、AI 使用以及作品被侵权后的处理建议。',
+  en: 'Frequently asked questions about GMPL: how to use the license, its legal effect, permission limits, AI use and what to do when your work is infringed.',
+}
+
 export function pageInfo(pathname: string) {
   const [, code, page, slug, version, view] = pathname.split('/')
   const lang = languages.find(l => l === code) ?? 'zh'
   const t = labels[lang]
   const item = page === 'licenses' ? licenses.find(l => l.slug === slug && l.version === version) : undefined
   if (!page) return { ...homeSeo[lang], lang, item, view }
-  const titles: Record<string, string> = { choose: t.choose, guide: t.guide, notice: t.notice }
+  const titles: Record<string, string> = { choose: t.choose, guide: t.guide, notice: t.notice, faq: t.faq }
   const title = (item
     ? 'GMPL ' + item.code + ' ' + item.version + ' · ' + (view === 'legalcode' ? t.legal : view === 'json' ? 'JSON code' : t.deed)
     : 'GMPL · ' + (titles[page] || t.title)) + ' | GMPL'
-  const description = item?.[lang === 'zh' ? 'zh' : 'en'].summary || t.intro
+  const description = item?.[lang === 'zh' ? 'zh' : 'en'].summary || faqDescriptions[lang] || t.intro
   return { title, description, lang, item, view }
 }

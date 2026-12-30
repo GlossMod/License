@@ -10,11 +10,9 @@ const fixed = licenses.filter((l) => l.kind === 'fixed')
 
 test('all editions have stable JSON, attribution and byte-identical localizations', () => {
   const catalog = JSON.parse(readFileSync('../templates/1.0/catalog.json', 'utf8'))
-  assert.deepEqual(fixed.filter(({ code }) => catalog.some((entry: { code: string }) => entry.code === code))
-    .map(({ code, zh, en }) => ({ code, zh, en })), catalog)
+  assert.deepEqual(fixed.map(({ code, zh, en }) => ({ code, zh, en })), catalog)
   assert.equal(new Set(licenses.map((l) => l.id)).size, licenses.length)
-  assert.equal(licenses.length, 175)
-  assert.equal(licenses.filter((l) => /^M\d{3}$/.test(l.code)).length, 160)
+  assert.equal(licenses.length, fixed.length + 1)
   assert.equal(licenses.find((l) => l.code === 'BY')?.displayName?.zh, 'GMPL-Open')
   assert.equal(licenses.find((l) => l.code === 'BY')?.displayName?.en, 'GMPL-Open')
   assert.equal(licenses.find((l) => l.code === 'CUSTOM')?.displayName?.zh, 'GMPL-Custom')
@@ -67,8 +65,7 @@ test('all eight rights agree with both Legal Codes and the bilingual notice for 
       assert(rows[i].endsWith(`: ${status} / ${translation}`), l.id + r)
     })
     assert.deepEqual(normalize(p), p)
-    if (/^M\d{3}$/.test(l.code)) assert.deepEqual(matchLicense(p).permissions, p)
-    else assert.equal(matchLicense(p).id, l.id)
+    assert.equal(matchLicense(p).id, l.id)
   }
 })
 
@@ -131,7 +128,7 @@ test('the selector never substitutes a broader or narrower license, across all 2
 
 test('friendly names are aliases and never alter canonical IDs or permissions', () => {
   for (const license of licenses) {
-  assert.match(license.id, /^GMPL-(?:BY(?:-[A-Z]+)*|M\d{3}|CUSTOM)-1\.0$/)
+    assert.match(license.id, /^GMPL-(?:BY(?:-[A-Z]+)*|CUSTOM)-1\.0$/)
     assert.ok(license.displayName)
     assert.notEqual(license.displayName.zh, license.code)
     assert.notEqual(license.displayName.en, license.code)
@@ -148,7 +145,7 @@ test('commercial use is not paid distribution; AI is not Anthropic eligibility',
   assert.equal(matchLicense({ ...by, F: false }).code, 'BY-NF')
   assert.equal(matchLicense({ ...by, AI: false }).code, 'BY-NAI')
   assert.equal(matchLicense({ ...by, AN: false }).code, 'BY-NAN')
-  assert.match(matchLicense({ ...by, AI: false, AN: false }).code, /^M\d{3}$/)
+  assert.equal(matchLicense({ ...by, AI: false, AN: false }).code, 'CUSTOM')
   assert.equal(matchLicense({ ...emptyPermissions(), M: true, P: true, H: true }).code, 'BY-NC-PO-NAI-NAN')
   assert.equal(matchLicense(emptyPermissions()).code, 'BY-NC-ND-NR-NAI-NAN')
 })

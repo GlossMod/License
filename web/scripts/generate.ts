@@ -77,6 +77,20 @@ function templateDefaults(notice: string): Permissions {
   return Object.fromEntries(keys.map((k) => [k, false])) as Permissions
 }
 
+function writeJson(path: string, value: unknown) {
+  writeFileSync(path, JSON.stringify(value, null, 2) + '\n')
+}
+
+// The bilingual draft gives this example in prose; the multilingual one has a scenario table.
+function customDescription(tag: string) {
+  const deed = readFileSync(`../licenses/custom/${version}/deed.${tag}.md`, 'utf8').replaceAll('`', '')
+  const summary = deed.match(/^\*\*([^*\n]+YES[^*\n]+)\*\*/m)?.[1]
+  const example = deed.match(/^\| ([^|]+ \| M \+ R \+ H \| [^|]+) \|$/m)?.[1]
+    ?? deed.replaceAll('**', '').match(/^(?:例如，|For example, )[^\n]*?H=YES[。.]/m)?.[0]
+  assert(summary && example, `Unknown CUSTOM Deed format: ${tag}`)
+  return { summary, example }
+}
+
 function matrixDisplayName(code: string, permissions: Permissions) {
   const all = keys.every(key => permissions[key])
   const parts: string[] = []
@@ -96,28 +110,13 @@ function matrixDisplayName(code: string, permissions: Permissions) {
   return `GMPL-${parts.join('-')}`
 }
 
-function writeJson(path: string, value: unknown) {
-  writeFileSync(path, JSON.stringify(value, null, 2) + '\n')
-}
-
-// The bilingual draft gives this example in prose; the multilingual one has a scenario table.
-function customDescription(tag: string) {
-  const deed = readFileSync(`../licenses/custom/${version}/deed.${tag}.md`, 'utf8').replaceAll('`', '')
-  const summary = deed.match(/^\*\*([^*\n]+YES[^*\n]+)\*\*/m)?.[1]
-  const example = deed.match(/^\| ([^|]+ \| M \+ R \+ H \| [^|]+) \|$/m)?.[1]
-    ?? deed.replaceAll('**', '').match(/^(?:例如，|For example, )[^\n]*?H=YES[。.]/m)?.[0]
-  assert(summary && example, `Unknown CUSTOM Deed format: ${tag}`)
-  return { summary, example }
-}
-
 type Entry = Pick<License, 'code' | 'zh' | 'en'>
 const catalog: Entry[] = JSON.parse(readFileSync(`../templates/${version}/catalog.json`, 'utf8'))
 const known = new Set(catalog.map(entry => entry.code))
 for (const slug of readdirSync('../licenses')) {
   const source = join('../licenses', slug, version)
-  if (!existsSync(source)) continue
   const noticePath = join(source, 'GMPL-NOTICE.txt')
-  if (!existsSync(noticePath)) continue
+  if (!existsSync(source) || !existsSync(noticePath)) continue
   const code = readFileSync(noticePath, 'utf8').match(/\| GMPL-([A-Z0-9-]+)-1\.0\s*$/m)?.[1]
   if (!code || known.has(code) || code === 'CUSTOM') continue
   const description = (tag: string) => {

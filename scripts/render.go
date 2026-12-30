@@ -28,85 +28,10 @@ type edition struct {
 	Zh, En description
 }
 
-var matrixGranted = map[string]map[string]bool{}
-
-func matrixEditions() []edition {
-	seen := map[string]bool{}
-	var result []edition
-	for mask := 0; mask < 256; mask++ {
-		granted := make(map[string]bool)
-		for i, key := range rights {
-			granted[key] = mask&(1<<i) != 0
-		}
-		distribution := granted["R"] || granted["P"]
-		granted["H"] = granted["H"] && distribution
-		granted["F"] = granted["F"] && granted["C"] && distribution
-		bits := 0
-		for i, key := range rights {
-			if granted[key] {
-				bits |= 1 << i
-			}
-		}
-		key := fmt.Sprintf("M%03d", bits)
-		if seen[key] {
-			continue
-		}
-		seen[key] = true
-		matrixGranted[key] = granted
-		result = append(result, edition{Code: key,
-			Zh: description{Summary: "固定授权组合：仅表中列出的权限获准，署名和其他条件仍适用。", Example: "请按权限表核对具体行为，并随作品附上对应声明和法律文本。"},
-			En: description{Summary: "A fixed permission combination. Only the rights shown in the table are granted; attribution and other conditions still apply.", Example: "Check the permission table for each action and ship the matching notice and Legal Code with the Work."},
-		})
-	}
-	return result
-}
-
 type terms struct {
 	Code, Slug, Name, ID string
 	Custom               bool
 	Granted              map[string]bool
-}
-
-func matrixDisplayName(code string, granted map[string]bool) string {
-	parts := []string{}
-	all := true
-	for _, key := range rights {
-		if !granted[key] {
-			all = false
-			break
-		}
-	}
-	if all {
-		parts = append(parts, "Open")
-	} else {
-		switch {
-		case !granted["M"]:
-			parts = append(parts, "Original")
-		case !granted["R"] && !granted["P"]:
-			parts = append(parts, "Personal")
-		case granted["R"] && !granted["P"]:
-			parts = append(parts, "Standalone")
-		case granted["P"] && !granted["R"]:
-			parts = append(parts, "Modpack")
-		default:
-			parts = append(parts, "Share")
-		}
-		if !granted["C"] {
-			parts = append(parts, "NonCommercial")
-		} else if !granted["F"] {
-			parts = append(parts, "FreeAccess")
-		}
-		if !granted["H"] && (granted["R"] || granted["P"]) {
-			parts = append(parts, "NoRehosting")
-		}
-		if !granted["AI"] {
-			parts = append(parts, "NoAI")
-		}
-		if !granted["AN"] {
-			parts = append(parts, "NoAnthropic")
-		}
-	}
-	return "GMPL-" + strings.Join(parts, "-")
 }
 
 // Start with BY and apply each restriction before deriving the dependent rights.
@@ -117,17 +42,6 @@ func licenseTerms(code string) (terms, error) {
 		Granted: make(map[string]bool),
 	}
 	if t.Custom {
-		return t, nil
-	}
-	if strings.HasPrefix(code, "M") {
-		granted, ok := matrixGranted[code]
-		if !ok {
-			return terms{}, fmt.Errorf("unknown matrix edition %q", code)
-		}
-		for key, value := range granted {
-			t.Granted[key] = value
-		}
-		t.Name = matrixDisplayName(code, granted) + " " + version
 		return t, nil
 	}
 	parts := strings.Split(code, "-")
@@ -259,12 +173,6 @@ func loadLocales(dir string, catalog []edition) ([]locale, error) {
 				summaries[e.Code] = []any{desc.Summary, desc.Example}
 			}
 			l.T["editions"] = summaries
-		} else if editions, ok := l.T["editions"].(map[string]any); ok {
-			for _, e := range catalog {
-				if _, exists := editions[e.Code]; !exists {
-					editions[e.Code] = []any{"Fixed permission combination.", "Check the permission table."}
-				}
-			}
 		}
 		locales = append(locales, l)
 		if err := validate(tag, l.T, locales[0].T); err != nil {
@@ -284,9 +192,7 @@ func render(check bool) error {
 	if err := json.Unmarshal(data, &catalog); err != nil {
 		return err
 	}
-	matrix := matrixEditions()
-	fullCatalog := append(catalog, matrix...)
-	locales, err := loadLocales(dir, fullCatalog)
+	locales, err := loadLocales(dir, catalog)
 	if err != nil {
 		return err
 	}
@@ -297,7 +203,7 @@ func render(check bool) error {
 	}
 	var editions []terms
 	seen := make(map[string]bool)
-	for _, entry := range append(fullCatalog, edition{Code: "CUSTOM"}) {
+	for _, entry := range append(catalog, edition{Code: "CUSTOM"}) {
 		t, err := licenseTerms(entry.Code)
 		if err != nil {
 			return err

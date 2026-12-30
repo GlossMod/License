@@ -35,10 +35,8 @@ function page(path: string, verify: (html: string) => void) {
 
 function compareTable(html: string) {
   const rows = [...html.matchAll(/<tr\b([^>]*\bdata-license=[^>]*)>([\s\S]*?)<\/tr>/gi)]
-  const total = /class="matrix"[^>]*data-total="(\d+)"/.exec(html)?.[1]
-  assert.equal(Number(total), licenses.length, 'incorrect comparison total')
-  assert.equal(rows.length, Math.min(25, licenses.length), 'incomplete comparison page')
-  for (const { slug, permissions } of licenses.slice(0, 25)) {
+  assert.equal(rows.length, licenses.length, 'incomplete comparison table')
+  for (const { slug, permissions } of licenses) {
     const row = rows.find(([, tag]) => attr(tag, 'data-license') === slug)
     assert(row, 'missing row for ' + slug)
     assert(row[2].includes('/licenses/' + slug + '/1.0/badge.svg'), 'missing badge: ' + slug)
@@ -94,13 +92,13 @@ function reader(license: License, lang: string, variant: string, file: string) {
   })
 }
 
-assert.equal(licenses.length, 175, 'expected 174 fixed licenses and CUSTOM')
+assert.equal(licenses.length, 15, 'expected 14 fixed licenses and CUSTOM')
 for (const lang of ['zh', 'en']) page('/' + lang + '/', compareTable)
 check('/zh/licenses/no-such-license/1.0/', () => {}, 404)
 const index = '/licenses/1.0/index.json'
 check(index, (body) => assert(body.equals(readFileSync(generated(index))), 'catalog bytes differ'))
 for (const license of licenses) {
-  if (quick && !['by-nc', 'm000', 'custom'].includes(license.slug)) continue
+  if (quick && !['by-nc', 'custom'].includes(license.slug)) continue
   const base = filesBase(license)
   check(base + 'badge.svg', body => {
     assert(body.equals(readFileSync(generated(base + 'badge.svg'))), 'wrong badge')

@@ -5,6 +5,7 @@ import { Check, Github, Globe, Menu, Moon, Sun, X } from 'lucide-react'
 import Home from './Home'
 import Guide from './Guide'
 import Notice from './Notice'
+import FAQ from './FAQ'
 import { blankFields } from './noticeModel'
 import Reader from './Reader'
 import { Choose } from './PermissionEditor'
@@ -20,7 +21,7 @@ function Header({ lang }: { lang: Locale }) {
   const t = labels[lang]
   const base = '/' + lang + '/'
   const nav = [
-    [t.home,''], [t.compare,'#compare'], [t.choose,'choose/'], [t.notice,'notice/'], [t.guide,'guide/'],
+    [t.home,''], [t.compare,'#compare'], [t.choose,'choose/'], [t.notice,'notice/'], [t.guide,'guide/'], [t.faq,'faq/'],
   ]
   const current = location.pathname + location.hash
   const toggle = () => {
@@ -101,6 +102,7 @@ export default function App({ initial }: {initial?: {path: string; html: string}
         <Route path="choose" element={<Choose lang={lang}/>}/>
         <Route path="notice" element={<Notice lang={lang} fields={fields} setFields={setFields}/>}/>
         <Route path="guide" element={<Guide lang={lang}/>}/>
+        <Route path="faq" element={<FAQ lang={lang}/>}/>
         <Route path="licenses/:code/:version" element={reader}/>
         <Route path="licenses/:code/:version/legalcode" element={reader}/>
         <Route path="licenses/:code/:version/json" element={reader}/>
