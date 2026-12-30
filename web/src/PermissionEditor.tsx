@@ -1,9 +1,10 @@
 import { Link, useSearchParams } from 'react-router-dom'
 import * as Switch from '@radix-ui/react-switch'
 import { ArrowRight, BookOpen, RotateCcw, ShieldCheck } from 'lucide-react'
-import { emptyPermissions, matchLicense, normalize, rights, type Permissions, type Right } from './data'
+import { matchLicense, normalize, rights, type Permissions, type Right } from './data'
 import { labels, type Locale } from './labels'
-import { licensePath } from './paths'
+import { badgeDeed } from './badge'
+import { BadgeEmbed } from './BadgeEmbed'
 import { readOptions } from './noticeModel'
 
 export const columns: Right[] = ['R', 'M', 'P', 'H', 'C', 'F', 'AI', 'AN']
@@ -59,10 +60,12 @@ export function PermissionEditor({ value, onChange, lang }: {
 export function Choose({ lang }: { lang: Locale }) {
   const t = labels[lang]
   const [query, setQuery] = useSearchParams()
-  const value = readOptions(query.getAll('options').length === 1 ? query.get('options') : null)
+  const specified = query.getAll('options')
+  // Only a fresh chooser uses the preset. Explicitly switching everything off is distinct.
+  const value = readOptions(specified.length === 0 ? 'R,M,P,H' : specified.length === 1 ? specified[0] : null)
   function setValue(p: Permissions) {
     const selected = rights.filter(r => p[r]).join(',')
-    setQuery(selected ? { options: selected } : {}, { replace: true })
+    setQuery({ options: selected }, { replace: true })
   }
   const license = matchLicense(value)
   const options = rights.filter(r => value[r])
@@ -74,7 +77,7 @@ export function Choose({ lang }: { lang: Locale }) {
     <div className="choose-layout">
       <section>
         <div className="between"><h2>{t.options}</h2>
-          <button className="btn ghost" onClick={() => setValue(emptyPermissions())}><RotateCcw size={15}/>{t.clear}</button>
+          <button className="btn ghost" onClick={() => setQuery({}, { replace: true })}><RotateCcw size={15}/>{t.clear}</button>
         </div>
         <PermissionEditor lang={lang} value={value} onChange={setValue}/>
       </section>
@@ -88,8 +91,11 @@ export function Choose({ lang }: { lang: Locale }) {
             <dd>{columns.filter(r => value[r] === allowed).map(r => t[r]).join(lang==='zh' ? '、' : ', ') || '–'}</dd>
           </div>)}
         </dl>
-        <Link className="btn primary" to={dest}>{t.create}<ArrowRight size={17}/></Link>
-        <Link className="btn secondary" to={licensePath(lang,license) + (license.kind === 'template' ? '?options=' + options.join(',') : '')}><BookOpen size={17}/>{t.deed}</Link>
+        <BadgeEmbed lang={lang} item={license} permissions={value}/>
+        <div className="match-actions">
+          <Link className="btn primary" to={dest}>{t.create}<ArrowRight size={17}/></Link>
+          <Link className="btn secondary" to={badgeDeed(license,lang,value)}><BookOpen size={17}/>{t.deed}</Link>
+        </div>
       </aside>
     </div>
   </main>

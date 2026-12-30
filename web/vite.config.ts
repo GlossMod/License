@@ -5,7 +5,7 @@ import { resolve } from 'node:path'
 export default defineConfig(({isPreview}) => ({
   appType: isPreview ? 'mpa' : 'spa',
   plugins: [react()],
-  server: { fs: { allow: [resolve('.'), resolve('../licenses')] } },
+  server: { fs: { allow: [resolve('.'), resolve('../licenses'), resolve('../templates/1.0/i18n')] } },
   build: {
     copyPublicDir: !process.argv.includes('--ssr'),
     rollupOptions: {

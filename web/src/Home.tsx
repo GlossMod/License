@@ -5,6 +5,8 @@ import { licenses, type Right } from './data'
 import { labels, type Locale } from './labels'
 import { licensePath } from './paths'
 import { columns, explain } from './PermissionEditor'
+import { badgePath } from './badge'
+import { badgeLabel } from './BadgeEmbed'
 import { Hint, Pop } from './ui'
 
 type State = 'yes' | 'no' | 'custom'
@@ -65,6 +67,7 @@ function Comparison({ lang }: { lang: Locale }) {
       <table>
         <thead><tr>
           <th scope="col">{t.license}</th>
+          <th scope="col" className="badge-column">{badgeLabel(lang)}</th>
           {columns.map(r => <th key={r} scope="col"><Hint text={explain(lang,r)}>
             <button className="right-name" aria-label={t[r]}>{t[r]}</button>
           </Hint></th>)}
@@ -77,6 +80,11 @@ function Comparison({ lang }: { lang: Locale }) {
               if (!(event.target as Element).closest('a')) navigate(url)
             }}>
               <th scope="row"><Link to={url}>{l.code}</Link></th>
+              <td className="badge-column">
+                <Link to={url} rel="license" title={t.deed}>
+                  <img src={badgePath(l)} alt={'GMPL ' + l.code + ' ' + l.version}/>
+                </Link>
+              </td>
               {columns.map(r => {
                 const s = l.permissions ? (l.permissions[r] ? 'yes' : 'no') : 'custom'
                 return <td key={r} data-right={r} data-state={s} title={t[r] + ' · ' + t[s]}>
@@ -92,7 +100,7 @@ function Comparison({ lang }: { lang: Locale }) {
     {!items.length && <div className="empty">{t.notFound}<button className="btn ghost" onClick={clear}>{t.clear}</button></div>}
     <div className="compare-bottom">
       <Link to={'/' + lang + '/guide/'}>{t.guide}<ArrowRight size={16}/></Link>
-      <a href="/licenses/1.0/index.json"><FileJson size={16}/>{t.machine} · JSON</a>
+      <a href="/licenses/1.0/index.json"><FileJson size={16}/>JSON code</a>
     </div>
   </section>
 }
@@ -103,7 +111,7 @@ export default function Home({ lang }: { lang: Locale }) {
     <section className="hero">
       <div className="wrap hero-in">
         <div className="hero-text">
-          <h1><span className="brand-name">GMPL <span className="draft">v1.0 {t.draft}</span></span>
+          <h1><span className="brand-name">GMPL <span className="version">v1.0</span></span>
             <span className="full-name">{t.title}</span>
           </h1>
           <p>{t.intro}</p>
@@ -112,7 +120,7 @@ export default function Home({ lang }: { lang: Locale }) {
             <Link className="btn secondary" to={'/' + lang + '/notice/'}><FilePenLine size={17}/>{t.create}</Link>
           </div>
         </div>
-        <img className="emblem" width="330" height="322" alt="" fetchPriority="high" src="/gmpl.png"/>
+        <img className="emblem" width="300" height="300" alt="GlossMod" fetchPriority="high" src="/icon.png"/>
       </div>
     </section>
     <Comparison lang={lang}/>

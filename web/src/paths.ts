@@ -20,7 +20,7 @@ export function pageInfo(pathname: string) {
   const item = page === 'licenses' ? licenses.find(l => l.slug === slug && l.version === version) : undefined
   const titles: Record<string, string> = { choose: t.choose, guide: t.guide, notice: t.notice }
   const title = item
-    ? 'GMPL ' + item.code + ' ' + item.version + ' · ' + (view === 'legalcode' ? t.legal : view === 'json' ? t.machine + ' JSON' : t.deed)
+    ? 'GMPL ' + item.code + ' ' + item.version + ' · ' + (view === 'legalcode' ? t.legal : view === 'json' ? 'JSON code' : t.deed)
     : 'GMPL · ' + (titles[page] || t.title)
   const description = item?.[lang === 'zh' ? 'zh' : 'en'].summary || t.intro
   return { title, description, lang, item, view }

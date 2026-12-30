@@ -39,6 +39,7 @@ function compareTable(html: string) {
   for (const { slug, permissions } of licenses) {
     const row = rows.find(([, tag]) => attr(tag, 'data-license') === slug)
     assert(row, 'missing row for ' + slug)
+    assert(row[2].includes('/licenses/' + slug + '/1.0/badge.svg'), 'missing badge: ' + slug)
     const cells = row[2].match(/<td\b[^>]*\bdata-right=[^>]*>/gi) ?? []
     assert.equal(cells.length, rights.length, 'incomplete permissions for ' + slug)
     for (const key of rights) {
@@ -82,6 +83,11 @@ function reader(license: License, lang: string, variant: string, file: string) {
       assert(isDeepStrictEqual(JSON.parse(text(pre[1])), license), 'JSON preview differs from index')
     } else {
       documentBody(html, file)
+      if (variant === 'legalcode/' && license.permissions) {
+        const decisions = [...html.matchAll(/<td class="decision" data-state="(yes|no)"/g)]
+        assert.deepEqual(decisions.map(m => m[1]), rights.map(r => license.permissions![r] ? 'yes' : 'no'))
+      }
+      if (!variant) assert(html.includes(filesBase(license) + 'badge.svg'), 'missing Deed badge')
     }
   })
 }
@@ -94,6 +100,10 @@ check(index, (body) => assert(body.equals(readFileSync(generated(index))), 'cata
 for (const license of licenses) {
   if (quick && !['by-nc', 'custom'].includes(license.slug)) continue
   const base = filesBase(license)
+  check(base + 'badge.svg', body => {
+    assert(body.equals(readFileSync(generated(base + 'badge.svg'))), 'wrong badge')
+    assert(body.toString().includes('href="' + license.links.zh.deed + '"'), 'wrong badge destination')
+  })
   const json = base + 'license.json'
   check(json, (body) => {
     assert(body.equals(readFileSync(generated(json))), 'JSON bytes differ')

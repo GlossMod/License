@@ -6,9 +6,26 @@ import { filesBase, rights, type License } from './data'
 import { readOptions } from './noticeModel'
 import { documentName, language, licensePath, tag } from './paths'
 import { labels, type Locale } from './labels'
+import { BadgeEmbed } from './BadgeEmbed'
+
+const grants = import.meta.glob<string>('../../templates/1.0/i18n/*.json', {eager:true, import:'allow'})
+const denials = import.meta.glob<string>('../../templates/1.0/i18n/*.json', {eager:true, import:'deny'})
 
 export function toHtml(source: string, lang: Locale, item: License) {
+  const dictionary = '../../templates/1.0/i18n/' + tag(lang).toLowerCase() + '.json'
+  const yes = grants[dictionary] ?? (lang === 'zh' ? '允许' : 'Granted')
+  const no = denials[dictionary] ?? (lang === 'zh' ? '未授权' : 'Not granted')
   const parser = new Marked({
+    renderer: {
+      tablecell(cell) {
+        // Preserve the exact source wording for assistive technology and print.
+        if (cell.header || (cell.text !== yes && cell.text !== no)) return false
+        const state = cell.text === yes ? 'yes' : 'no'
+        const text = this.parser.parseInline(cell.tokens)
+        return '<td class="decision" data-state="' + state + '" title="' + labels[lang][state] + '">' +
+          '<span class="mark ' + state + '" aria-hidden="true"></span><span class="sr-only">' + text + '</span></td>'
+      },
+    },
     walkTokens(token) {
       if (token.type !== 'link') return
       const doc = /^(deed|legalcode)\.([a-z-]+)\.md$/.exec(token.href)
@@ -54,9 +71,10 @@ export default function Reader({ item, lang, view, initial }: {
   const t = labels[lang]
   const base = licensePath(lang,item)
   const [query] = useSearchParams()
-  const selection = readOptions(query.getAll('options').length === 1 ? query.get('options') : null)
-  const options = item.kind === 'template' ? rights.filter(r => selection[r]).join(',') : ''
-  const suffix = options ? '?options=' + options : ''
+  const selection = item.kind === 'template' && query.getAll('options').length === 1
+    ? readOptions(query.get('options')) : undefined
+  const options = selection && rights.filter(r => selection[r]).join(',')
+  const suffix = selection ? '?options=' + options : ''
   const legal = view === 'legalcode'
   const json = view === 'json'
   const filename = json ? 'license.json' : documentName(item,lang,legal)
@@ -65,13 +83,13 @@ export default function Reader({ item, lang, view, initial }: {
     <Link className="back" to={'/' + lang + '/#compare'}><ArrowLeft size={16}/>{t.compare}</Link>
     <div className="between">
       <h1 className="page-title">GMPL {item.code} {item.version}</h1>
-      <Link className="btn primary" to={'/' + lang + '/notice/?license=' + item.slug + (options ? '&options=' + options : '')}><FilePenLine size={17}/>{t.create}</Link>
+      <Link className="btn primary" to={'/' + lang + '/notice/?license=' + item.slug + (selection ? '&options=' + options : '')}><FilePenLine size={17}/>{t.create}</Link>
     </div>
     <p className="lead">{t.disclaimer}</p>
     <nav className="doc-tabs">
       <Link to={base + suffix} aria-current={!legal && !json ? 'page' : undefined}>{t.deed}</Link>
       <Link to={base + 'legalcode/' + suffix} aria-current={legal ? 'page' : undefined}>{t.legal}</Link>
-      <Link to={base + 'json/' + suffix} aria-current={json ? 'page' : undefined}>{t.machine} JSON</Link>
+      <Link to={base + 'json/' + suffix} aria-current={json ? 'page' : undefined}>JSON code</Link>
     </nav>
     <div className="file-links">
       <a href={raw} target="_blank" rel="noopener">{filename}<ExternalLink size={14}/></a>
@@ -79,6 +97,7 @@ export default function Reader({ item, lang, view, initial }: {
       <a href={filesBase(item) + 'GMPL-NOTICE.txt'} download><Download size={15}/>GMPL-NOTICE.txt</a>
       <Link to={licensePath(lang === 'zh' ? 'en' : 'zh',item) + (legal ? 'legalcode/' : json ? 'json/' : '') + suffix}>{lang === 'zh' ? 'English' : '简体中文'}</Link>
     </div>
+    {!legal && !json && <BadgeEmbed item={item} lang={lang} permissions={selection}/>}
     {json ? <>
       <p>{item[lang === 'zh' ? 'zh' : 'en'].summary}</p>
       <pre className="json">{JSON.stringify(item,null,2)}</pre>

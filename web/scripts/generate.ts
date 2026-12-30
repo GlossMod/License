@@ -2,6 +2,7 @@ import assert from 'node:assert/strict'
 import { copyFileSync, existsSync, mkdirSync, readdirSync, readFileSync, writeFileSync } from 'node:fs'
 import { join } from 'node:path'
 import type { License, Permissions, Right } from '../src/data'
+import { writeBadges } from './badges'
 
 const version = '1.0'
 const origin = 'https://license.glossmod.com'
@@ -119,6 +120,7 @@ const editions = catalog.map(({ code, zh, en }) => {
     },
     links: {
       files: Object.fromEntries(files.map((file) => [file, base + file])),
+      badge: base + 'badge.svg',
       json: base + 'license.json',
       noticeTemplate: base + 'GMPL-NOTICE.txt',
       authoritativeText: base + 'legalcode.zh-hans.md',
@@ -128,6 +130,7 @@ const editions = catalog.map(({ code, zh, en }) => {
   } satisfies License
   mkdirSync(target, { recursive: true })
   for (const file of files) copyFileSync(join(source, file), join(target, file))
+  writeBadges(license, target)
   writeJson(join(target, 'license.json'), license)
   return license
 })

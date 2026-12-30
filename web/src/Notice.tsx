@@ -1,16 +1,34 @@
-import { useEffect, useState, type ChangeEvent, type Dispatch, type SetStateAction } from 'react'
+import { useEffect, useState, useSyncExternalStore, type Dispatch, type SetStateAction } from 'react'
 import { Link, useSearchParams } from 'react-router-dom'
-import { ArrowUpRight, Check, Copy, Download, FileJson, FileText } from 'lucide-react'
+import { ArrowUpRight, Check, ChevronDown, Copy, Download, FileJson, FileText } from 'lucide-react'
 import { filesBase, licenses, normalize, rights, type Permissions } from './data'
-import type { Locale } from './labels'
+import { labels, type Locale } from './labels'
 import { noticeLabels } from './noticeLabels'
-import { buildNotice, readOptions, type Field, type NoticeFields } from './noticeModel'
+import { buildNotice, localDate, readOptions, type Field, type NoticeFields } from './noticeModel'
+import { BadgeEmbed } from './BadgeEmbed'
 import { PermissionEditor } from './PermissionEditor'
 import './notice.css'
 
 const templates = import.meta.glob<string>('../../licenses/*/*/GMPL-NOTICE.txt', {
   query: '?raw', import: 'default', eager: true,
 })
+
+function watchDate(update: () => void) {
+  let timer: number
+  function refresh() {
+    window.clearTimeout(timer)
+    const midnight = new Date()
+    midnight.setHours(24, 0, 0, 0)
+    timer = window.setTimeout(refresh, midnight.getTime() - Date.now())
+    update()
+  }
+  refresh()
+  document.addEventListener('visibilitychange', refresh)
+  return () => {
+    window.clearTimeout(timer)
+    document.removeEventListener('visibilitychange', refresh)
+  }
+}
 
 function download(text: string, format: 'txt' | 'json') {
   const a = document.createElement('a')
@@ -32,11 +50,13 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
   const [params, setParams] = useSearchParams()
   const [submitted, setSubmitted] = useState(false)
   const [copyState, setCopyState] = useState<'idle' | 'success' | 'error'>('idle')
+  // A prerendered document cannot know the visitor's date or time zone.
+  const date = useSyncExternalStore(watchDate, localDate, () => '')
   const license = params.getAll('license').length === 1
     ? licenses.find(item => item.slug === params.get('license')) : undefined
   const options = readOptions(params.getAll('options').length === 1 ? params.get('options') : null)
   const notice = license && buildNotice(
-    license, templates[`../../licenses/${license.slug}/${license.version}/GMPL-NOTICE.txt`], fields, options,
+    license, templates[`../../licenses/${license.slug}/${license.version}/GMPL-NOTICE.txt`], fields, options, date,
   )
   const legal = license && `/${lang}/licenses/${license.slug}/${license.version}/legalcode/`
 
@@ -74,30 +94,21 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
   const messages = {
     required: text.required,
     url: text.invalidUrl,
-    upstream: text.invalidUpstream,
-    date: text.invalidDate,
     invalid: text.invalid,
   }
   function field(key: Field, label: string, placeholder = '') {
     const issue = submitted && notice?.errors[key]
-    const hasHint = ['exclusions', 'changes', 'upstream', 'licensor'].includes(key)
-    const props = {
-      id: 'notice-' + key, name: key, value: fields[key], required: true,
-      placeholder: hasHint ? undefined : placeholder,
-      'aria-invalid': !!issue,
-      'aria-describedby': issue ? 'error-' + key : hasHint ? 'hint-' + key : undefined,
-      onChange: (event: ChangeEvent<HTMLInputElement | HTMLTextAreaElement>) => {
-        const value = event.target.value
-        setFields(previous => ({ ...previous, [key]: value }))
-      },
-    }
     return (
       <div className="notice-field">
-        <label htmlFor={props.id}>{label}</label>
-        {key === 'upstream' ? <textarea {...props} rows={2} /> :
-          <input {...props} type={key === 'date' || key === 'url' ? key : 'text'} />}
+        <label htmlFor={'notice-' + key}>{label}</label>
+        <input id={'notice-' + key} name={key} value={fields[key]} required={key !== 'url'}
+          type={key === 'url' ? 'url' : 'text'} placeholder={placeholder}
+          aria-invalid={!!issue} aria-describedby={issue ? 'error-' + key : undefined}
+          onChange={event => {
+            const value = event.target.value
+            setFields(previous => ({ ...previous, [key]: value }))
+          }} />
         {issue && <small id={'error-' + key}>{messages[issue]}</small>}
-        {hasHint && <span className="notice-hint" id={'hint-' + key}>{placeholder}</span>}
       </div>
     )
   }
@@ -120,38 +131,34 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
             </select>
             {license && <p className="notice-summary" lang={lang === 'zh' ? 'zh-Hans' : 'en'}>{license[lang === 'zh' ? 'zh' : 'en'].summary}</p>}
             {license?.kind === 'template' && (
-              <PermissionEditor lang={lang} value={options} onChange={value => setLicense(license.slug, value)} />
+              <details className="notice-options">
+                <summary>{labels[lang].options} · {labels[lang].yes} {rights.filter(r => options[r]).length}/8 <ChevronDown size={16}/></summary>
+                <PermissionEditor lang={lang} value={options} onChange={value => setLicense(license.slug, value)} />
+              </details>
             )}
           </section>
           <section>
-            <h2>{text.details}</h2>
-            <div className="notice-pair">
-              {field('name', text.name, text.sample)}
-              {field('version', text.version, '1.2.0')}
+            <div className="notice-heading">
+              <h2>{text.details}</h2>
+              {date && <span className="notice-date">{text.date} <time dateTime={date}>{date}</time></span>}
             </div>
-            <div className="notice-pair">
-              {field('licensor', text.licensor, text.licensorHint)}
-              {field('date', text.date)}
-            </div>
-            {field('material', text.material, text.materialHint)}
-            {field('exclusions', text.exclusions, text.exclusionsHint)}
-          </section>
-          <section>
-            <h2>{text.sources}</h2>
+            {field('name', text.name, text.sample)}
             {field('author', text.author, text.authorHint)}
             {field('url', text.url, 'https://example.org/mods/signs')}
-            {field('upstream', text.upstream, text.upstreamHint)}
-            {field('changes', text.changes, text.changesHint)}
           </section>
         </form>
         <aside className="notice-output">
+          {license && <BadgeEmbed lang={lang} item={license} permissions={options} />}
           <div className="notice-preview">
-            <div className="notice-heading">
-              <h2>{text.preview}</h2>
-              <span>GMPL-NOTICE.txt</span>
-            </div>
             {notice ? (
-              <pre tabIndex={0} aria-label={title}>{notice.preview}</pre>
+              <details>
+                <summary className="notice-heading">
+                  <FileText size={18} />{text.preview}
+                  <span>GMPL-NOTICE.txt</span>
+                  <ChevronDown size={16} />
+                </summary>
+                <pre tabIndex={0} aria-label={title}>{notice.preview}</pre>
+              </details>
             ) : (
               <div className="notice-empty"><FileText size={34} strokeWidth={1.5} />{text.empty}</div>
             )}

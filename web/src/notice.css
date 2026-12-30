@@ -18,7 +18,7 @@
   border-top: 1px solid var(--line);
 }
 
-.notice-layout h2 {
+.notice-form h2 {
   margin: 0;
   font-size: 18px;
   line-height: 1.5;
@@ -26,10 +26,10 @@
 }
 
 .notice-heading,
-.notice-pair,
 .notice-actions,
 .notice-legal,
-.notice-layout a {
+.notice-heading a,
+.notice-legal a {
   display: flex;
   align-items: center;
   gap: 10px;
@@ -40,21 +40,19 @@
   flex-wrap: wrap;
 }
 
-.notice-layout a {
+.notice-heading a, .notice-legal a {
   gap: 4px;
   color: var(--primary);
   font-size: 14px;
   font-weight: 550;
 }
 
-.notice-layout a:hover { text-decoration: underline; }
-.notice-pair { align-items: flex-start; gap: 16px; }
-.notice-pair > :first-child { flex: 1.65; }
-.notice-field { display: grid; grid-template-columns: minmax(0, 1fr); min-width: 0; flex: 1; gap: 7px; }
+.notice-heading a:hover, .notice-legal a:hover { text-decoration: underline; }
+.notice-field { display: grid; grid-template-columns: minmax(0, 1fr); gap: 7px; }
 .notice-field label { font-size: 14px; font-weight: 550; }
-.notice-hint { color: var(--muted); font-size: 13px; line-height: 1.55; }
+.notice-date { color: var(--muted); font-size: 13px; font-variant-numeric: tabular-nums; }
 
-.notice-form :is(input:not([type=checkbox]), select, textarea) {
+.notice-form :is(input:not([type=checkbox]), select) {
   appearance: auto;
   width: 100%;
   min-width: 0;
@@ -67,11 +65,10 @@
   font: inherit;
   font-size: 14px;
   line-height: 1.55;
-  resize: vertical;
   scroll-margin-top: 120px;
 }
 
-.notice-form :is(input, select, textarea):focus {
+.notice-form :is(input, select):focus {
   outline: 3px solid var(--tint);
   border-color: var(--primary);
 }
@@ -88,10 +85,7 @@
   margin: 0;
 }
 
-.notice-output {
-  position: sticky;
-  top: 94px;
-}
+.notice-output > * + .notice-preview { margin-top: 20px; }
 
 .notice-preview {
   border: 1px solid var(--line);
@@ -100,15 +94,36 @@
   background: var(--surface);
 }
 
-.notice-preview .notice-heading { padding: 16px 20px; }
-.notice-preview .notice-heading span { color: var(--muted); font: 12px ui-monospace, monospace; }
+.notice-preview .notice-heading {
+  padding: 16px 20px;
+  justify-content: flex-start;
+  list-style: none;
+  cursor: pointer;
+  font-size: 16px;
+  font-weight: 600;
+}
+.notice-options summary {
+  display: flex;
+  width: fit-content;
+  align-items: center;
+  gap: 8px;
+  color: var(--primary);
+  font-size: 14px;
+  font-weight: 550;
+  list-style: none;
+  cursor: pointer;
+}
+.notice summary::-webkit-details-marker { display: none; }
+.notice-preview summary:hover { background: var(--soft); }
+.notice-preview summary span { margin-left: auto; color: var(--muted); font: 12px ui-monospace, monospace; }
+.notice details[open] summary svg:last-child { transform: rotate(180deg); }
 .notice-preview pre, .notice-empty {
   box-sizing: border-box;
-  height: clamp(280px, 100dvh - 415px, 640px);
+  max-height: 440px;
   margin: 0;
   padding: 20px;
   overflow: auto;
-  border-block: 1px solid var(--line);
+  border-top: 1px solid var(--line);
   background: var(--soft);
   white-space: pre-wrap;
   overflow-wrap: anywhere;
@@ -116,6 +131,8 @@
 }
 
 .notice-empty {
+  min-height: 190px;
+  border-top: none;
   display: flex;
   flex-direction: column;
   align-items: center;
@@ -127,23 +144,23 @@
   color: var(--muted);
 }
 
-.notice-actions { flex-wrap: wrap; padding: 16px 20px; }
+.notice-actions { flex-wrap: wrap; padding: 16px 20px; border-top: 1px solid var(--line); }
 .notice-actions .btn { font-size: 14px; padding-inline: 12px; }
 .notice-actions .btn:disabled { cursor: not-allowed; opacity: .55; }
 .notice-legal { flex-wrap: wrap; margin-top: 16px; column-gap: 22px; }
 .notice-legal p { flex-basis: 100%; }
 
-@media (max-width: 960px), (max-height: 690px) {
-  .notice-output { position: static; }
+@media (min-width: 961px) and (min-height: 800px) {
+  .notice-output { position: sticky; top: 94px; }
 }
 
 @media (max-width: 960px) {
   .notice-layout { grid-template-columns: minmax(0, 1fr); gap: 28px; }
-  .notice-preview pre { height: 420px; }
 }
 
 @media (max-width: 600px) {
-  .notice-pair { display: grid; grid-template-columns: minmax(0, 1fr); }
   .notice-actions, .notice-preview .notice-heading, .notice-preview pre { padding: 14px; }
-  .notice-form :is(input:not([type=checkbox]), textarea, select) { font-size: 16px; }
+  .notice-form :is(input:not([type=checkbox]), select) { font-size: 16px; }
+  .notice-preview summary span { display: none; }
+  .notice-preview summary svg:last-child { margin-left: auto; }
 }

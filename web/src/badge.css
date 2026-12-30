@@ -1,0 +1,41 @@
+.badge-embed { display: flex; align-items: flex-start; flex-direction: column; gap: 13px; min-width: 0 }
+.badge-preview { display: inline-flex; max-width: 100%; align-items: center; min-height: 52px }
+.badge-preview img { display: block; height: auto; max-height: 56px; width: auto; max-width: 100% }
+.badge-tools { display: flex; gap: 8px; flex-wrap: wrap }
+.badge-tools :is(button, a) {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 6px 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  font-weight: 540;
+  font-size: 13px;
+  line-height: 1.4;
+  color: var(--ink);
+  text-decoration: none;
+  white-space: nowrap;
+}
+.badge-tools :is(button, a):hover { color: var(--primary); border-color: var(--primary) }
+.badge-tools button[data-copied=true] { color: var(--green); border-color: var(--green) }
+.manual-copy { width: 100%; font-size: 13px; color: var(--muted) }
+.manual-copy textarea {
+  display: block;
+  margin-top: 6px;
+  width: 100%;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  padding: 8px;
+  font-family: ui-monospace, monospace;
+}
+.match .badge-embed { border-top: 1px solid var(--line); margin-top: 18px; padding-block: 18px 6px }
+.reader .badge-embed { flex-direction: row; gap: 12px 26px; align-items: center; flex-wrap: wrap; margin-bottom: 24px }
+@media (max-width: 540px) {
+  .badge-tools { gap: 6px }
+  .badge-tools :is(button, a) { font-size: 12px; padding: 6px 8px; gap: 4px }
+}
+@media print { .badge-tools { display: none } }

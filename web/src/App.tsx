@@ -1,7 +1,7 @@
 import { useEffect, useState } from 'react'
 import { Link, Route, Routes, useLocation } from 'react-router-dom'
 import * as Tooltip from '@radix-ui/react-tooltip'
-import { Check, ChevronDown, Github, Globe, Menu, Moon, Sun, X } from 'lucide-react'
+import { Check, Github, Globe, Menu, Moon, Sun, X } from 'lucide-react'
 import Home from './Home'
 import Guide from './Guide'
 import Notice from './Notice'
@@ -39,8 +39,8 @@ function Header({ lang }: { lang: Locale }) {
           aria-current={current === base + path ? 'page' : undefined}>{title}</Link>)}
       </nav>
       <div className="header-tools">
-        <Pop label={t.language} trigger={<button className="language" aria-label={t.language}>
-          <Globe size={18}/><span>{locales[lang]}</span><ChevronDown size={14}/>
+        <Pop label={t.language} trigger={<button className="icon-button" aria-label={t.language} title={t.language + ' · ' + locales[lang]}>
+          <Globe size={20}/>
         </button>}>
           <div className="languages">
             {languages.map(code => <Link key={code} to={'/' + code + location.pathname.slice(lang.length + 1) + location.search + location.hash}
@@ -49,7 +49,6 @@ function Header({ lang }: { lang: Locale }) {
             </Link>)}
           </div>
         </Pop>
-        <span className="separator"/>
         <Hint text={t.theme}><button className="icon-button" aria-label={t.theme} onClick={toggle}>
           <Moon size={20} className="moon"/><Sun size={20} className="sun"/>
         </button></Hint>
@@ -109,9 +108,11 @@ export default function App({ initial }: {initial?: {path: string; html: string}
       <Route path="*" element={notFound}/>
     </Routes>
     <footer><div className="wrap">
-      <span>GMPL · Game Mod Public License</span>
-      <span>{t.disclaimer}</span>
-      <a href={github}>GlossMod</a>
+      <span>© 2026 <a href={github}>GlossMod</a>{lang === 'zh' && ' 版权所有'}</span>
+      <div className="registrations" lang="zh-Hans">
+        <a href="https://beian.miit.gov.cn/" target="_blank" rel="noopener noreferrer">沪ICP备2026003781号-2</a>
+        <a href="https://beian.mps.gov.cn/#/query/webSearch?code=31011202023328" target="_blank" rel="noopener noreferrer">沪公网安备31011202023328号</a>
+      </div>
     </div></footer>
   </Tooltip.Provider>
 }
