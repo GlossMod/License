@@ -98,7 +98,7 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
   const license = params.getAll('license').length === 1
     ? licenses.find(item => item.slug === params.get('license')) : undefined
   const template = license && templateFor(license, lang)
-  const selectedLicenseLabel = license ? `${licenseName(license, lang)} · GMPL ${license.code} ${license.version}` : ''
+  const selectedLicenseLabel = license ? licenseName(license, lang) : ''
   useEffect(() => {
     setLicenseSearch(selectedLicenseLabel)
     setLicenseOpen(false)
@@ -194,13 +194,13 @@ export default function Notice({ lang, fields, setFields }: NoticeProps) {
                 {!filteredLicenses.length && <div className="license-options-empty">{labels[lang].notFound}</div>}
                 {filteredLicenses.map(item => <button type="button" role="option" aria-selected={item.slug === license?.slug} key={item.id}
                   onMouseDown={event => event.preventDefault()} onClick={() => { setLicense(item.slug); setLicenseOpen(false) }}>
-                  <strong>{licenseName(item, lang)}</strong><small>GMPL {item.code} {item.version}</small>
+                  <strong>{licenseName(item, lang)}</strong>
                 </button>)}
               </div>}
             </div>
             <select id="notice-license" className="notice-license-native" value={license?.slug ?? ''} required onChange={e => setLicense(e.target.value)} aria-hidden="true" tabIndex={-1}>
               <option value="">{text.select}</option>
-              {licenses.map(item => <option key={item.id} value={item.slug}>{licenseName(item, lang)} · GMPL {item.code} {item.version}</option>)}
+              {licenses.map(item => <option key={item.id} value={item.slug}>{licenseName(item, lang)}</option>)}
             </select>
             {license && <p className="notice-summary" lang={lang === 'zh' ? 'zh-Hans' : 'en'}>{license[lang === 'zh' ? 'zh' : 'en'].summary}</p>}
             {license?.kind === 'template' && (

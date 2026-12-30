@@ -156,7 +156,8 @@ table { border-collapse: separate; border-spacing: 0; width: 100% }
 .matrix tbody tr > * { height: 54px; border-top: 1px solid var(--line) }
 .matrix tbody tr { cursor: pointer }
 .matrix tbody tr:hover > *, .matrix tbody tr:focus-within > * { background: var(--hero) }
-.matrix tbody th a { display: grid; width: fit-content; gap: 2px; font-size: 15px; font-weight: 620; color: var(--primary); line-height: 1.4 }
+.matrix tbody th a { display: block; width: fit-content; font-size: 15px; font-weight: 620; color: var(--primary); line-height: 1.4 }
+.matrix tbody th a > span { display: block; max-width: 196px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap }
 .matrix tbody th a .license-code { color: var(--muted); font: 12px/1.3 ui-monospace, SFMono-Regular, Consolas, monospace; font-weight: 500 }
 .matrix tbody tr:hover > :last-child { color: var(--primary) }
 .empty { text-align: center; margin-top: 20px }
@@ -273,6 +274,7 @@ footer a { color: inherit }
   .matrix tr > :nth-last-child(2) { width: 115px }
   .matrix tr > :last-child { width: 36px }
   .matrix tbody th a { font-size: 13px }
+  .matrix tbody th a > span { max-width: 120px }
   .matrix tbody tr > * { height: 50px }
   .subpage { padding-block: 28px 42px }
   .page-title { font-size: 26px }
