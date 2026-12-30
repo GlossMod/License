@@ -142,6 +142,12 @@ table { border-collapse: separate; border-spacing: 0; width: 100% }
 .matrix thead th { background: var(--soft); font-weight: 600; color: var(--muted); height: 50px }
 .right-name { font-size: inherit; font-weight: inherit; cursor: help; line-height: 1.5; overflow-wrap: anywhere }
 .right-name:hover { color: var(--primary) }
+.right-filter { display: flex; align-items: center; justify-content: center; gap: 6px }
+.column-filter { display: inline-flex; align-items: center; justify-content: center; width: 22px; height: 22px; border-radius: 50%; color: var(--muted); background: var(--line) }
+.column-filter.yes { color: var(--green); background: var(--green-bg) }
+.column-filter.no { color: var(--red); background: var(--red-bg) }
+.column-filter:hover { outline: 2px solid var(--primary); outline-offset: 1px }
+.column-filter .mark { width: 22px; height: 22px }
 .matrix tbody tr > * { height: 54px; border-top: 1px solid var(--line) }
 .matrix tbody tr { cursor: pointer }
 .matrix tbody tr:hover > *, .matrix tbody tr:focus-within > * { background: var(--hero) }

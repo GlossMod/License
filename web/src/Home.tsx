@@ -23,6 +23,10 @@ function Comparison({ lang }: { lang: Locale }) {
   const [filters, setFilters] = useState<Partial<Record<Right, 'yes' | 'no'>>>({})
   const active = columns.filter(r => !!filters[r])
   const clear = () => { setFilters({}); setSearch('') }
+  const cycleFilter = (right: Right) => {
+    const current = filters[right]
+    setFilters({ ...filters, [right]: current === undefined ? 'yes' : current === 'yes' ? 'no' : undefined })
+  }
   const navigate = useNavigate()
   const items = licenses.filter(l => {
     const term = search.trim().toLowerCase().replace(/\s+/g, '-')
@@ -72,9 +76,13 @@ function Comparison({ lang }: { lang: Locale }) {
         <thead><tr>
           <th scope="col">{t.license}</th>
           <th scope="col" className="badge-column">{badgeLabel(lang)}</th>
-          {columns.map(r => <th key={r} scope="col"><Hint text={explain(lang,r)}>
-            <button className="right-name" aria-label={t[r]}>{t[r]}</button>
-          </Hint></th>)}
+          {columns.map(r => <th key={r} scope="col"><div className="right-filter">
+            <Hint text={explain(lang,r)}><button className="right-name" aria-label={t[r]}>{t[r]}</button></Hint>
+            <button className={'column-filter ' + (filters[r] ?? 'any')} aria-label={`${t[r]} · ${filters[r] ? t[filters[r]!] : t.any}`}
+              aria-pressed={!!filters[r]} title={`${t[r]} · ${filters[r] ? t[filters[r]!] : t.any}`} onClick={() => cycleFilter(r)}>
+              {filters[r] ? <Mark value={filters[r]!}/> : <Minus size={14} aria-hidden/>}
+            </button>
+          </div></th>)}
           <th scope="col"><span className="sr-only">{t.more}</span></th>
         </tr></thead>
         <tbody>
