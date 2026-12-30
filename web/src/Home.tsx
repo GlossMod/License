@@ -48,6 +48,10 @@ function Comparison({ lang }: { lang: Locale }) {
         <div className="legend">
           {states.map(s => <span key={s}><Mark value={s}/>{t[s]}</span>)}
         </div>
+        <label className="compare-search">
+          <Search size={16} aria-hidden />
+          <input type="search" value={search} aria-label={t.search} placeholder={t.search} onChange={event => setSearch(event.target.value)} />
+        </label>
         <Pop label={t.filter} trigger={<button className={'btn secondary filter' + (search || active.length ? ' active' : '')}>
           <SlidersHorizontal size={16}/>{t.filter}{active.length > 0 && ' (' + active.length + ')'}
         </button>}>
