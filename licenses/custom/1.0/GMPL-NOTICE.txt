@@ -1,0 +1,35 @@
+GMPL CUSTOM 1.0 | GMPL-CUSTOM-1.0
+游戏模组公共许可协议自选版 / Game Mod Public License
+作品授权声明 / Mod License Notice
+
+作品及版本 / Mod and version: [作品名、版本号]
+许可人 / Licensor: [权利人或获授权的许可人]
+发布日期 / Release date: [YYYY-MM-DD]
+授权范围 / Covered material: [列明文件、目录或适用范围]
+排除内容及许可 / Exclusions and licenses: [第三方内容及适用许可；没有则填“无”]
+
+BY · 必须署名 / Attribution required
+作者 / Author: [作者署名]
+作品发布地址 / Original release URL: [作品发布页完整网址]
+上游作品、原作者及原址 / Upstream work, author and URL: [每部作品单列一行；原创且无上游则填“无”]
+修改者及改动 / Modified by and changes: [如无修改则填“无”]
+
+许可人对上述范围内的作品采用 GMPL-CUSTOM-1.0，选项如下：
+The licensor offers the covered material under GMPL-CUSTOM-1.0 with these options:
+
+R=NO    二次分发（转载） / Standalone redistribution
+M=NO    修改 / Modification
+P=NO    加入整合包 / Modpack inclusion
+H=NO    重新托管 / Rehosting
+AI=NO   AI 使用 / AI use
+AN=NO   Anthropic 使用 / Anthropic eligibility
+C=NO    商业使用 / Commercial use
+F=NO    收费分发 / Paid distribution
+
+YES = 允许 / Granted     NO = 未授权 / Not granted
+单独提供须有 R，随整合包提供须有 P。另设下载源须加 H，收费分发须加 C 和 F。
+Standalone distribution requires R; modpacks require P. Add H for rehosting.
+Add both C and F for paid distribution.
+
+请保留署名、来源、本声明及随附的协议全文 legalcode.zh-hans.md。
+Keep the credits, source URLs, this notice and the full terms in legalcode.zh-hans.md.

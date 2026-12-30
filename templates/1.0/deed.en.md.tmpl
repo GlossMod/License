@@ -1,0 +1,36 @@
+# {{.Name}} · License Deed
+
+[Legal Code](legalcode.en.md) · [Notice template](GMPL-NOTICE.txt) · [简体中文](deed.zh-hans.md) · [All licenses](../../../README.md)
+
+**{{.Summary}}**
+
+This is a plain-language summary of `{{.ID}}`, not the license itself. Read the [Legal Code](legalcode.en.md) and check the author's notice for the release and files covered. The [Chinese legal text](legalcode.zh-hans.md) governs.
+
+## What you can do
+
+If you are eligible under this license and lawfully obtain the Mod, you may install it, play it, adjust the settings the author provides, make private backups and share the original release page link. A list of Mod names, credits and original release links without files is not a modpack distribution.
+
+| Activity | Scope of this license |
+| --- | --- |
+| Standalone redistribution | {{if .R}}You may share the files separately, including in private messages and group chats.{{else}}You may not share the files separately, even in a private message to a friend.{{end}} |
+| Modification | {{if .M}}You may translate, port or remodel the Mod. The distribution limits in this table also apply to modified versions.{{else}}This license does not cover translations, ports or other modifications, even for private use.{{end}} |
+| Modpacks | {{if .P}}You may distribute the files in a pack with other Mods or supporting resources.{{else}}You may not distribute the files as part of a modpack.{{end}} |
+| Rehosting | {{if .H}}For distributions allowed here, you may offer downloads from another host, mirror or attachment.{{else}}You may not offer another download source, even a shared cloud link protected by a code.{{end}} |
+| Commercial use | {{if .C}}You may use the Mod in a for-profit game server or commercial product.{{else}}You may not use the Mod in a for-profit game server or commercial product.{{end}} |
+| Paid distribution | {{if .F}}You may charge for distributions allowed here, including through paid memberships.{{else}}You may not require payment, a paid membership or a donation for access to the files.{{end}} |
+| AI processing | {{if .AI}}You may use the Work for inference, training, fine-tuning and evaluation, subject to the eligibility rule below.{{if not .R}} An online assistant must process the Work only on your instructions, with no right to use it independently.{{end}}{{else}}You may not submit the Work to local models or online assistants, or use it to train, fine-tune or evaluate models.{{end}} |
+| Anthropic | {{if .AN}}Anthropic is subject to the same conditions as other users.{{else}}Anthropic and its affiliates receive no license for their own use. Do not knowingly supply the Work to them for that purpose.{{if .AI}} Independent users may use Claude only under the temporary processing exception in Section 6.3.{{end}}{{end}} |
+
+**Example:** {{.Example}}
+
+## Conditions you must follow
+
+- **Keep the credits and sources.** Preserve the title, version, author and each original author, their respective original release URLs and existing copyright and license information. Private play does not require a public credit post.
+{{- if or .R .P}}
+- **Include the terms with the files.** Attach the original notice and full legal text. Prominently display the credits, sources and license on any release or download page and provide access to the full terms.{{if .P}} A modpack may include a per-Mod manifest with a prominent link to it on the page.{{end}}
+{{- if .M}}
+- **Identify changes.** When sharing a modified version, name the modifier, describe the changes and include the new release URL if available. Do not imply the original author's endorsement.
+{{- end}}
+{{- end}}
+
+As long as you follow the terms, a later change of license by the author does not cancel the rights you already received. The original game and third-party assets retain their own terms. These restrictions do not apply to uses the law permits without a license.

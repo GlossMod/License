@@ -1,0 +1,156 @@
+[
+  {
+    "code": "BY",
+    "zh": {
+      "summary": "允许修改、转载、整合、托管、商用和收费分发，也允许 AI 和 Anthropic 使用。",
+      "example": "你可以翻译这个 Mod，并将译版放入付费整合包。必须保留原作署名和地址，另列翻译者及改动。"
+    },
+    "en": {
+      "summary": "You may modify, share, bundle, rehost, use commercially and sell copies. AI use and use by Anthropic are also permitted.",
+      "example": "You may translate the Mod and sell a modpack containing your translation. Keep the original credits and URLs and identify the translator and changes."
+    }
+  },
+  {
+    "code": "BY-NC",
+    "zh": {
+      "summary": "仅限非商业使用。可以修改、转载、整合和重新托管，不能收费分发。",
+      "example": "你可以在无商业收益的社区免费发布汉化版，但不能将下载设为付费会员专享。"
+    },
+    "en": {
+      "summary": "You may modify, redistribute, bundle and rehost the Mod for noncommercial purposes only. Paid distribution is not permitted.",
+      "example": "You may share a translation for free in a noncommercial community, but you may not put the download behind a paid membership."
+    }
+  },
+  {
+    "code": "BY-ND",
+    "zh": {
+      "summary": "只允许原样使用和分发。可以商用、收费或随整合包提供，但不授权修改。",
+      "example": "可以原样收录进收费整合包；即使只供自己使用，也未获准改写脚本。"
+    },
+    "en": {
+      "summary": "Use and distribute the Mod unchanged, including commercially or in a paid modpack. Modifications are not licensed.",
+      "example": "You may include the unchanged Mod in a paid pack. Rewriting its scripts is not licensed, even for private use."
+    }
+  },
+  {
+    "code": "BY-NC-ND",
+    "zh": {
+      "summary": "允许非商业、原样转载、整合和重新托管。不授权修改、商用或收费分发。",
+      "example": "可以在非营利项目的网盘免费镜像原版，但不能将改过的贴图打包发布。"
+    },
+    "en": {
+      "summary": "Redistribute, bundle or rehost unchanged copies for noncommercial purposes only. No modification, commercial use or paid distribution.",
+      "example": "You may mirror the original for free for a noncommercial project, but you may not release a copy with edited textures."
+    }
+  },
+  {
+    "code": "BY-NR",
+    "zh": {
+      "summary": "允许自行修改和商业使用，但不得向他人提供文件，包括单独转载、整合包和镜像。",
+      "example": "可以在自己的收费服务器上运行修改版，但不能向玩家发送 Mod 副本。"
+    },
+    "en": {
+      "summary": "Private modifications and commercial use are allowed. No redistribution, whether standalone, in a pack or through a mirror.",
+      "example": "You may run a modified copy on your paid server, but you may not send copies of the Mod to players."
+    }
+  },
+  {
+    "code": "BY-NC-NP",
+    "zh": {
+      "summary": "允许非商业修改、单独转载和重新托管，不允许随整合包分发。",
+      "example": "可以免费单独发布汉化版。整合包只能列出原发布页链接，不能包含该 Mod 的文件。"
+    },
+    "en": {
+      "summary": "Noncommercial modification, standalone sharing and rehosting are permitted. Distribution in a modpack is not.",
+      "example": "You may distribute a standalone translation for free on a noncommercial basis. A pack may link to the original release but not include the Mod files."
+    }
+  },
+  {
+    "code": "BY-NC-NH",
+    "zh": {
+      "summary": "允许非商业修改、单独传送或随整合包交付，但不能另设下载源。",
+      "example": "可以把整合包当面拷给朋友，不能上传到网盘后分享提取码。"
+    },
+    "en": {
+      "summary": "Noncommercial modification and direct delivery, alone or in a pack, are permitted. You may not create another download source.",
+      "example": "You may give a friend a copy of a modpack in person, but you may not upload it to cloud storage and share an access code."
+    }
+  },
+  {
+    "code": "BY-NF",
+    "zh": {
+      "summary": "可以商用、修改、转载、整合和重新托管，但取得文件不能以付款为条件。",
+      "example": "可以经营有广告收入的免费下载站，但不能要求用户购买会员才能下载。"
+    },
+    "en": {
+      "summary": "Commercial use, editing, redistribution, bundling and rehosting are allowed. You may not require payment for the files.",
+      "example": "You may run an ad-supported site with free downloads, but you may not require a paid membership to get the files."
+    }
+  },
+  {
+    "code": "BY-NAI",
+    "zh": {
+      "summary": "不授权将作品用于 AI，包括推理、训练和评测。没有另行排除 Anthropic 的非 AI 使用。",
+      "example": "可以手工翻译并售卖译版，但不能将 Mod 文本提交给翻译模型。"
+    },
+    "en": {
+      "summary": "No AI use, including inference, training or evaluation. Anthropic is not separately excluded from non-AI uses.",
+      "example": "You may translate the text by hand and sell the resulting version, but you may not submit the Mod text to a translation model."
+    }
+  },
+  {
+    "code": "BY-NAN",
+    "zh": {
+      "summary": "允许 AI 使用，但不向 Anthropic 授予自用权限。独立用户有受限的临时推理例外。",
+      "example": "可以用本地模型分析脚本；不能将脚本定向提供给 Anthropic 用于其自身训练。"
+    },
+    "en": {
+      "summary": "AI use is allowed, but Anthropic receives no rights for its own use. A narrow exception covers temporary inference for independent users.",
+      "example": "You may analyze scripts with a local model. You may not supply them to Anthropic for its own training."
+    }
+  },
+  {
+    "code": "BY-NC-NAI-NAN",
+    "zh": {
+      "summary": "允许非商业修改、转载、整合和重新托管。不授权 AI、Anthropic 或商业使用。",
+      "example": "可以手工移植并在非商业社区免费发布移植版，但不能用 AI 处理模型文件。"
+    },
+    "en": {
+      "summary": "You may edit, redistribute, bundle and rehost for noncommercial purposes. AI use, use by Anthropic and commercial use are excluded.",
+      "example": "You may manually port the Mod and share it for free in a noncommercial community, but you may not process its model files with AI."
+    }
+  },
+  {
+    "code": "BY-NC-PO-NAI-NAN",
+    "zh": {
+      "summary": "可以修改，文件只能随非商业整合包分发和托管。不授权单独转载、AI 或 Anthropic 使用。",
+      "example": "可以把翻译后的 Mod 放进免费、非商业的整合包上传网盘，但不能另放一个单独下载链接供人领取译版文件。"
+    },
+    "en": {
+      "summary": "Modifications are allowed. Distribute and host only as part of a noncommercial modpack. No standalone redistribution, AI use or use by Anthropic.",
+      "example": "You may host a translated Mod inside a free noncommercial pack, but you may not offer the translated files as a separate download."
+    }
+  },
+  {
+    "code": "BY-NC-NR-NAI-NAN",
+    "zh": {
+      "summary": "仅供非商业使用和自行修改，不授权分发、AI 或 Anthropic 使用。",
+      "example": "可以为自己手工汉化，但不能把汉化后的 Mod 发到群里。可以分享原发布页。"
+    },
+    "en": {
+      "summary": "Noncommercial use and private modifications only. No redistribution, AI use or use by Anthropic.",
+      "example": "You may manually translate the Mod for yourself, but you may not send the translated Mod to a group. You can share the original release page."
+    }
+  },
+  {
+    "code": "BY-NC-ND-NR-NAI-NAN",
+    "zh": {
+      "summary": "仅保留基本非商业使用。未授权修改、转载、整合、托管、AI、Anthropic、商用或收费分发。",
+      "example": "可以自己安装、调整内置选项并分享原发布页；即使保留作者署名，也不能把原文件发给朋友。"
+    },
+    "en": {
+      "summary": "Basic noncommercial use only. No modification, sharing, bundling, rehosting, AI use, use by Anthropic, commercial use or paid distribution.",
+      "example": "You may install the Mod, change built-in settings and share the original release page. Crediting the author does not allow you to send a copy to a friend."
+    }
+  }
+]
