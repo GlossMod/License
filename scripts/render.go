@@ -1,4 +1,4 @@
-// Render the fixed GMPL 1.0 editions. CUSTOM has its own author-selected terms.
+// Render the GMPL documents, notices and local-language indexes from the same grants.
 package main
 
 import (
@@ -15,6 +15,12 @@ import (
 
 const version = "1.0"
 
+var languages = []string{"zh-hans", "en", "ja", "ko", "es", "pt-br", "fr", "de", "ru", "id"}
+var rights = []string{"R", "M", "P", "H", "AI", "AN", "C", "F"}
+
+// Each example in the dictionaries has the same prerequisites, in this order.
+var scenarios = []string{"", "M", "R", "M R H", "P H", "C", "R H C F", "AI M"}
+
 type description struct{ Summary, Example string }
 
 type edition struct {
@@ -23,48 +29,157 @@ type edition struct {
 }
 
 type terms struct {
-	Name, ID                 string
-	R, M, P, H, AI, AN, C, F bool
-	description
+	Code, Slug, Name, ID string
+	Custom               bool
+	Granted              map[string]bool
 }
 
 // Start with BY and apply each restriction before deriving the dependent rights.
-func fixedTerms(code string) (terms, error) {
+func licenseTerms(code string) (terms, error) {
+	t := terms{
+		Code: code, Slug: strings.ToLower(code), Custom: code == "CUSTOM",
+		Name: "GMPL " + code + " " + version, ID: "GMPL-" + code + "-" + version,
+		Granted: make(map[string]bool),
+	}
+	if t.Custom {
+		return t, nil
+	}
 	parts := strings.Split(code, "-")
 	if parts[0] != "BY" {
 		return terms{}, fmt.Errorf("missing BY in %q", code)
 	}
-	t := terms{
-		Name: "GMPL " + code + " " + version, ID: "GMPL-" + code + "-" + version,
-		R: true, M: true, P: true, H: true, AI: true, AN: true, C: true, F: true,
+	p := t.Granted
+	for _, key := range rights {
+		p[key] = true
 	}
 	for _, part := range parts[1:] {
 		switch part {
 		case "NC":
-			t.C = false
+			p["C"] = false
 		case "ND":
-			t.M = false
+			p["M"] = false
 		case "NR":
-			t.R, t.P = false, false
+			p["R"], p["P"] = false, false
 		case "PO":
-			t.R = false
+			p["R"] = false
 		case "NP":
-			t.P = false
+			p["P"] = false
 		case "NH":
-			t.H = false
+			p["H"] = false
 		case "NF":
-			t.F = false
+			p["F"] = false
 		case "NAI":
-			t.AI = false
+			p["AI"] = false
 		case "NAN":
-			t.AN = false
+			p["AN"] = false
 		default:
 			return terms{}, fmt.Errorf("unknown restriction %q in %s", part, code)
 		}
 	}
-	t.H = t.H && (t.R || t.P)
-	t.F = t.F && t.C && (t.R || t.P)
+	p["H"] = p["H"] && (p["R"] || p["P"])
+	p["F"] = p["F"] && p["C"] && (p["R"] || p["P"])
 	return t, nil
+}
+
+type locale struct {
+	Tag string
+	T   map[string]any
+}
+
+type document struct {
+	terms
+	locale
+	Version           string
+	Languages         []locale
+	English           map[string]any
+	Rights, Scenarios []string
+}
+
+type clause struct {
+	*document
+	Key string
+}
+
+func (d *document) Detail(key string) clause {
+	return clause{d, key}
+}
+
+func (d document) Decision(codes string) any {
+	if d.Custom && codes != "" {
+		return d.T["check"]
+	}
+	for _, key := range strings.Fields(codes) {
+		if !d.Granted[key] {
+			return d.T["deny"]
+		}
+	}
+	return d.T["allow"]
+}
+
+// Validate the complete dictionary before writing anything; never silently
+// substitute English for a missing paragraph in a translated license.
+func validate(path string, value, reference any) error {
+	switch ref := reference.(type) {
+	case string:
+		s, ok := value.(string)
+		if !ok || strings.TrimSpace(s) == "" {
+			return fmt.Errorf("%s: missing text", path)
+		}
+	case []any:
+		items, ok := value.([]any)
+		if !ok || len(items) != len(ref) {
+			return fmt.Errorf("%s: expected %d items", path, len(ref))
+		}
+		for i, item := range items {
+			if err := validate(fmt.Sprintf("%s[%d]", path, i), item, ref[i]); err != nil {
+				return err
+			}
+		}
+	case map[string]any:
+		values, ok := value.(map[string]any)
+		if !ok || len(values) != len(ref) {
+			return fmt.Errorf("%s: expected %d fields", path, len(ref))
+		}
+		for key, item := range ref {
+			if err := validate(path+"."+key, values[key], item); err != nil {
+				return err
+			}
+		}
+	default:
+		return fmt.Errorf("%s: invalid dictionary entry", path)
+	}
+	return nil
+}
+
+func loadLocales(dir string, catalog []edition) ([]locale, error) {
+	var locales []locale
+	for _, tag := range languages {
+		data, err := os.ReadFile(filepath.Join(dir, "i18n", tag+".json"))
+		if err != nil {
+			return nil, err
+		}
+		l := locale{Tag: tag}
+		if err := json.Unmarshal(data, &l.T); err != nil {
+			return nil, fmt.Errorf("%s: %w", tag, err)
+		}
+		// The original bilingual catalog remains the source of these summaries.
+		if tag == "en" || tag == "zh-hans" {
+			summaries := make(map[string]any)
+			for _, e := range catalog {
+				desc := e.En
+				if tag == "zh-hans" {
+					desc = e.Zh
+				}
+				summaries[e.Code] = []any{desc.Summary, desc.Example}
+			}
+			l.T["editions"] = summaries
+		}
+		locales = append(locales, l)
+		if err := validate(tag, l.T, locales[0].T); err != nil {
+			return nil, err
+		}
+	}
+	return locales, nil
 }
 
 func render(check bool) error {
@@ -77,50 +192,84 @@ func render(check bool) error {
 	if err := json.Unmarshal(data, &catalog); err != nil {
 		return err
 	}
-	templates, err := template.ParseGlob(filepath.Join(dir, "*.tmpl"))
+	locales, err := loadLocales(dir, catalog)
 	if err != nil {
 		return err
 	}
+	funcs := template.FuncMap{"inc": func(n int) int { return n + 1 }, "fields": strings.Fields}
+	templates, err := template.New("gmpl").Funcs(funcs).Option("missingkey=error").ParseGlob(filepath.Join(dir, "*.tmpl"))
+	if err != nil {
+		return err
+	}
+	var editions []terms
 	seen := make(map[string]bool)
-	for _, entry := range catalog {
-		t, err := fixedTerms(entry.Code)
+	for _, entry := range append(catalog, edition{Code: "CUSTOM"}) {
+		t, err := licenseTerms(entry.Code)
 		if err != nil {
 			return err
 		}
-		if seen[t.ID] || entry.Zh.Summary == "" || entry.En.Summary == "" || entry.Zh.Example == "" || entry.En.Example == "" {
-			return fmt.Errorf("duplicate or incomplete catalog entry: %s", t.ID)
+		if seen[t.ID] {
+			return fmt.Errorf("duplicate catalog entry: %s", t.ID)
 		}
 		seen[t.ID] = true
-		out := filepath.Join("licenses", strings.ToLower(entry.Code), version)
-		if !check {
-			if err := os.MkdirAll(out, 0755); err != nil {
-				return err
-			}
+		editions = append(editions, t)
+	}
+	count := 0
+	emit := func(path, name string, data any) error {
+		var content bytes.Buffer
+		if err := templates.ExecuteTemplate(&content, name+".tmpl", data); err != nil {
+			return fmt.Errorf("%s: %w", path, err)
 		}
-		for _, file := range []string{"deed.zh-hans.md", "deed.en.md", "legalcode.zh-hans.md", "legalcode.en.md", "GMPL-NOTICE.txt"} {
-			t.description = entry.Zh
-			if strings.HasSuffix(file, ".en.md") {
-				t.description = entry.En
-			}
-			var content bytes.Buffer
-			if err := templates.ExecuteTemplate(&content, file+".tmpl", t); err != nil {
+		count++
+		if check {
+			existing, err := os.ReadFile(path)
+			if err != nil {
 				return err
 			}
-			path := filepath.Join(out, file)
-			if check {
-				existing, err := os.ReadFile(path)
-				if err != nil {
+			if !bytes.Equal(existing, content.Bytes()) {
+				return fmt.Errorf("%s does not match its template", path)
+			}
+			return nil
+		}
+		if err := os.MkdirAll(filepath.Dir(path), 0755); err != nil {
+			return err
+		}
+		return os.WriteFile(path, content.Bytes(), 0644)
+	}
+	d := document{Version: version, Languages: locales, Rights: rights, Scenarios: scenarios}
+	for _, l := range locales {
+		if l.Tag == "en" {
+			d.English = l.T
+		}
+	}
+	for _, l := range locales {
+		d.locale = l
+		index := struct {
+			document
+			Editions []terms
+		}{d, editions}
+		if err := emit(filepath.Join("docs", version, "index."+l.Tag+".md"), "index.md", index); err != nil {
+			return err
+		}
+		for _, t := range editions {
+			d.terms = t
+			out := filepath.Join("licenses", t.Slug, version)
+			for _, kind := range []string{"deed", "legalcode"} {
+				if err := emit(filepath.Join(out, kind+"."+l.Tag+".md"), kind+".md", &d); err != nil {
 					return err
 				}
-				if !bytes.Equal(existing, content.Bytes()) {
-					return fmt.Errorf("%s does not match its template", path)
-				}
-			} else if err := os.WriteFile(path, content.Bytes(), 0644); err != nil {
+			}
+			if err := emit(filepath.Join(out, "GMPL-NOTICE."+l.Tag+".txt"), "notice.txt", d); err != nil {
 				return err
+			}
+			if l.Tag == "zh-hans" {
+				if err := emit(filepath.Join(out, "GMPL-NOTICE.txt"), "GMPL-NOTICE.txt", d); err != nil {
+					return err
+				}
 			}
 		}
 	}
-	fmt.Printf("GMPL %s: %d fixed editions\n", version, len(catalog))
+	fmt.Printf("GMPL %s: %d editions, %d languages, %d files\n", version, len(editions), len(locales), count)
 	return nil
 }
 

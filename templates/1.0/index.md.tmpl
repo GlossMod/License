@@ -1,0 +1,27 @@
+# GMPL {{.Version}} · {{.T.list}}
+
+{{range $i, $lang := .Languages}}{{if $i}} · {{end}}{{if eq $lang.Tag $.Tag}}**{{$lang.T.language}}**{{else}}[{{$lang.T.language}}](index.{{$lang.Tag}}.md){{end}}{{end}}
+
+**{{.T.important}}**
+
+{{.T.warning}} {{.T.authority}}
+
+| GMPL | {{.T.deed}} | {{.T.legal}} | {{.T.notice}} |
+| --- | --- | --- | --- |
+{{- range .Editions}}
+| **{{.Code}}** | [{{$.T.deed}}](../../licenses/{{.Slug}}/{{$.Version}}/deed.{{$.Tag}}.md) · {{if .Custom}}{{$.T.custom}}{{else}}{{index $.T.editions .Code 0}}{{end}} | [{{$.T.legal}}](../../licenses/{{.Slug}}/{{$.Version}}/legalcode.{{$.Tag}}.md) | [{{$.T.notice}}](../../licenses/{{.Slug}}/{{$.Version}}/GMPL-NOTICE.{{$.Tag}}.txt) |
+{{- end}}
+
+## {{.T.rightsTitle}}
+
+{{.T.basic}}
+
+| {{.T.activity}} | {{.T.allow}} | {{.T.deny}} |
+| --- | --- | --- |
+{{- range $key := .Rights}}
+| **{{$key}}** · {{index $.T.rights $key 0}} | {{index $.T.rights $key 1}} | {{index $.T.rights $key 2}} |
+{{- end}}
+
+{{.T.dependencies}}
+
+[Game Mod Public License](../../README.md)

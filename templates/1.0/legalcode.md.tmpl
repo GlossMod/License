@@ -1,0 +1,141 @@
+# {{.Name}} · {{.T.legal}}
+
+Game Mod Public License · `{{.ID}}`
+
+[{{.T.deed}}](deed.{{.Tag}}.md) · [{{.T.notice}}](GMPL-NOTICE.{{.Tag}}.txt) · [{{.T.list}}](../../../docs/{{.Version}}/index.{{.Tag}}.md)
+
+{{range $i, $lang := .Languages}}{{if $i}} · {{end}}{{if eq $lang.Tag $.Tag}}**{{$lang.T.language}}**{{else}}[{{$lang.T.language}}](legalcode.{{$lang.Tag}}.md){{end}}{{end}}
+
+> {{if eq .Tag "zh-hans"}}{{.T.authority}}{{else}}[{{.T.authority}}](legalcode.zh-hans.md){{end}}
+
+**{{.T.important}}**
+
+## 1. {{index .T.headings 0}}
+
+**1.1** {{.T.parties}}
+
+**1.2** {{.T.work}}
+
+**1.3** {{.T.adoption}}
+
+**1.4** {{if .Custom}}{{.T.customAdoption}}{{else}}{{.T.fixedAdoption}}{{end}}
+
+## 2. {{index .T.headings 1}}
+
+**2.1** {{.T.grant}}
+
+**2.2** {{.T.installation}}
+
+**2.3** {{.T.extent}}
+
+## 3. {{index .T.headings 2}}
+
+{{range $i,$p := .T.attribution -}}
+**3.{{inc $i}}** {{$p}}
+
+{{end -}}
+## 4. {{index .T.headings 3}}
+
+{{.T.scope}}
+
+{{if .Custom -}}
+{{.T.options}}
+
+{{template "options" .}}
+{{- else -}}
+| {{.T.activity}} | {{.T.decision}} |
+| --- | --- |
+{{- range $key := .Rights}}
+| {{index $.T.rights $key 0}}{{if eq $.Tag "zh-hans"}}（{{$key}}）{{else}} ({{$key}}){{end}} | {{$.Decision $key}} |
+{{- end}}
+{{- end}}
+
+{{.T.dependencies}}
+
+## 5. {{index .T.headings 4}}
+
+{{range $i, $key := fields "R P M H" -}}
+**5.{{inc $i}} · {{index $.T.rights $key 0}} ({{$key}}) · {{$.Decision $key}}**
+
+{{index $.T.distribution $i}}
+
+{{template "detail" ($.Detail $key)}}
+
+{{end -}}
+## 6. {{index .T.headings 5}}
+
+**6.1 · {{.T.aiTitle}} (AI) · {{.Decision "AI"}}**
+
+{{.T.aiMeaning}}
+
+{{template "detail" (.Detail "AI")}}
+{{if or .Custom .Granted.AI}}
+{{.T.processing}}
+{{end}}
+**6.2 · {{.T.entityTitle}} (AN) · {{.Decision "AN"}}**
+
+{{.T.entities}}
+
+{{template "detail" (.Detail "AN")}}
+{{if or .Custom .Granted.AN}}
+{{.T.same}}
+{{end}}{{if or .Custom (not .Granted.AN)}}
+{{.T.excluded}}
+
+**6.3 · {{.T.exceptionTitle}}{{if and (not .Custom) (not .Granted.AI)}} · {{.T.deny}}{{end}}**
+
+{{if or .Custom .Granted.AI}}{{.T.exception}}{{else}}{{.T.noException}}{{end}}
+{{end}}
+## 7. {{index .T.headings 6}}
+
+**7.1 · {{index .T.rights "C" 0}} (C) · {{.Decision "C"}}**
+
+{{index .T.business 0}}
+
+{{template "detail" (.Detail "C")}}
+
+**7.2 · {{index .T.rights "F" 0}} (F) · {{.Decision "F"}}**
+
+{{index .T.business 1}}
+
+{{template "detail" (.Detail "F")}}
+
+**7.3** {{index .T.business 2}}
+
+## 8. {{index .T.headings 7}}
+
+{{range $i,$p := .T.downstream -}}
+**8.{{inc $i}}** {{$p}}
+
+{{end -}}
+## 9. {{index .T.headings 8}}
+
+{{range $i,$p := .T.breach -}}
+**9.{{inc $i}}** {{$p}}
+
+{{end -}}
+## 10. {{index .T.headings 9}}
+
+{{range $i,$p := .T.reserved -}}
+**10.{{inc $i}}** {{$p}}
+
+{{end -}}
+[{{.T.deed}}](deed.{{.Tag}}.md) · [{{.T.notice}}](GMPL-NOTICE.{{.Tag}}.txt)
+{{define "detail" -}}
+{{if .Custom -}}
+**{{.Key}}=YES** · {{index .T.details .Key 0}}
+
+**{{.Key}}=NO** · {{index .T.details .Key 1}}
+{{- else if index .Granted .Key -}}
+{{index .T.details .Key 0}}
+{{- else -}}
+{{index .T.details .Key 1}}
+{{- end}}
+{{- end -}}
+{{define "options" -}}
+| {{.T.activity}} | YES | NO |
+| --- | --- | --- |
+{{- range $key := .Rights}}
+| **{{$key}}** · {{index $.T.rights $key 0}} | {{index $.T.rights $key 1}} | {{index $.T.rights $key 2}} |
+{{- end}}
+{{- end -}}

@@ -1,30 +1,57 @@
 # GMPL BY-NC-ND-NR-NAI-NAN 1.0 · License Deed
 
-[Legal Code](legalcode.en.md) · [Notice template](GMPL-NOTICE.txt) · [简体中文](deed.zh-hans.md) · [All licenses](../../../README.md)
+[Legal Code](legalcode.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt) · [All licenses](../../../docs/1.0/index.en.md)
+
+[简体中文](deed.zh-hans.md) · **English** · [日本語](deed.ja.md) · [한국어](deed.ko.md) · [Español](deed.es.md) · [Português (Brasil)](deed.pt-br.md) · [Français](deed.fr.md) · [Deutsch](deed.de.md) · [Русский](deed.ru.md) · [Bahasa Indonesia](deed.id.md)
 
 **Basic noncommercial use only. No modification, sharing, bundling, rehosting, AI use, use by Anthropic, commercial use or paid distribution.**
 
-This is a plain-language summary of `GMPL-BY-NC-ND-NR-NAI-NAN-1.0`, not the license itself. Read the [Legal Code](legalcode.en.md) and check the author's notice for the release and files covered. The [Chinese legal text](legalcode.zh-hans.md) governs.
+> `GMPL-BY-NC-ND-NR-NAI-NAN-1.0` · This summary is not a license. Read the Legal Code and the author's notice together to identify the covered release, files and conditions. [This is a reference translation. The Chinese legal text governs.](legalcode.zh-hans.md)
 
-## What you can do
+## What you can do with your copy
 
-If you are eligible under this license and lawfully obtain the Mod, you may install it, play it, adjust the settings the author provides, make private backups and share the original release page link. A list of Mod names, credits and original release links without files is not a modpack distribution.
+If you are eligible and have a lawful copy, install it, play, change built-in settings, adjust the load order and keep a private backup. You can share the original release page. Buying or downloading the Mod does not give you extra rights.
 
-| Activity | Scope of this license |
-| --- | --- |
-| Standalone redistribution | You may not share the files separately, even in a private message to a friend. |
-| Modification | This license does not cover translations, ports or other modifications, even for private use. |
-| Modpacks | You may not distribute the files as part of a modpack. |
-| Rehosting | You may not offer another download source, even a shared cloud link protected by a code. |
-| Commercial use | You may not use the Mod in a for-profit game server or commercial product. |
-| Paid distribution | You may not require payment, a paid membership or a donation for access to the files. |
-| AI processing | You may not submit the Work to local models or online assistants, or use it to train, fine-tune or evaluate models. |
-| Anthropic | Anthropic and its affiliates receive no license for their own use. Do not knowingly supply the Work to them for that purpose. |
+## Which uses are covered?
 
-**Example:** You may install the Mod, change built-in settings and share the original release page. Crediting the author does not allow you to send a copy to a friend.
+The permissions below are fixed. All relevant conditions apply together. Credit alone does not authorize copying or uploading.
 
-## Conditions you must follow
+| Activity | Permission | What this means |
+| --- | --- | --- |
+| **R** · Standalone redistribution | Not granted | Do not send the file separately, even to a friend. |
+| **M** · Modification | Not granted | No adaptations, even for private use. Normal installation is fine. |
+| **P** · Modpack distribution | Not granted | A pack may link to the release but may not include its files. |
+| **H** · Rehosting | Not granted | Do not set up another download, even behind an access code. |
+| **AI** · AI use | Not granted | Do not feed the Mod to local or online AI, even for a single prompt. |
+| **AN** · Anthropic's own use | Not granted | Anthropic and parties acting for it have no license for their own use. |
+| **C** · Commercial use | Not granted | No for-profit use, including downloads monetized through advertising. |
+| **F** · Paid distribution | Not granted | Do not require payment, membership fees or a donation for access. |
 
-- **Keep the credits and sources.** Preserve the title, version, author and each original author, their respective original release URLs and existing copyright and license information. Private play does not require a public credit post.
+**Example** · You may install the Mod, change built-in settings and share the original release page. Crediting the author does not allow you to send a copy to a friend.
 
-As long as you follow the terms, a later change of license by the author does not cancel the rights you already received. The original game and third-party assets retain their own terms. These restrictions do not apply to uses the law permits without a license.
+## Everyday situations
+
+These examples assume an eligible independent user, proper credit and no separate authorization. Unless stated otherwise, use is noncommercial and files are unchanged.
+
+| Activity | Required options | Permission |
+| --- | --- | --- |
+| Send a list of Mod names, authors and original page links, without files | BY | Granted |
+| Translate the interface manually for personal use | `M` | Not granted |
+| Give a friend the original file by direct transfer | `R` | Not granted |
+| Post a translated copy as a downloadable forum attachment | `M` + `R` + `H` | Not granted |
+| Host a free pack without a separate download for this Mod | `P` + `H` | Not granted |
+| Run a paid server without delivering copies to players | `C` | Not granted |
+| Offer the original file to paying members on a mirror | `R` + `H` + `C` + `F` | Not granted |
+| Use a local AI assistant to create a private localization | `AI` + `M` | Not granted |
+
+## How to give credit
+
+- Keep the title, version, author, each upstream author, their respective original release URLs, copyright notices and license information. Private players do not need to post credits publicly.
+- For permitted sharing, include the notice and full legal text with the files. Show credits, sources and license identification on the download page. A pack can use a clearly linked per-Mod manifest.
+- Label changes separately: name the modifier, describe the changes and include the modified release URL if available. Do not imply endorsement or replace original links with a mirror.
+
+## Before you publish
+
+Check upstream terms separately. A license change does not cancel compliant permissions already obtained. Uses permitted by law without permission do not depend on this license. For anything outside the grant, ask the relevant rightsholders first.
+
+[Legal Code](legalcode.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt)

@@ -1,0 +1,54 @@
+# {{.Name}} · {{.T.deed}}
+
+[{{.T.legal}}](legalcode.{{.Tag}}.md) · [{{.T.notice}}](GMPL-NOTICE.{{.Tag}}.txt) · [{{.T.list}}](../../../docs/{{.Version}}/index.{{.Tag}}.md)
+
+{{range $i, $lang := .Languages}}{{if $i}} · {{end}}{{if eq $lang.Tag $.Tag}}**{{$lang.T.language}}**{{else}}[{{$lang.T.language}}](deed.{{$lang.Tag}}.md){{end}}{{end}}
+
+**{{if .Custom}}{{.T.custom}}{{else}}{{index .T.editions .Code 0}}{{end}}**
+
+> `{{.ID}}` · {{.T.warning}} [{{.T.authority}}](legalcode.zh-hans.md)
+
+## {{.T.basicTitle}}
+
+{{.T.basic}}
+
+## {{.T.rightsTitle}}
+
+{{if .Custom}}{{.T.options}}{{else}}{{.T.fixed}}{{end}}
+
+{{if .Custom -}}
+{{template "options" .}}
+{{- else -}}
+| {{.T.activity}} | {{.T.decision}} | {{.T.meaning}} |
+| --- | --- | --- |
+{{- range $key := .Rights}}
+| **{{$key}}** · {{index $.T.rights $key 0}} | {{$.Decision $key}} | {{if index $.Granted $key}}{{index $.T.rights $key 1}}{{else}}{{index $.T.rights $key 2}}{{end}} |
+{{- end}}
+{{- end}}
+
+{{if .Custom}}{{.T.dependencies}}{{else}}**{{.T.example}}** · {{index .T.editions .Code 1}}{{end}}
+
+## {{.T.examplesTitle}}
+
+{{.T.examplesIntro}}
+
+| {{.T.activity}} | {{.T.requires}} | {{.T.decision}} |
+| --- | --- | --- |
+{{- range $i, $codes := .Scenarios}}
+| {{index $.T.examples $i}} | {{if $codes}}{{range $j, $code := fields $codes}}{{if $j}} + {{end}}`{{$code}}`{{end}}{{else}}BY{{end}} | {{$.Decision $codes}} |
+{{- end}}
+
+## {{.T.creditsTitle}}
+
+{{range .T.credits -}}
+- {{.}}
+{{end}}
+## {{.T.limitsTitle}}
+{{if or .Custom .Granted.AI}}
+{{.T.aiTip}}
+{{if or .Custom (not .Granted.AN)}}
+{{.T.claudeTip}}
+{{end}}{{end}}
+{{.T.limits}}
+
+[{{.T.legal}}](legalcode.{{.Tag}}.md) · [{{.T.notice}}](GMPL-NOTICE.{{.Tag}}.txt)

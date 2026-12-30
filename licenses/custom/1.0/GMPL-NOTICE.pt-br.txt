@@ -1,0 +1,31 @@
+GMPL CUSTOM 1.0 | GMPL-CUSTOM-1.0
+Game Mod Public License · Aviso de licença do mod
+
+Mod e versão: [   ]
+Licenciante: [   ]
+Data de publicação: [   ]
+Arquivos e diretórios abrangidos: [   ]
+Exclusões e licenças de terceiros: [   ]
+Autor: [   ]
+URL de publicação original: [   ]
+Obras de origem, autores e URLs originais: [   ]
+Responsável pela modificação, mudanças e URL de publicação: [   ]
+
+Atribuição e procedência (BY)
+O Licenciante oferece o material identificado sob a seguinte licença: GMPL-CUSTOM-1.0
+
+Confira cada código no aviso. Somente um YES inequívoco concede a opção. NO, uma omissão, informações inconsistentes ou um valor ambíguo não a concedem. Nenhuma opção supre um pré-requisito ausente.
+
+R=NO    Redistribuição avulsa
+M=NO    Modificação
+P=NO    Distribuição em pacotes de mods
+H=NO    Hospedagem alternativa
+AI=NO    Uso de IA
+AN=NO    Uso próprio da Anthropic
+C=NO    Uso comercial
+F=NO    Distribuição paga
+
+A entrega avulsa exige R; a entrega apenas em pacote exige P em vez de R. Oferecer ambas as modalidades exige ambos os códigos. Compartilhar uma cópia modificada exige também M. Uma nova fonte de download exige H e o respectivo R ou P. A distribuição paga exige ainda C e F. O processamento comercial por IA exige C e AI; AN não substitui nenhum dos dois.
+Mantenha os créditos, as fontes, este aviso e o texto legal completo em chinês junto aos arquivos.
+Texto legal: legalcode.pt-br.md
+Esta tradução é apenas para consulta. Prevalece o texto legal em chinês. (legalcode.zh-hans.md)

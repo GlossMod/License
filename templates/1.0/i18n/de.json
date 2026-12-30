@@ -1,0 +1,172 @@
+{
+  "language": "Deutsch",
+  "deed": "Lizenzübersicht",
+  "legal": "Lizenztext",
+  "notice": "Lizenzvermerk für die Mod",
+  "list": "Alle Lizenzen",
+  "authority": "Diese Übersetzung dient der Orientierung. Maßgeblich ist der chinesische Lizenztext.",
+  "warning": "Diese Übersicht ist keine Lizenz. Lesen Sie den Lizenztext und den Vermerk des Urhebers zusammen, um festzustellen, für welche Veröffentlichung und Dateien welche Bedingungen gelten.",
+  "basicTitle": "Was Sie mit Ihrer Kopie tun dürfen",
+  "basic": "Wenn Sie zum Kreis der Berechtigten gehören und Ihre Kopie rechtmäßig erworben haben, dürfen Sie die Mod installieren, spielen, integrierte Einstellungen und die Ladereihenfolge ändern sowie eine private Sicherungskopie aufbewahren. Sie dürfen die ursprüngliche Veröffentlichungsseite verlinken. Kauf oder Download der Mod verschaffen Ihnen keine zusätzlichen Rechte.",
+  "rightsTitle": "Welche Nutzungen sind erfasst?",
+  "fixed": "Die folgenden Befugnisse stehen fest. Alle einschlägigen Bedingungen gelten zusammen. Die Namensnennung allein erlaubt weder das Kopieren noch das Hochladen.",
+  "custom": "Gewährt sind nur die im Lizenzvermerk für diese Veröffentlichung ausdrücklich mit YES gekennzeichneten Befugnisse. Fehlende, unklare oder widersprüchliche Angaben gelten nicht als Erlaubnis. Prüfen Sie jede für Ihre Nutzung erforderliche Option.",
+  "activity": "Tätigkeit",
+  "decision": "Erlaubnis",
+  "meaning": "Was das bedeutet",
+  "noException": "Diese Fassung gestattet weder die KI-Nutzung noch räumt sie Anthropic eine Nutzungsberechtigung ein. Für die Übermittlung geschützten Materials an Claude gilt keine Ausnahme zur Sitzungsverarbeitung. Eine allgemeine Frage ohne dieses Material ist davon zu unterscheiden.",
+  "details": {
+    "R": [
+      "Sie dürfen eine einzelne Datei oder ein vollständiges Archiv weitergeben. Entnehmen Sie nur ein Modell oder eine Textur, nennen Sie die Quelle und behalten Sie die für diesen Bestandteil geltenden Vermerke bei. Die Erlaubnis für die gesamte Mod umfasst nicht die Weitergabe einer ausgenommenen Abhängigkeit.",
+      "Die Bitte eines Freundes, einer geschlossenen Gruppe oder einer Person, die nach eigener Aussage bereits eine Kopie besitzt, berechtigt nicht zu einer erneuten Einzelweitergabe. Verweisen Sie auf die Originalseite. Ob Sie die Datei in ein Modpack aufnehmen dürfen, richtet sich gesondert nach P."
+    ],
+    "M": [
+      "Sie dürfen einen eigenen Entwicklungszweig oder eine Kompatibilitätskorrektur pflegen. Geben Sie bei der Beschreibung der Änderungen die Ausgangsversion an, damit Empfänger Ihre Arbeit von Aktualisierungen des ursprünglichen Urhebers unterscheiden können. Die Erlaubnis, einen Entwicklungszweig anzulegen, erlaubt allein noch kein öffentliches Repository mit diesem Inhalt.",
+      "Entscheidend ist, was sich ändert. Eine mitgelieferte Sprache auszuwählen, ist normale Nutzung. Dialoge zu ersetzen, ein Skript an eine neue Spielversion anzupassen oder Modelle zu bearbeiten, ist eine Bearbeitung, auch wenn Sie das Ergebnis als Fehlerkorrektur bezeichnen."
+    ],
+    "P": [
+      "Weisen Sie diese Mod im Paket gesondert aus und halten Sie Version und Quelle auch nach Aktualisierungen nachvollziehbar. Die Erlaubnis für diese Mod sagt nichts über die übrigen Bestandteile aus. Bietet ein Installationsprogramm auch einzelne Dateien an, prüfen Sie für diese Downloads R.",
+      "Eine Startprogramm-Voreinstellung oder eine Abhängigkeitsliste darf auf die Veröffentlichungsseite verweisen. Eine im Installationsprogramm, einer optionalen Downloadkomponente oder einem vorkonfigurierten Spielverzeichnis mitgelieferte Kopie wird nicht dadurch zur bloßen Liste, dass Sie sie als Voreinstellung bezeichnen."
+    ],
+    "H": [
+      "Ein erlaubter Spiegelserver darf den Auslieferungsort ändern, nicht aber die Herkunftsangabe. Nennen Sie die gespiegelte Version. Eine neue Fassung des Originalwerks, ein anderes Sprachpaket oder ein zusätzliches Archiv ist nicht allein deshalb erfasst, weil es auf derselben Downloadseite steht.",
+      "Ein zeitlich befristeter Freigabelink, ein Cloudordner mit Ablaufdatum oder ein Forenanhang ist eine weitere Downloadquelle, wenn er eine gespeicherte Kopie zugänglich macht. Auch wenn Sie die Kopie nach einem Tag löschen oder die Anzahl der Downloads begrenzen, ist dies keine Direktübertragung."
+    ],
+    "AI": [
+      "Prüfen Sie bei Programmier- oder Übersetzungsassistenten, welche Inhalte sie tatsächlich erhalten, einschließlich automatisch angehängter Projektdateien. Ein Assistent darf erlaubte Eingaben verarbeiten. Um mit der Ausgabe Texte oder Code in der Mod zu ersetzen, benötigen Sie weiterhin M. Die Veröffentlichung dieser Fassung ist gesondert zu prüfen.",
+      "Diese Einschränkung gilt auch für automatisch vom Editor versandte Ausschnitte, indexierte Projektordner und Auswertungsbeispiele mit geschütztem Material. Beschreiben Sie ein Problem in eigenen Worten, ohne dieses Material mitzuliefern, übermitteln Sie damit nicht das Werk."
+    ],
+    "AN": [
+      "Prüfen Sie, was die Organisation tatsächlich tut. Die Zugehörigkeit zum Kreis der Berechtigten ist keine Zustimmung zu jedem Zweck. Ein Auswertungsdatensatz erfordert etwa die Option AI, ein gewinnorientierter Einsatz C und ein Spiegelserver H sowie die einschlägige Weitergabebefugnis.",
+      "Ein Wiederverkäufer, Auftragnehmer oder die API eines Drittanbieters ändert nicht, wer das Material letztlich erhält. Unterscheiden Sie die Verarbeitung ausschließlich für einen unabhängigen Nutzer von der Übermittlung für den eigenen Datenbestand, die Qualitätsprüfung oder die Modellverbesserung des Anbieters."
+    ],
+    "C": [
+      "Ein gewerblicher Betreiber darf die Mod im Rahmen der übrigen hier gewährten Befugnisse nutzen. So erlaubt der Serverbetrieb allein noch nicht die Weitergabe eines Clientpakets. Auch eine bezahlte Anpassung erfordert die einschlägigen Bearbeitungs- und Weitergaberechte.",
+      "Ob der Download als kostenlos bezeichnet wird, ist nicht entscheidend. Prüfen Sie, ob er Teil eines kostenpflichtigen Dienstes ist, zahlende Kunden anzieht oder unmittelbar Werbeeinnahmen erzeugt. Zahlt ein Spieler einem unbeteiligten Anbieter für Speicherplatz, macht dies allein seine Nutzung nicht kommerziell."
+    ],
+    "F": [
+      "Sie dürfen für eine erlaubte Einzelkopie oder ein erlaubtes Paket einen Preis festsetzen. Käufer erhalten die in dieser Fassung genannten Rechte, nicht das zugrunde liegende Urheberrecht oder eine ausschließliche Lizenz. Der ursprüngliche Urheber sagt mit dieser Lizenz keine gesonderte Unterstützung oder Aktualisierungen zu.",
+      "Ein zahlenden Unterstützern vorbehaltener Vorabzugang gilt für diesen Zeitraum als entgeltlicher Zugang, auch wenn dieselbe Version später kostenlos wird. Ein gesondertes Entgelt für freiwillig gewählte Unterstützung ist kein Entgelt für die Datei, wenn diese tatsächlich zu denselben Bedingungen kostenlos erhältlich ist. C gilt weiterhin."
+    ]
+  },
+  "requires": "Erforderliche Optionen",
+  "allow": "Erteilt",
+  "deny": "Nicht erteilt",
+  "check": "Lizenzvermerk prüfen",
+  "rights": {
+    "R": ["Einzelweitergabe", "Sie dürfen Kopien einzeln direkt weitergeben, auch in einem privaten Chat.", "Geben Sie die Datei nicht einzeln weiter, auch nicht an Freunde."],
+    "M": ["Bearbeitung", "Sie dürfen die Mod übersetzen, portieren, Skripte bearbeiten oder Texturen ersetzen. Für die Weitergabe gelten eigene Regeln.", "Keine Bearbeitungen, auch nicht für den Eigengebrauch. Die normale Installation ist zulässig."],
+    "P": ["Weitergabe im Modpack", "Sie dürfen die Mod mit anderen Mods oder ergänzenden Inhalten in einem Paket weitergeben.", "Ein Modpack darf auf die Veröffentlichung verlinken, aber keine ihrer Dateien enthalten."],
+    "H": ["Erneutes Hosting", "Eine weitere Downloadquelle dürfen Sie nur für eine erlaubte Weitergabe nutzen.", "Richten Sie keine weitere Downloadquelle ein, auch nicht mit Zugangscode."],
+    "AI": ["KI-Nutzung", "Für Inferenz, Informationsabruf, Training und Auswertung gelten die nachstehenden Bedingungen.", "Geben Sie die Mod nicht in lokale oder online verfügbare KI-Systeme ein, auch nicht für eine einzelne Anfrage."],
+    "AN": ["Eigennutzung durch Anthropic", "Für Anthropic gelten dieselben Bedingungen wie für andere Nutzer.", "Anthropic und die in seinem Auftrag Handelnden erhalten keine Lizenz zur Eigennutzung."],
+    "C": ["Kommerzielle Nutzung", "Die Nutzung in einem kommerziellen Produkt oder auf einem gewinnorientierten Server ist möglich. Beachten Sie die gesonderte Entgeltregelung.", "Keine gewinnorientierte Nutzung, auch keine durch Werbung finanzierten Downloads."],
+    "F": ["Entgeltliche Weitergabe", "Für eine hier erlaubte Weitergabe dürfen Sie ein Entgelt verlangen.", "Machen Sie den Zugang nicht von Zahlungen, Mitgliedsbeiträgen oder Spenden abhängig."]
+  },
+  "examplesTitle": "Beispiele aus der Praxis",
+  "examplesIntro": "Die Beispiele gehen von einem berechtigten, unabhängigen Nutzer, ordnungsgemäßer Namensnennung und keiner gesonderten Erlaubnis aus. Sofern nicht anders angegeben, ist die Nutzung nicht kommerziell und die Dateien bleiben unverändert.",
+  "examples": [
+    "Eine Liste mit Mod-Namen, Urhebern und Links zu den Originalseiten ohne Dateien verschicken",
+    "Die Benutzeroberfläche für den Eigengebrauch von Hand übersetzen",
+    "Die Originaldatei direkt an einen Freund übertragen",
+    "Eine übersetzte Kopie als herunterladbaren Anhang in einem Forum veröffentlichen",
+    "Ein kostenloses Modpack ohne separaten Download für diese Mod hosten",
+    "Einen kostenpflichtigen Server betreiben, ohne Kopien an Spieler weiterzugeben",
+    "Die Originaldatei zahlenden Mitgliedern über einen Spiegelserver anbieten",
+    "Mit einem lokalen KI-Assistenten eine Übersetzung für den Eigengebrauch erstellen"
+  ],
+  "example": "Beispiel",
+  "creditsTitle": "So nennen Sie die Urheber",
+  "credits": [
+    "Bewahren Sie Titel, Version, Namen des Urhebers und aller Urheber zugrunde liegender Werke, die jeweiligen ursprünglichen Veröffentlichungs-URLs, Urheberrechtsvermerke und Lizenzangaben auf. Wer privat spielt, muss diese Angaben nicht öffentlich machen.",
+    "Legen Sie bei erlaubter Weitergabe den Dateien den Lizenzvermerk und den vollständigen Lizenztext bei. Nennen Sie auf der Downloadseite Urheber, Quellen und Lizenzkennung. Bei Modpacks genügt eine deutlich verlinkte Liste mit gesonderten Angaben zu jeder Mod.",
+    "Kennzeichnen Sie Änderungen gesondert: Nennen Sie den Bearbeiter, beschreiben Sie die Änderungen und geben Sie, sofern vorhanden, die Veröffentlichungs-URL der geänderten Fassung an. Erwecken Sie nicht den Eindruck einer Billigung und ersetzen Sie Originalverweise nicht durch Spiegelserver-Links."
+  ],
+  "aiTip": "Eine Verarbeitung in Ihrem Auftrag liegt nur vor, wenn der Dienst ausschließlich nach Ihren Weisungen handelt und die Inhalte nicht selbst weiterverwendet. Behält der Anbieter Inhalte für eigene Zwecke, prüfen Sie gesondert die Weitergaberechte und die Berechtigung des Anbieters.",
+  "claudeTip": "Ist KI-Nutzung erlaubt, Anthropic jedoch ausgeschlossen, dürfen unabhängige Nutzer Claude nur für die begrenzte Sitzungsverarbeitung nach Abschnitt 6.3 verwenden, nicht zur Bereitstellung von Material für Anthropics eigene Zwecke.",
+  "limitsTitle": "Vor der Veröffentlichung",
+  "limits": "Prüfen Sie die Bedingungen zugrunde liegender Werke gesondert. Ein Lizenzwechsel hebt bereits erteilte und vertragsgemäß ausgeübte Befugnisse nicht auf. Gesetzlich erlaubnisfreie Nutzungen setzen diese Lizenz nicht voraus. Fragen Sie für andere Nutzungen vorab die jeweiligen Rechteinhaber.",
+  "headings": [
+    "Beteiligte, erfasstes Material und Wahl der Lizenz",
+    "Rechteeinräumung, Laufzeit und Grundnutzung",
+    "Namensnennung und Herkunft (BY)",
+    "Umfang der acht Befugnisse",
+    "Weitergabe, Bearbeitungen, Modpacks und Spiegelserver",
+    "KI-Verarbeitung und Anthropic",
+    "Kommerzielle Nutzung und entgeltliche Weitergabe",
+    "Empfänger, Aktualisierungen und gesonderte Erlaubnisse",
+    "Verstöße, Abhilfe und Rechtsbehelfe",
+    "Rechtsvorbehalt und Auslegung"
+  ],
+  "important": "Die Namensnennung ist Pflicht. Bewahren Sie die Namen des Urhebers und aller Urheber zugrunde liegender Werke sowie die jeweiligen ursprünglichen Veröffentlichungs-URLs auf. Abschnitt 4 und die nachstehenden einschlägigen Bedingungen begrenzen die Erlaubnis.",
+  "parties": "Lizenzgeber ist die Person oder Organisation, die die einschlägigen Rechte innehat oder zu ihrer Einräumung befugt ist. „Sie“ bezeichnet die Person oder Organisation, die Rechte aus dieser Lizenz ausübt. Eine Plattform, ein Uploader oder der Betreuer eines Modpacks ist nicht automatisch Lizenzgeber.",
+  "work": "Das Werk umfasst die im Lizenzvermerk bezeichnete Mod-Veröffentlichung und die dort genannten Materialien, etwa Skripte, Binärdateien, Modelle, Texturen, Ton, Texte, Konfigurationen oder Dokumentation. Die Bedingungen erfassen auch geschützte wesentliche Teile, die in eine andere Datei, Bearbeitung oder Sammlung eingebettet sind. Sie gelten nicht automatisch für das zugrunde liegende Spiel, Abhängigkeiten oder eigenständige Materialien Dritter.",
+  "adoption": "Um diese Lizenzfassung zu wählen, muss der Lizenzgeber sie mit vollständigem Namen oder vollständiger Kennung bezeichnen und Werk, Version, erfasste Dateien, Ausnahmen, Lizenzgeber, Urheber und Quellen angeben. Eine leere Vorlage, der Name der Lizenzfamilie oder ein bloßer Link zur Übersicht lizenziert keine bestimmte Veröffentlichung.",
+  "fixedAdoption": "Die Befugnisse in Abschnitt 4 stehen für diese Fassung fest. Eine bearbeitete Auswahlliste ändert sie nicht. Abweichende Erlaubnisse sind gesondert auszuweisen und dürfen nicht als diese Lizenzfassung ausgegeben werden.",
+  "customAdoption": "Der Lizenzgeber muss außerdem die acht Entscheidungen im Vermerk angeben. Vermerk und Lizenztext bestimmen gemeinsam die eingeräumten Rechte. Ein Vermerk für eine andere Version oder einen früheren Entwurf gilt nicht automatisch.",
+  "grant": "Sofern Sie das Werk rechtmäßig erworben haben, nach Abschnitt 6 berechtigt sind und diese Bedingungen einhalten, räumt Ihnen der Lizenzgeber vorbehaltlich des Abschnitts 9 ab Annahme bis zum Ablauf der einschlägigen Rechte eine weltweite, nicht ausschließliche Lizenz ohne Recht zur Unterlizenzierung ein. Sie können die Lizenz ausdrücklich annehmen oder nach Kenntnisnahme der Bedingungen durch Ausübung von Rechten, die Ihnen nur diese Lizenz gewährt.",
+  "installation": "Für den Eigengebrauch dürfen Sie das Werk installieren, ausführen und entfernen, erforderliche lokale Kopien und nur Ihnen zugängliche Sicherungen erstellen und es mit anderen Mods ausführen. Private Synchronisierung ist kein geteilter Download. Gewöhnliche Links zur ursprünglichen Veröffentlichungsseite dürfen Sie teilen. Diese Lizenz gestattet weder die Umgehung von Zugangskontrollen noch die Weitergabe beschränkt gültiger Download-Zugangsdaten oder die gemeinsame Nutzung eines Kontos.",
+  "extent": "Nur soweit für erlaubte Tätigkeiten erforderlich, umfasst die Lizenz die entsprechende Vervielfältigung, Änderung, Übersetzung, Bearbeitung, Zusammenstellung, Verbreitung und öffentliche Zugänglichmachung im Internet. Hierfür fällt keine zusätzliche Lizenzgebühr an. Der Erwerbspreis ist davon unabhängig: Weder Zahlung noch Abonnement noch kostenloser Download übertragen das Urheberrecht oder erweitern die Befugnisse.",
+  "attribution": [
+    "Bewahren Sie den von jedem Urheber gewählten Namen, das Pseudonym oder die Teambezeichnung, Titel und Version, die angegebene Veröffentlichungs-URL sowie Titel, Urheber und ursprüngliche URLs aller zugrunde liegenden Werke auf. Behalten Sie auch ungültige Links als Nachweis bei und ergänzen Sie, falls bekannt, eine Ersatzadresse. Ein Spiegelserver oder der Name des Uploaders ist kein Ersatz.",
+    "Erhalten Sie Urheberrechtsvermerke, Quellen- und Lizenzangaben sowie einschlägige Bedingungen Dritter. Unterstützt ein Format keine Urheberangaben, bewahren Sie diese in einer eindeutig zugeordneten Datei oder Liste auf. Private Nutzung erfordert weder eine öffentliche Bekanntgabe noch eine zusätzliche Anzeige im Spiel.",
+    "Geben Sie bei erlaubter Weitergabe von Kopien diese Angaben, den ursprünglichen Lizenzvermerk und den vollständigen Lizenztext mit. Geben Sie auf Veröffentlichungs- oder Downloadseiten Urheber, Quellen, vollständige Lizenzkennung und Zugang zu den Bedingungen deutlich sichtbar an. Bei Modpacks können Sie eine Liste mit den Angaben für jede Mod beilegen und diese gut sichtbar auf der Seite verlinken.",
+    "Unterscheiden Sie eine weitergegebene Bearbeitung klar vom Original. Nennen Sie den Bearbeiter, fassen Sie die Änderungen zusammen und geben Sie, sofern vorhanden, die Veröffentlichungs-URL der Bearbeitung an. Bewahren Sie frühere Urheberangaben und Änderungsnachweise auf. Erwecken Sie nicht den Eindruck, der ursprüngliche Urheber habe die neue Fassung gebilligt, pflege sie oder stehe für sie ein."
+  ],
+  "scope": "Jede einschlägige Befugnis muss vorliegen. Die Erlaubnis einer Tätigkeit schließt andere nicht ein. Eine nicht erteilte Erlaubnis bedeutet, dass diese Lizenz die Tätigkeit nicht gestattet; gesetzliche Ausnahmen und gesonderte Rechte bleiben unberührt.",
+  "options": "Prüfen Sie jeden Code anhand des Lizenzvermerks. Nur ein eindeutiges YES gewährt die betreffende Befugnis. NO, fehlende, widersprüchliche oder unklare Angaben tun dies nicht. Keine Option ersetzt eine fehlende Voraussetzung.",
+  "dependencies": "Einzelweitergabe erfordert R, die ausschließliche Weitergabe im Modpack stattdessen P. Wer beides anbietet, benötigt beide Optionen. Die Weitergabe einer Bearbeitung erfordert zusätzlich M. Eine neue Downloadquelle erfordert H und je nach Fall R oder P. Entgeltliche Weitergabe erfordert zusätzlich C und F. Kommerzielle KI-Verarbeitung setzt C und AI voraus; AN ersetzt keine der beiden Optionen.",
+  "distribution": [
+    "Zur Einzelweitergabe gehören Privatnachrichten, Übertragungen in Gruppen, Forenbeiträge und das Teilen eines aus dem Werk entnommenen geschützten Teils. Umbenennen, erneutes Komprimieren oder das Beifügen einer Readme-Datei macht eine Einzelkopie nicht zum Modpack.",
+    "Ein Modpack bündelt das Werk mit anderen Mods oder ergänzendem Material zur gemeinsamen Nutzung. Die Erlaubnis zur Weitergabe eines solchen Pakets erlaubt für sich genommen kein gesondertes Angebot des Werks. Eine Liste, die nur Namen, Urheberangaben und Links zu Originalseiten, aber keine geschützten Dateien enthält, stellt keine Weitergabe des Werks dar. Ein Installationsprogramm, das zwischengespeicherte Kopien ausliefert, muss die Weitergabe- und Hostingbedingungen erfüllen.",
+    "Bearbeitungen umfassen Lokalisierungen, Portierungen, Änderungen an Skripten, Polygonnetzen oder Texturen sowie Anpassungen für den Eigengebrauch. Integrierte Einstellungen, die Ladereihenfolge und das Umpacken ohne Inhaltsänderung zählen nicht als Bearbeitung. Für Patches mit geschütztem Material gelten die einschlägigen Weitergaberegeln. Ein unabhängig geschriebener Patch ohne solches Material unterliegt nicht allein wegen seiner Kompatibilität dieser Lizenz.",
+    "Erneutes Hosting bedeutet, eine Kopie außerhalb der vom Lizenzgeber bestimmten Downloadquellen für andere bereitzuhalten, etwa über Speicherlinks, Spiegelserver, Anhänge, Repositorien oder einen weiteren Beitrag auf derselben Plattform. Ein Passwort oder begrenzter Nutzerkreis macht daraus keine private Sicherung. Persönliche Übergabe und flüchtige Zwischenspeicherung bei einer Direktübertragung sind kein erneutes Hosting; die Weitergabebedingungen gelten weiterhin."
+  ],
+  "aiTitle": "KI-Nutzung",
+  "aiMeaning": "KI-Nutzung umfasst die Eingabe geschützter Inhalte zur lokalen oder online durchgeführten Inferenz, deren Sammlung oder Auswertung für KI, das Erstellen von Embeddings oder Abrufdatenbanken, Training, Feinabstimmung, Destillation, Erzeugung synthetischer Daten, Tests und Leistungsvergleiche. Allgemeine Fragen ohne geschützte Inhalte und normales Spielen mit der integrierten Logik der Mod fallen nicht darunter.",
+  "processing": "Bei erlaubter KI-Nutzung ist eine notwendige Formatumwandlung keine Bearbeitung. Eine Verarbeitung ausschließlich nach Ihren Weisungen ohne eigene Nutzungsrechte des Anbieters ist weder Weitergabe noch erneutes Hosting. Behalten Sie Urheberangaben im Ausgangsmaterial oder in zuordenbaren Nachweisen bei. Der Anbieter benötigt für jede eigenständige Nutzung eine eigene Rechtsgrundlage. Für Bearbeitungen des Werks oder die Weitergabe geschützten Materials in Datensätzen oder Ausgaben gelten weiterhin die Abschnitte 3 bis 5. Eigenständige Ergebnisse ohne geschütztes Material sind nicht automatisch erfasst.",
+  "entityTitle": "Kreis der Berechtigten",
+  "entities": "Anthropic umfasst Anthropic, PBC, seine Rechtsnachfolger und Unternehmen, die es kontrollieren, von ihm kontrolliert werden oder mit ihm unter gemeinsamer Kontrolle stehen. Kontrolle bedeutet Stimmenmehrheit oder tatsächliche Befugnis, die Geschäftsführung oder Geschäftspolitik zu bestimmen. Beschäftigte, Vertreter und Auftragnehmer sind nur erfasst, soweit sie für diese Rechtsträger handeln, automatisierte Systeme, Modelle und Dienste nur bei Betrieb zu deren Gunsten.",
+  "excluded": "Ist AN nicht gewährt, erhalten diese Beteiligten keine Erlaubnis. Allein bei gewährter Option AI gilt die nachstehende enge Ausnahme. Der Ausschluss erfasst das Sammeln, Indexieren, Speichern, Trainieren, Auswerten, Bearbeiten und Weitergeben für eigene Zwecke. Stellen Sie ihnen das Werk oder Ableitungen mit geschütztem Material weder direkt noch über Vermittler wissentlich zur Eigennutzung bereit. Ein ansonsten erlaubtes öffentliches Hosting allein ist keine gezielte Bereitstellung.",
+  "same": "Ist AN gewährt, gelten für Anthropic dieselben Bedingungen wie für andere Nutzer. Daraus ergeben sich keine zusätzlichen Befugnisse zur KI-Nutzung, kommerziellen Nutzung oder Weitergabe.",
+  "exceptionTitle": "Unabhängige Nutzer von Werkzeugen",
+  "exception": "Nur wenn AI gewährt und AN nicht gewährt ist, dürfen unabhängige Nutzer im Rahmen dieser Ausnahme Werkzeuge wie Claude für ihre eigenen erlaubten Zwecke verwenden. Bei direktem Zugriff wie beim Zugriff über Vermittler darf Anthropic lediglich vorübergehende Inferenz und kurze Zwischenspeicherung für die jeweilige Sitzung durchführen und gesetzlich vorgeschriebene Sicherheitsprotokolle aufbewahren. Sonstige Speicherung, Training, Auswertung, Destillation oder Wiederverwendung sind unzulässig. Abschnitt 6.1 erweitert diese Ausnahme nicht. Berufen Sie sich nicht darauf, wenn Dienstbedingungen oder Einstellungen umfassendere Rechte verlangen.",
+  "business": [
+    "Kommerzielle Nutzung umfasst den Betrieb eines gewinnorientierten Spielservers, die Nutzung des Werks in einem kommerziellen Produkt oder Werbeeinnahmen aus Downloads. Allein der Kauf des Spiels, die Anmietung von Speicherplatz oder die Bezahlung eines Werkzeugs zum Eigengebrauch machen Spieler nicht zu kommerziellen Nutzern.",
+    "Entgeltliche Weitergabe liegt vor, wenn der Zugang zu Kopien eine Gegenleistung erfordert. Dazu gehören Einzelverkäufe, kostenpflichtige Pakete, Downloads nur für zahlende Mitglieder und verpflichtende Spenden, auch wenn der Kauf formal einen anderen Gegenstand betrifft. Eine freiwillige Spende ohne Einfluss auf den Zugang ist kein Weitergabeentgelt. Die Bedingungen für kommerzielle Nutzung gelten unabhängig davon.",
+    "Ein Entgelt für das Spielen ohne Überlassung von Kopien gilt als kommerzielle Nutzung, nicht als entgeltliche Weitergabe. Müssen Spieler auch Dateien erhalten, ist diese Weitergabe gesondert zu prüfen. Diese Bedingungen setzen weder den Veröffentlichungspreis des Rechteinhabers fest noch erlauben sie, den Anspruch auf diese Lizenz zu verkaufen."
+  ],
+  "downstream": [
+    "Rechtmäßige Empfänger erhalten ihre Befugnisse am Originalwerk unmittelbar vom Lizenzgeber. Wer das Werk weitergibt, kann eigene Ergänzungen gesondert lizenzieren, darf aber weder den ursprünglichen Vermerk ändern noch Bedingungen streichen oder weitergehende Rechte am Original einräumen. Eine einheitliche Erklärung für eine Plattform oder ein Modpack ersetzt keine Einzellizenzen.",
+    "Bewahren Sie jede Veröffentlichung zusammen mit ihrem jeweiligen Vermerk auf. Spätere Seitenänderungen, neue Veröffentlichungen und Lizenzwechsel schränken bereits eingeräumte Befugnisse nicht rückwirkend ein. Außer in den hier oder gesetzlich vorgesehenen Fällen kann der Lizenzgeber ordnungsgemäß ausgeübte Befugnisse nicht einseitig widerrufen. Die Lizenz einer Veröffentlichung gilt nicht automatisch für künftige Fassungen.",
+    "Bitten Sie für Nutzungen außerhalb dieser Lizenzfassung die jeweiligen Rechteinhaber um Erlaubnis. Eine gesonderte Erlaubnis gilt nur für die erfassten Materialien, Nutzer, Zwecke, Kanäle und Zeiträume. Halten Sie sie von dieser Lizenz unterscheidbar."
+  ],
+  "breach": [
+    "Stellen Sie nicht erlaubte Tätigkeiten sofort ein. Der Lizenzgeber kann die Lizenz des Verletzers durch Mitteilung beenden und Berichtigung, Entfernung unerlaubter Kopien, Unterlassung, Schadensersatz oder andere gesetzlich vorgesehene Rechtsbehelfe verlangen. Bei einem Spiegelserver oder Modpack können zur Abhilfe Links deaktiviert, Archive ersetzt und Urheberangaben korrigiert werden.",
+    "Wird ein unbeabsichtigter Verstoß binnen 30 Tagen nach Zugang der Mitteilung vollständig behoben, lebt die Lizenz ab dem Tag der Behebung wieder auf. Andernfalls ist nach Beendigung eine neue Rechteeinräumung erforderlich. Das Wiederaufleben beseitigt keine frühere Haftung. Empfänger, die die Bedingungen einhalten, verlieren ihre bestehenden Befugnisse nicht wegen Verstößen anderer."
+  ],
+  "reserved": [
+    "Nicht ausdrücklich eingeräumte Rechte bleiben den jeweiligen Rechteinhabern vorbehalten. Diese Lizenz ersetzt keine Erlaubnisse für zugrunde liegende Werke, erlaubt nicht, durch fremde Kennzeichen den Eindruck einer Billigung zu erwecken, und ermächtigt keine Plattform zur Rechtsdurchsetzung.",
+    "Für gesetzlich erlaubnisfreie Nutzungen gelten die gesetzlichen Voraussetzungen und nicht diese Lizenz. Unabhängig erworbene Rechte, unverzichtbare Schutzrechte und gesetzlich nicht ausschließbare Haftung bleiben unberührt.",
+    "Streitigkeiten können durch Verhandlung oder vor einem zuständigen Gericht geklärt werden. Ist eine Bestimmung nicht durchsetzbar, bleiben die unabhängig anwendbaren Bestimmungen wirksam. Maßgeblich ist der chinesische Lizenztext; Übersetzungen und Übersichten dienen der Orientierung."
+  ],
+  "fields": ["Mod und Version", "Lizenzgeber", "Veröffentlichungsdatum", "Erfasste Dateien und Verzeichnisse", "Ausnahmen und Lizenzen Dritter", "Urheber", "Ursprüngliche Veröffentlichungs-URL", "Zugrunde liegende Werke, Urheber und ursprüngliche URLs", "Bearbeiter, Änderungen und Veröffentlichungs-URL"],
+  "adopt": "Der Lizenzgeber stellt das bezeichnete Material unter folgende Lizenz:",
+  "retain": "Bewahren Sie mit den Dateien die Urheberangaben, Quellen, diesen Vermerk und den vollständigen chinesischen Lizenztext auf.",
+  "editions": {
+    "BY": ["Bearbeitung, Weitergabe, Bündelung, erneutes Hosting, kommerzielle Nutzung und Verkauf von Kopien sind erlaubt. Auch KI-Nutzung und Nutzung durch Anthropic sind gestattet.", "Sie dürfen die Mod übersetzen und ein Modpack mit Ihrer Übersetzung verkaufen. Behalten Sie die ursprünglichen Urheberangaben und URLs bei und nennen Sie Übersetzer und Änderungen."],
+    "BY-NC": ["Sie dürfen die Mod nur nicht kommerziell bearbeiten, weitergeben, bündeln und erneut hosten. Entgeltliche Weitergabe ist nicht gestattet.", "Sie dürfen eine Übersetzung in einer nicht kommerziellen Community kostenlos teilen, aber den Download nicht zahlenden Mitgliedern vorbehalten."],
+    "BY-ND": ["Sie dürfen die Mod unverändert nutzen und weitergeben, auch kommerziell oder in einem kostenpflichtigen Modpack. Bearbeitungen sind nicht erlaubt.", "Sie dürfen die unveränderte Mod in ein kostenpflichtiges Paket aufnehmen. Die Skripte dürfen Sie auch für den Eigengebrauch nicht umschreiben."],
+    "BY-NC-ND": ["Sie dürfen unveränderte Kopien nur nicht kommerziell weitergeben, bündeln oder erneut hosten. Keine Bearbeitung, kommerzielle Nutzung oder entgeltliche Weitergabe.", "Für ein nicht kommerzielles Projekt dürfen Sie das Original kostenlos spiegeln, aber keine Kopie mit geänderten Texturen veröffentlichen."],
+    "BY-NR": ["Private Bearbeitungen und kommerzielle Nutzung sind erlaubt. Keine Weitergabe, weder einzeln noch im Paket oder über einen Spiegelserver.", "Sie dürfen eine Bearbeitung auf Ihrem kostenpflichtigen Server ausführen, aber Spielern keine Kopien der Mod senden."],
+    "BY-NC-NP": ["Nicht kommerzielle Bearbeitung, Einzelweitergabe und erneutes Hosting sind erlaubt, die Weitergabe in einem Modpack nicht.", "Sie dürfen eine Übersetzung einzeln kostenlos und nicht kommerziell weitergeben. Ein Paket darf auf die ursprüngliche Veröffentlichung verlinken, aber keine Mod-Dateien enthalten."],
+    "BY-NC-NH": ["Nicht kommerzielle Bearbeitung und direkte Weitergabe einzeln oder im Paket sind erlaubt. Sie dürfen keine zusätzliche Downloadquelle einrichten.", "Sie dürfen einem Freund persönlich eine Kopie eines Modpacks übergeben, es aber nicht in einen Cloudspeicher hochladen und den Zugangscode teilen."],
+    "BY-NF": ["Kommerzielle Nutzung, Bearbeitung, Weitergabe, Bündelung und erneutes Hosting sind erlaubt. Sie dürfen für die Dateien keine Zahlung verlangen.", "Sie dürfen eine werbefinanzierte Seite mit kostenlosen Downloads betreiben, aber keine kostenpflichtige Mitgliedschaft für den Download verlangen."],
+    "BY-NAI": ["Keine KI-Nutzung, auch nicht für Inferenz, Training oder Auswertung. Anthropic ist von anderen Nutzungen nicht gesondert ausgeschlossen.", "Sie dürfen den Text von Hand übersetzen und die übersetzte Fassung verkaufen, aber den Mod-Text nicht an ein Übersetzungsmodell übermitteln."],
+    "BY-NAN": ["KI-Nutzung ist erlaubt, Anthropic erhält jedoch keine Rechte zur Eigennutzung. Für unabhängige Nutzer gilt eine enge Ausnahme zur vorübergehenden Inferenz.", "Sie dürfen Skripte mit einem lokalen Modell untersuchen. Sie dürfen sie Anthropic nicht gezielt für dessen eigenes Training zur Verfügung stellen."],
+    "BY-NC-NAI-NAN": ["Nicht kommerzielle Bearbeitung, Weitergabe, Bündelung und erneutes Hosting sind erlaubt. KI-Nutzung, Nutzung durch Anthropic und kommerzielle Nutzung sind ausgeschlossen.", "Sie dürfen die Mod von Hand portieren und die Portierung in einer nicht kommerziellen Community kostenlos teilen, aber die Modelldateien nicht mit KI verarbeiten."],
+    "BY-NC-PO-NAI-NAN": ["Bearbeitung ist erlaubt. Weitergabe und Hosting nur als Teil eines nicht kommerziellen Modpacks. Keine Einzelweitergabe, KI-Nutzung oder Nutzung durch Anthropic.", "Sie dürfen eine übersetzte Mod in einem kostenlosen, nicht kommerziellen Paket hosten, die übersetzten Dateien aber nicht separat zum Download anbieten."],
+    "BY-NC-NR-NAI-NAN": ["Nur nicht kommerzielle Nutzung und private Bearbeitung. Keine Weitergabe, KI-Nutzung oder Nutzung durch Anthropic.", "Sie dürfen die Mod für sich von Hand übersetzen, die übersetzte Mod aber nicht an eine Gruppe senden. Sie dürfen die Originalseite verlinken."],
+    "BY-NC-ND-NR-NAI-NAN": ["Nur nicht kommerzielle Grundnutzung. Keine Bearbeitung, Weitergabe, Bündelung, erneutes Hosting, KI-Nutzung, Nutzung durch Anthropic, kommerzielle Nutzung oder entgeltliche Weitergabe.", "Sie dürfen die Mod installieren, integrierte Einstellungen ändern und die Originalseite verlinken. Auch mit Namensnennung dürfen Sie einem Freund keine Kopie schicken."]
+  }
+}

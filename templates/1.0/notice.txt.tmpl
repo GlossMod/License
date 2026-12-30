@@ -1,0 +1,18 @@
+{{.Name}} | {{.ID}}
+Game Mod Public License · {{.T.notice}}
+
+{{range $i, $field := .T.fields -}}
+{{$field}}: [   ]
+{{end}}
+{{index .T.headings 2}}
+{{.T.adopt}} {{.ID}}
+
+{{if .Custom}}{{.T.options}}{{else}}{{.T.fixedAdoption}}{{end}}
+{{range $key := .Rights}}
+{{if $.Custom}}{{$key}}=NO    {{index $.T.rights $key 0}}{{else}}{{$key}} · {{index $.T.rights $key 0}}: {{$.Decision $key}}{{end}}
+{{- end}}
+
+{{.T.dependencies}}
+{{.T.retain}}
+{{.T.legal}}: legalcode.{{.Tag}}.md
+{{.T.authority}} (legalcode.zh-hans.md)

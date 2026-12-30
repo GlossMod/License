@@ -2,36 +2,45 @@
 
 Game Mod Public License · `GMPL-BY-NC-ND-NR-NAI-NAN-1.0`
 
-[License Deed](deed.en.md) · [中文法律文本](legalcode.zh-hans.md) · [License Notice template](GMPL-NOTICE.txt) · [All license types](../../../README.md)
+[License Deed](deed.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt) · [All licenses](../../../docs/1.0/index.en.md)
 
-> This English translation is for reference only. The [Chinese original](legalcode.zh-hans.md) is authoritative.
+[简体中文](legalcode.zh-hans.md) · **English** · [日本語](legalcode.ja.md) · [한국어](legalcode.ko.md) · [Español](legalcode.es.md) · [Português (Brasil)](legalcode.pt-br.md) · [Français](legalcode.fr.md) · [Deutsch](legalcode.de.md) · [Русский](legalcode.ru.md) · [Bahasa Indonesia](legalcode.id.md)
 
-**Attribution is a condition of every permission. You must keep the credits for the author and each original author, together with the URLs of their respective release pages.** Attribution alone grants no other permission. Section 4 lists the permissions granted by this edition. You must also meet all applicable conditions in Sections 5 through 7.
+> [This is a reference translation. The Chinese legal text governs.](legalcode.zh-hans.md)
 
-## 1. Licensor, Work and License Notice
+**Attribution is mandatory. Keep the author, all upstream authors and their original release URLs. Permission is limited by Section 4 and the applicable conditions below.**
 
-The Licensor is the person or organization that holds the relevant rights in a game modification (Mod) or is authorized to grant this license. "You" means the person or organization using the Work under this license.
+## 1. Parties, covered material and adoption
 
-The "Work" is the version of the Mod and the content identified by the Licensor. It may include programs, scripts, models, textures, audio, text, configuration files and documentation. This license also applies to substantial portions of the Work that are protected by law, including when incorporated into modified versions, modpacks or other materials. The original game, upstream Mods and third-party materials remain subject to their respective rights and terms. This license does not replace any required upstream permission.
+**1.1** The Licensor is the person or organization that holds the relevant rights or has authority to grant them. You are the individual or organization exercising rights under this license. A platform, uploader or pack maintainer is not automatically the Licensor.
 
-The Licensor must specify **GMPL BY-NC-ND-NR-NAI-NAN 1.0** or the full identifier `GMPL-BY-NC-ND-NR-NAI-NAN-1.0` in the Work's License Notice and identify the Work and its version, the scope of the license, the Licensor, the credits and the sources. **This edition has a fixed set of permissions. Editing options in the notice cannot add or remove permissions.** The Licensor may grant separate permissions independently. Displaying a blank template, a summary or the GMPL family name alone does not license a work under this edition.
+**1.2** The Work is the Mod release and material identified in the License Notice, including designated scripts, binaries, models, textures, audio, text, configuration or documentation. These terms also cover protected substantial portions embedded in another file, a modified version or a collection. They do not automatically cover the underlying game, dependencies or independent third-party material.
 
-## 2. Basic license
+**1.3** To adopt this edition, the Licensor must identify it by full name or identifier and specify the Work, version, covered files, exclusions, Licensor, credits and sources. A blank template, a family name or a link to a summary alone does not license a specific release.
 
-Provided you have lawfully obtained the Work, meet the eligibility conditions in Section 6 and comply with this license, the Licensor grants you a worldwide, non-exclusive, non-sublicensable license to use the Work. It runs from your acceptance until the relevant rights expire, unless terminated earlier under Section 8. You may accept expressly or, once aware of the terms, by exercising rights granted to you only under this license.
+**1.4** This edition fixes the permissions in Section 4. An edited checklist cannot change them. A different grant must be identified separately and cannot be passed off as this edition.
 
-For your own use, you may install, run and uninstall the Work, make necessary local copies and backups accessible only to you, use settings the author provides and run the Work alongside other Mods on your device. You may also share an ordinary link to the original release page. The purpose of your use remains subject to Section 7. This license does not authorize you to bypass access controls or forward restricted download credentials.
+## 2. Grant, duration and basic use
 
-Only to the extent necessary to carry out activities expressly permitted by this edition, the Licensor grants you the corresponding rights to reproduce, modify, translate, adapt, compile, distribute and make the Work available to the public over information networks, without an additional license fee. The price of a copy and the rights to use it are separate matters. Downloading the Work for free, buying it or paying a membership fee does not automatically grant additional permissions or transfer copyright.
+**2.1** Provided you lawfully obtained the Work, are eligible under Section 6 and comply with these terms, the Licensor grants you a worldwide, non-exclusive, non-sublicensable license from acceptance until the relevant rights expire, subject to Section 9. You may accept expressly or, once aware of the terms, by exercising rights available to you only under this license.
 
-## 3. Mandatory attribution (BY)
+**2.2** For your own use, you may install, run and remove the Work, make necessary local copies and backups accessible only to you, and run it alongside other Mods. Private synchronization is not a shared download. You may share ordinary links to the original release page. This license does not authorize bypassing access controls, forwarding restricted download credentials or sharing an account.
 
-1. Keep the Work's title and version, the author's chosen credit and the Work's release URL. If the Work builds on other people's work, also keep each original author's credit, the title of each upstream work and its original release URL. Do not substitute a redistributor's or platform's name or a mirror URL for the original credits or sources. If an original URL stops working, keep the original record; you may add an updated URL.
-2. Keep existing copyright notices, attribution marks, source information, License Notices and applicable third-party licenses. For your own use, you need not post publicly or add on-screen credits to the game.
+**2.3** Only to the extent necessary for permitted activities, the grant covers the corresponding reproduction, modification, translation, adaptation, compilation, distribution and making available online. No additional license fee is due for those acts. The acquisition price is separate: payment, a subscription or a free download does not transfer copyright or broaden permissions.
 
-## 4. Permissions under this edition
+## 3. Attribution and provenance (BY)
 
-"Granted" means the activity is permitted only if you meet the other conditions of this license. "Not granted" means you cannot rely on this license to carry out that activity. If several conditions apply, you must meet all of them.
+**3.1** Keep each creator's chosen name, alias or team credit, the title and version, the designated release URL and all upstream titles, authors and original URLs. If a link stops working, retain the original record and add a replacement if known. A mirror or uploader name is not a substitute.
+
+**3.2** Retain copyright notices, source and license information and relevant third-party terms. Where a format cannot carry credits, keep them in a clearly associated file or manifest. Private use requires no public announcement or additional in-game display.
+
+**3.3** When authorized to provide copies, deliver these credits, the original notice and full legal text with them. Prominently display the credits, sources, full license identifier and access to the terms on release or download pages. For packs, you may use a bundled per-Mod manifest with a prominent link to it on the page.
+
+**3.4** When providing a modified version, distinguish it from the original. Identify the modifier, summarize changes and give the modified release URL if available. Preserve prior credits and change records. Do not imply that the original author approved, maintains or warrants the new release.
+
+## 4. Scope of the eight permissions
+
+Every applicable permission must be present. A grant for one activity does not include the others. A refusal means this license supplies no authority for that activity; it does not override statutory exceptions or separate rights.
 
 | Activity | Permission |
 | --- | --- |
@@ -40,46 +49,94 @@ Only to the extent necessary to carry out activities expressly permitted by this
 | Modpack distribution (P) | Not granted |
 | Rehosting (H) | Not granted |
 | AI use (AI) | Not granted |
-| Use by Anthropic for its own purposes (AN) | Not granted |
+| Anthropic's own use (AN) | Not granted |
 | Commercial use (C) | Not granted |
 | Paid distribution (F) | Not granted |
 
-## 5. File distribution, modification and hosting
+Standalone delivery requires R; delivery only within a pack requires P instead. Offering both requires both. Sharing a modified copy additionally requires M. A new download source requires H as well as the applicable R or P. Paid distribution additionally requires C and F. Commercial AI processing requires both C and AI; AN does not substitute for either.
 
-**Standalone redistribution.** This edition does not authorize you to provide the Work separately to others, including in private messages, group chats or posts on other sites. Renaming the Work, changing the archive format or simply including a readme still counts as providing it separately.
+## 5. Distribution, modifications, modpacks and mirrors
 
-**Modpacks.** This edition does not authorize you to bundle the Work's files with other Mods or supporting resources and provide them to others as a package. A list containing only titles, credits and original release links so players can obtain the Work themselves, without any Work files or substantial protected content, does not count as file distribution or hosting.
+**5.1 · Standalone redistribution (R) · Not granted**
 
-**Modification.** This edition does not authorize you to edit, localize, port, remodel, retexture or otherwise adapt the Work, even for your own use. Normal installation, selecting preset options, changing the load order and packaging that leaves the content unchanged do not count as modification.
+Providing a file separately includes private messages, group transfers, forum posts and sharing a protected portion extracted from the Work. Renaming, recompressing or adding a readme does not turn a standalone copy into a modpack.
 
-**Rehosting.** This edition does not authorize you to keep a copy for others to obtain outside the download sources designated by the Licensor. This includes cloud storage, mirrors, attachments and other posts, accounts or repositories on the same platform. A shared copy accessible only with a code also counts as hosting. Copying files in person, temporary caching during a direct peer-to-peer transfer and unshared private backups do not count as rehosting. File delivery must still comply with the distribution conditions above.
+A request from a friend, a closed group or someone who says they own a copy does not authorize a new standalone transfer. Direct them to the original page. Whether you can include the file in a pack is a separate question under P.
 
-## 6. AI and Anthropic
+**5.2 · Modpack distribution (P) · Not granted**
 
-**6.1 AI uses.** This edition does not authorize you to use the Work or its protected parts as AI input, a corpus, samples or evaluation material. This covers data mining, vector databases, retrieval-augmented generation, training, fine-tuning, distillation, evaluation, synthetic data generation and submitting content to a local model or online assistant for inference. Asking general questions that do not include the Work's content or running the Mod's built-in game logic during normal play does not count as AI use under this section.
+A modpack bundles the Work with other Mods or supporting material for joint use. Permission to deliver the pack does not itself allow offering the Work separately. A manifest listing only names, credits and original page links, without protected files, does not distribute the Work. An installer that serves cached copies must meet distribution and hosting conditions.
 
-**6.2 Eligibility.** Anthropic means Anthropic, PBC, its successors and entities that control it, are controlled by it or are under common control with it. Control means holding more than half the voting rights or having the power to direct management or policy in practice. Personnel, agents and contractors are included only when acting on behalf of those entities. Crawlers, models, products and services are included only when operating for those entities' own benefit.
+A launcher preset or dependency list can point players to the release page. Bundling a copy in the installer, an optional download component or a preconfigured game directory is not converted into a list merely by calling it a preset.
 
-**Anthropic and the other parties defined above receive no permission under this license.** This exclusion covers scraping, indexing, retention, training, evaluation, modification or distribution for their own purposes. You must not knowingly supply the Work or derivative materials containing its protected content specifically to those parties for their own use, directly or through intermediaries.
+**5.3 · Modification (M) · Not granted**
 
-## 7. Commercial use and fees
+Modification includes localization, ports, changes to scripts, meshes or textures and adaptations for private use. Using built-in settings, changing load order and repackaging without changing content are not modifications. A patch containing protected material must comply with the relevant sharing rules. An independently written patch containing none of it is not covered merely because it is compatible.
 
-**Commercial use.** This edition does not authorize you to use the Work for profit in business activities, such as running a for-profit game server, incorporating the Work into a commercial product or earning advertising revenue by offering downloads of the Work. Buying a game, renting storage or paying for tools for your own use does not by itself make you a commercial user.
+The distinction turns on what is changed. Selecting a language shipped with the Mod is normal use. Replacing its dialogue, adapting its script for a new game build or editing its models is modification, even if you call the result a fix.
 
-**Paid distribution.** This edition does not authorize you to require payment or other consideration as a condition of providing files to others. Standalone sales, paid modpacks, downloads restricted to paying members and mandatory donations in exchange for files all count as paid distribution. Entirely voluntary donations that do not affect access do not. Charging only for play on a server without providing a copy of the Work is assessed as commercial use.
+**5.4 · Rehosting (H) · Not granted**
 
-This section does not set the price rightsholders may charge for releasing their own work or permit anyone to sell the entitlement to a license under these terms.
+Rehosting means keeping a copy available to others outside the Licensor's designated download sources, including storage links, mirrors, attachments, repositories or another post on the same platform. A password or limited audience does not make it a private backup. In-person transfers and transient caching during a direct transfer are not rehosting; distribution conditions still apply.
 
-## 8. Downstream use, termination and remedies
+A temporary share link, expiring cloud folder or forum attachment is another download source if it makes a stored copy available. Deleting the copy after a day or limiting the number of downloads does not make this a direct transfer.
 
-Lawful recipients receive their license to the original Work directly from the Licensor under this edition. You may not change the original License Notice, expand permissions or remove existing conditions on the Licensor's behalf. You may set separate terms for additions you have the right to license, but a blanket notice for a platform or modpack cannot replace each Work's license.
+## 6. AI processing and Anthropic
 
-**You must immediately stop any activity beyond the scope of permission.** In case of a breach, the Licensor may terminate the breaching party's license by notice, demand that the party stop the relevant use, remove unauthorized copies and correct attribution, and seek damages or other remedies available by law. If an unintentional breach is fully remedied within 30 days of receiving notice, the license is reinstated as of the date of the remedy. Otherwise, a new grant from the Licensor is required. Reinstatement does not discharge prior legal liability. Compliant downstream recipients do not lose their existing permissions because of another party's breach.
+**6.1 · AI uses (AI) · Not granted**
 
-Permissions already granted for a particular version of the Work do not retroactively narrow if the Licensor later edits a page, releases a new version or switches licenses. Unless this license or the law provides otherwise, the Licensor may not unilaterally revoke permissions already granted.
+AI use includes submitting protected content for local or online inference, collecting or mining it for AI, creating embeddings or retrieval libraries, training, fine-tuning, distilling, generating synthetic data, testing or benchmarking. A general question containing no protected content or normal gameplay running the Mod's built-in logic is not such use.
 
-## 9. Reserved rights and legal limits
+This limit also applies to snippets automatically sent by an editor, indexed project folders and evaluation samples containing protected material. Describing a problem in your own words without supplying that material is not submission of the Work.
 
-The respective rightsholders reserve all rights not expressly granted. You may seek separate permission from them for uses beyond this license. **Acts the law allows without permission do not depend on this license**, but the applicable statutory conditions still apply. This license does not cancel independently obtained permissions, restrict statutory rights that cannot be waived or exclude liability that cannot lawfully be excluded.
+**6.2 · Eligibility (AN) · Not granted**
 
-The parties may first try to resolve disputes by negotiation or bring proceedings before a court of competent jurisdiction in accordance with the law. If any provision is invalid or unenforceable, the remaining provisions that can apply independently remain in effect. The Chinese text governs; translations are for reference only.
+Anthropic includes Anthropic, PBC, its successors and entities controlling, controlled by or under common control with it. Control means majority voting power or actual power to direct management or policy. Personnel, agents and contractors are included only when acting for them, and automated systems, models and services only when operated for their benefit.
+
+Using a reseller, contractor or third-party API does not change who ultimately obtains the material. Distinguish a service processing only for an independent user from a transfer for the provider's own corpus, quality testing or model improvement.
+
+Where AN is not granted, those parties receive no permission, subject only to the limited exception below when AI is granted. This includes their own collection, indexing, retention, training, evaluation, modification and distribution. Do not knowingly supply the Work or derivatives containing protected material for their own use, directly or through an intermediary. Otherwise authorized public hosting alone is not targeted supply.
+
+**6.3 · Independent users of tools · Not granted**
+
+This edition grants neither AI use nor eligibility to Anthropic. There is no session-processing exception for submitting protected material to Claude. Asking a general question without including that material is a different matter.
+
+## 7. Commercial use and paid distribution
+
+**7.1 · Commercial use (C) · Not granted**
+
+Commercial use includes running a for-profit game server, using the Work in a commercial product or earning advertising revenue from downloads. Buying the game, renting storage or paying for a tool for personal use does not by itself make a player a commercial user.
+
+Calling the download free is not conclusive. Assess whether it is part of a paid service, attracts paying customers or directly generates advertising income. The mere fact that a player pays an unrelated provider for storage does not by itself make the player's use commercial.
+
+**7.2 · Paid distribution (F) · Not granted**
+
+Paid distribution means requiring consideration for access to copies. It includes standalone sales, paid packs, members-only paid downloads and mandatory donations, even if another item is described as the purchase. A voluntary donation that does not change access is not a distribution fee. Commercial conditions still apply independently.
+
+Early access reserved for paying supporters counts as paid access during that period, even if the same version later becomes free. Charging separately for optional support does not itself charge for the file if the file is genuinely available on the same terms without payment; C still applies.
+
+**7.3** Charging for play without supplying copies is assessed as commercial use, not paid distribution. If players must also receive files, assess that delivery separately. These terms do not set the rightsholder's own release price or authorize selling the entitlement to this license.
+
+## 8. Recipients, updates and separate permissions
+
+**8.1** Lawful recipients receive their permissions to the original Work directly from the Licensor. A distributor may license its own additions separately but may not change the original notice, erase conditions or grant broader rights in the original. A platform or pack-wide statement cannot replace individual licenses.
+
+**8.2** Keep each release with its applicable notice. Later page edits, new releases and changes of license do not retroactively reduce permissions already granted. Except as provided here or by law, the Licensor cannot revoke compliant grants unilaterally. A license for one release does not automatically cover future versions.
+
+**8.3** For uses beyond this edition, seek permission from the relevant rightsholders. A separate authorization applies only to the material, users, purposes, channels and period it covers. Keep it distinguishable from this license.
+
+## 9. Breach, cure and remedies
+
+**9.1** Stop unauthorized activity immediately. The Licensor may terminate the breaching party's license by notice and seek correction, removal of unauthorized copies, cessation, damages or other remedies available by law. For a mirror or pack, corrective steps may include disabling links, replacing archives and correcting credits.
+
+**9.2** If an unintentional breach is fully remedied within 30 days after receipt of notice, the license is reinstated from the date of cure. Otherwise a new grant is required after termination. Reinstatement does not erase earlier liability. Compliant recipients do not lose existing permissions because another party breached.
+
+## 10. Reserved rights and interpretation
+
+**10.1** The relevant rightsholders reserve rights not expressly granted. This license does not replace upstream permissions, authorize use of another party's branding as endorsement or confer enforcement authority on a platform.
+
+**10.2** Uses allowed by law without permission remain subject to their statutory conditions, not this license. Nothing here removes independently obtained rights, non-waivable protections or liability that cannot lawfully be excluded.
+
+**10.3** Disputes may be negotiated or brought before a competent court. If a provision cannot be enforced, independently applicable provisions remain in effect. The Chinese legal text governs; translations and summaries are for reference.
+
+[License Deed](deed.en.md) · [Mod License Notice](GMPL-NOTICE.en.txt)

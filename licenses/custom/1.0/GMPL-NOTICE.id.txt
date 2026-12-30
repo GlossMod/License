@@ -1,0 +1,31 @@
+GMPL CUSTOM 1.0 | GMPL-CUSTOM-1.0
+Game Mod Public License · Pemberitahuan Lisensi Mod
+
+Mod dan versi: [   ]
+Pemberi Lisensi: [   ]
+Tanggal rilis: [   ]
+Berkas dan direktori yang tercakup: [   ]
+Pengecualian dan lisensi pihak ketiga: [   ]
+Pencipta: [   ]
+URL rilis asli: [   ]
+Karya sumber, pencipta, dan URL asli: [   ]
+Pengubah, perubahan, dan URL rilis: [   ]
+
+Atribusi dan asal-usul (BY)
+Pemberi Lisensi menawarkan materi yang disebutkan di atas berdasarkan lisensi berikut: GMPL-CUSTOM-1.0
+
+Cocokkan setiap kode dengan pemberitahuan. Hanya YES yang jelas yang memberikan izin terkait. NO, entri yang hilang atau tidak konsisten, maupun nilai yang tidak jelas tidak memberikan izin. Opsi apa pun tidak dapat menggantikan prasyarat yang belum terpenuhi.
+
+R=NO    Distribusi ulang secara terpisah
+M=NO    Modifikasi
+P=NO    Distribusi dalam paket Mod
+H=NO    Pengunggahan ulang
+AI=NO    Penggunaan AI
+AN=NO    Penggunaan untuk kepentingan Anthropic sendiri
+C=NO    Penggunaan komersial
+F=NO    Distribusi berbayar
+
+Penyerahan secara terpisah memerlukan R, sedangkan penyerahan hanya dalam paket memerlukan P sebagai gantinya. Menawarkan keduanya memerlukan kedua izin. Membagikan salinan yang diubah juga memerlukan M. Sumber unduhan baru memerlukan H serta R atau P sesuai bentuk distribusi. Distribusi berbayar juga memerlukan C dan F. Pemrosesan AI komersial memerlukan C dan AI; AN tidak menggantikan keduanya.
+Simpan atribusi, sumber, pemberitahuan ini, dan teks lisensi lengkap dalam bahasa Mandarin bersama berkas.
+Teks Lisensi: legalcode.id.md
+Terjemahan ini hanya untuk rujukan. Teks lisensi dalam bahasa Mandarin menjadi acuan yang berlaku. (legalcode.zh-hans.md)

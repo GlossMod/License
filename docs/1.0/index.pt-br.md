@@ -1,0 +1,44 @@
+# GMPL 1.0 · Todas as licenças
+
+[简体中文](index.zh-hans.md) · [English](index.en.md) · [日本語](index.ja.md) · [한국어](index.ko.md) · [Español](index.es.md) · **Português (Brasil)** · [Français](index.fr.md) · [Deutsch](index.de.md) · [Русский](index.ru.md) · [Bahasa Indonesia](index.id.md)
+
+**A atribuição é obrigatória. Mantenha os créditos do autor e de todos os autores das obras de origem e as respectivas URLs de publicação original. A permissão se limita ao que dispõe a seção 4 e às condições aplicáveis a seguir.**
+
+Este resumo não é uma licença. Leia o texto legal em conjunto com o aviso do autor para saber quais versões, arquivos e condições estão abrangidos. Esta tradução é apenas para consulta. Prevalece o texto legal em chinês.
+
+| GMPL | Resumo da licença | Texto legal | Aviso de licença do mod |
+| --- | --- | --- | --- |
+| **BY** | [Resumo da licença](../../licenses/by/1.0/deed.pt-br.md) · Você pode modificar, compartilhar, incluir em pacotes, hospedar em outras fontes, usar comercialmente e vender cópias. O uso de IA e o uso pela Anthropic também são permitidos. | [Texto legal](../../licenses/by/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC** | [Resumo da licença](../../licenses/by-nc/1.0/deed.pt-br.md) · Você pode modificar, redistribuir, agrupar e hospedar o mod em outras fontes apenas para fins não comerciais. Não se permite distribuição paga. | [Texto legal](../../licenses/by-nc/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-ND** | [Resumo da licença](../../licenses/by-nd/1.0/deed.pt-br.md) · Use e distribua o mod sem alterações, inclusive comercialmente ou em um pacote pago. Modificações não são autorizadas. | [Texto legal](../../licenses/by-nd/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nd/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-ND** | [Resumo da licença](../../licenses/by-nc-nd/1.0/deed.pt-br.md) · Redistribua, inclua em pacotes ou hospede em outras fontes cópias inalteradas apenas para fins não comerciais. Não se permitem modificação, uso comercial ou distribuição paga. | [Texto legal](../../licenses/by-nc-nd/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-nd/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NR** | [Resumo da licença](../../licenses/by-nr/1.0/deed.pt-br.md) · Modificações privadas e uso comercial são permitidos. Não se permite redistribuição avulsa, em pacote ou por espelho. | [Texto legal](../../licenses/by-nr/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nr/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-NP** | [Resumo da licença](../../licenses/by-nc-np/1.0/deed.pt-br.md) · Permitem-se modificação, compartilhamento avulso e hospedagem alternativa sem fins comerciais. A distribuição em pacotes de mods não é permitida. | [Texto legal](../../licenses/by-nc-np/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-np/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-NH** | [Resumo da licença](../../licenses/by-nc-nh/1.0/deed.pt-br.md) · Permitem-se modificação e entrega direta sem fins comerciais, avulsa ou em pacote. Você não pode criar outra fonte de download. | [Texto legal](../../licenses/by-nc-nh/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-nh/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NF** | [Resumo da licença](../../licenses/by-nf/1.0/deed.pt-br.md) · Permitem-se uso comercial, edição, redistribuição, inclusão em pacotes e hospedagem alternativa. Você não pode exigir pagamento pelos arquivos. | [Texto legal](../../licenses/by-nf/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nf/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NAI** | [Resumo da licença](../../licenses/by-nai/1.0/deed.pt-br.md) · Não se permite uso de IA, inclusive inferência, treinamento e avaliação. Não há exclusão específica da Anthropic para usos sem IA. | [Texto legal](../../licenses/by-nai/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nai/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NAN** | [Resumo da licença](../../licenses/by-nan/1.0/deed.pt-br.md) · O uso de IA é permitido, mas a Anthropic não recebe direitos para uso próprio. Uma exceção restrita cobre a inferência temporária para usuários independentes. | [Texto legal](../../licenses/by-nan/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nan/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-NAI-NAN** | [Resumo da licença](../../licenses/by-nc-nai-nan/1.0/deed.pt-br.md) · Você pode editar, redistribuir, incluir em pacotes e hospedar em outras fontes sem fins comerciais. Excluem-se o uso de IA, o uso pela Anthropic e o uso comercial. | [Texto legal](../../licenses/by-nc-nai-nan/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-nai-nan/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-PO-NAI-NAN** | [Resumo da licença](../../licenses/by-nc-po-nai-nan/1.0/deed.pt-br.md) · Modificações são permitidas. Só distribua e hospede o mod como parte de um pacote não comercial. Não se permitem redistribuição avulsa, uso de IA ou uso pela Anthropic. | [Texto legal](../../licenses/by-nc-po-nai-nan/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-po-nai-nan/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-NR-NAI-NAN** | [Resumo da licença](../../licenses/by-nc-nr-nai-nan/1.0/deed.pt-br.md) · Apenas uso não comercial e modificações privadas. Não se permitem redistribuição, uso de IA ou uso pela Anthropic. | [Texto legal](../../licenses/by-nc-nr-nai-nan/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-nr-nai-nan/1.0/GMPL-NOTICE.pt-br.txt) |
+| **BY-NC-ND-NR-NAI-NAN** | [Resumo da licença](../../licenses/by-nc-nd-nr-nai-nan/1.0/deed.pt-br.md) · Apenas uso básico não comercial. Não se permitem modificação, compartilhamento, inclusão em pacotes, hospedagem alternativa, uso de IA, uso pela Anthropic, uso comercial ou distribuição paga. | [Texto legal](../../licenses/by-nc-nd-nr-nai-nan/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/by-nc-nd-nr-nai-nan/1.0/GMPL-NOTICE.pt-br.txt) |
+| **CUSTOM** | [Resumo da licença](../../licenses/custom/1.0/deed.pt-br.md) · Somente as opções expressamente marcadas com YES no aviso desta versão são concedidas. Uma opção ausente, ambígua ou contraditória não dá permissão. Verifique cada opção necessária para o uso pretendido. | [Texto legal](../../licenses/custom/1.0/legalcode.pt-br.md) | [Aviso de licença do mod](../../licenses/custom/1.0/GMPL-NOTICE.pt-br.txt) |
+
+## Quais usos são permitidos?
+
+Se você atender aos requisitos e tiver uma cópia legítima, poderá instalar o mod, jogar, alterar as configurações disponíveis, ajustar a ordem de carregamento e manter uma cópia de segurança privada. Você pode compartilhar a página de publicação original. Comprar ou baixar o mod não dá direitos adicionais.
+
+| Atividade | Concedida | Não concedida |
+| --- | --- | --- |
+| **R** · Redistribuição avulsa | Compartilhe cópias avulsas diretamente, inclusive em conversa privada. | Não envie o arquivo avulso, nem mesmo a um amigo. |
+| **M** · Modificação | Traduza, adapte a outras plataformas, edite scripts ou substitua texturas. O compartilhamento exige permissão à parte. | Não são permitidas adaptações, nem para uso privado. A instalação normal é permitida. |
+| **P** · Distribuição em pacotes de mods | Inclua o mod em um pacote com outros mods ou materiais de apoio. | O pacote pode conter um link para a publicação, mas não os arquivos do mod. |
+| **H** · Hospedagem alternativa | Use outra fonte de download somente para uma distribuição permitida. | Não ofereça outra fonte de download, nem mesmo com código de acesso. |
+| **AI** · Uso de IA | Inferência, recuperação de informações, treinamento e avaliação estão sujeitos às condições abaixo. | Não envie o mod a uma IA local ou on-line, nem para uma única consulta. |
+| **AN** · Uso próprio da Anthropic | A Anthropic está sujeita às mesmas condições dos demais usuários. | A Anthropic e quem atua em nome dela não recebem licença para uso próprio. |
+| **C** · Uso comercial | É possível usar o mod em um produto comercial ou servidor com fins lucrativos. Consulte a regra específica sobre cobrança. | Não se permite o uso com fins lucrativos, inclusive downloads que gerem receita publicitária. |
+| **F** · Distribuição paga | Você pode cobrar por uma distribuição autorizada aqui. | Não exija pagamento, assinatura ou doação para conceder acesso. |
+
+A entrega avulsa exige R; a entrega apenas em pacote exige P em vez de R. Oferecer ambas as modalidades exige ambos os códigos. Compartilhar uma cópia modificada exige também M. Uma nova fonte de download exige H e o respectivo R ou P. A distribuição paga exige ainda C e F. O processamento comercial por IA exige C e AI; AN não substitui nenhum dos dois.
+
+[Game Mod Public License](../../README.md)

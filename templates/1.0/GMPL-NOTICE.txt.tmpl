@@ -14,18 +14,22 @@ BY · 必须署名 / Attribution required
 上游作品、原作者及原址 / Upstream work, author and URL: [每部作品单列一行；原创且无上游则填“无”]
 修改者及改动 / Modified by and changes: [如无修改则填“无”]
 
-许可人对上述范围内的作品采用 {{.ID}}。本版权限固定，以随附法律文本为准。
+许可人对上述范围内的作品采用 {{.ID}}，以随附法律文本为准。
 The licensor offers the covered material under {{.ID}}.
+{{if .Custom -}}
+只有明确标为 YES 的选项才授予权限。下列选项默认为 NO。
+Only an explicit YES grants an option. All options default to NO.
+{{else -}}
+本版权限固定，不可用改动下表的方式更改。
 The terms are fixed by the accompanying Legal Code.
+{{end -}}
+{{range $key := .Rights}}
+{{if $.Custom}}{{$key}}=NO    {{end}}{{index $.T.rights $key 0}} / {{index $.English.rights $key 0}}{{if not $.Custom}}: {{if index $.Granted $key}}允许 / Granted{{else}}未授权 / Not granted{{end}}{{end}}
+{{- end}}
 
-单独转载 / Standalone redistribution: {{if .R}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-修改 / Modification: {{if .M}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-整合包分发 / Modpack distribution: {{if .P}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-重新托管 / Rehosting: {{if .H}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-AI 使用 / AI use: {{if .AI}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-Anthropic 自用 / Anthropic's own use: {{if .AN}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-商业使用 / Commercial use: {{if .C}}允许 / Granted{{else}}未授权 / Not granted{{end}}
-收费分发 / Paid distribution: {{if .F}}允许 / Granted{{else}}未授权 / Not granted{{end}}
+单独提供须有 R，随整合包提供须有 P。另设下载源须加 H，收费分发须加 C 和 F。
+Standalone distribution requires R; modpacks require P. Add H for rehosting.
+Add both C and F for paid distribution.
 
 请保留署名、来源、本声明及随附的协议全文 legalcode.zh-hans.md。
 Keep the credits, sources, this notice and the full terms in legalcode.zh-hans.md.
