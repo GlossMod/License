@@ -61,18 +61,22 @@ function choice(key: Right, yes: boolean, index: number) {
 function svg(item: License, permissions?: Permissions) {
   const selected = badgeSelection(item, permissions)
   const codes = item.kind === 'template' ? ['BY', 'CUSTOM'] : item.code.split('-')
+  const compact = item.kind === 'fixed' && codes.length > 3
   let edge = 72
-  const icons = codes.map(code => {
+  const icons = compact ? '' : codes.map(code => {
     const width = code === 'CUSTOM' ? 64 : 44
     edge += width
     return symbol(code, edge - width / 2)
   }).join('\n')
+  const compactAlias = item.displayName?.en || `GMPL ${item.code}`
+  const compactInfo = compact ? `<text x="190" y="25" font-size="13" fill="${paper}" textLength="220" lengthAdjust="spacingAndGlyphs">${compactAlias}</text>
+    <text x="190" y="45" font-size="10" fill="#bbb" textLength="220" lengthAdjust="spacingAndGlyphs">GMPL ${item.code} ${item.version}</text>` : ''
   const board = selected ? `<g transform="translate(${edge + 2} 0)">
     <rect y="3" width="184" height="58" rx="3" fill="${paper}"/>
     <path d="M46 6v52M92 6v52M138 6v52M4 32h176" stroke="#c8c8c8"/>
     ${badgeRights.map((r, i) => choice(r, selected.includes(r), i)).join('\n')}
   </g>` : ''
-  const width = edge + (selected ? 190 : 4)
+  const width = edge + (selected ? 190 : compact ? 238 : 4)
   const href = new URL(badgeDeed(item, 'zh', permissions), item.links.json).href
   const detail = selected
     ? badgeRights.map(r => r + '=' + (selected.includes(r) ? 'YES' : 'NO')).join(', ')
@@ -87,7 +91,7 @@ function svg(item: License, permissions?: Permissions) {
     <path fill="${paper}" d="M4 44V7q0-3 3-3H${edge - 3}q3 0 3 3v37Z"/>
     <path stroke="#aaa" stroke-width="1.3" d="M72 9v29"/>
     ${cube}${text(37, 57, 'GMPL ' + item.version, 12)}
-    ${icons}
+    ${icons}${compactInfo}
     ${board}
   </a>
 </svg>
