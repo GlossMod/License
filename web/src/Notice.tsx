@@ -9,10 +9,6 @@ import { BadgeEmbed } from './BadgeEmbed'
 import { PermissionEditor } from './PermissionEditor'
 import './notice.css'
 
-const templates = import.meta.glob<string>('../../licenses/*/*/GMPL-NOTICE.txt', {
-  query: '?raw', import: 'default', eager: true,
-})
-
 const fileTags: Partial<Record<Locale, string>> = { zh: 'zh-hans', en: 'en', jp: 'ja', ko: 'ko', es: 'es', fr: 'fr', de: 'de', pt: 'pt-br', ru: 'ru', it: 'it', id: 'id' }
 const references: Partial<Record<Locale, string>> = {
   zh: '见发布页或随包说明', en: 'See the release page or bundled notes', jp: '公開ページまたは同梱メモを参照', ko: '릴리스 페이지 또는 동봉 안내 참조',
@@ -21,7 +17,7 @@ const references: Partial<Record<Locale, string>> = {
   ru: 'См. страницу публикации или приложенные примечания', it: 'Vedi la pagina di pubblicazione o le note incluse', id: 'Lihat halaman rilis atau catatan yang disertakan',
 }
 const fieldNames: Partial<Record<Locale, Record<string, string>>> = {
-  zh: { name: '作品名称 / Mod name', author: '作者署名 / Author', date: '发布日期 / Release date', url: '作品发布地址 / Original release URL', licensor: '许可人 / Licensor', material: '授权范围 / Covered material', exclusions: '排除内容及许可 / Exclusions and licenses', upstream: '上游作品、原作者及原址 / Upstream works, authors and URLs', changes: '修改者及改动 / Modifier and changes' },
+  zh: { name: '作品名称', author: '作者署名', date: '发布日期', url: '作品发布地址', licensor: '许可人', material: '授权范围', exclusions: '排除内容及许可', upstream: '上游作品、原作者及原址', changes: '修改者及改动' },
   en: { name: 'Mod name', author: 'Author', date: 'Release date', url: 'Original release URL', licensor: 'Licensor', material: 'Covered files and directories', exclusions: 'Exclusions and third-party licenses', upstream: 'Upstream works, authors and original URLs', changes: 'Modifier, changes and release URL' },
   jp: { name: 'Mod名とバージョン', author: '作者', date: '公開日', url: '元の公開URL', licensor: '許諾者', material: '対象ファイルとディレクトリ', exclusions: '対象外のものと第三者のライセンス', upstream: '元となる作品、原作者と元の公開URL', changes: '改変者、変更点と改変版の公開URL' },
   ko: { name: 'Mod 이름과 버전', author: '저자', date: '공개일', url: '원본 공개 URL', licensor: '허가자', material: '대상 파일과 디렉터리', exclusions: '제외 항목 및 제3자 라이선스', upstream: '상위 작품, 원저자 및 원본 URL', changes: '수정자, 변경 내용 및 수정본 URL' },
@@ -37,21 +33,21 @@ const fieldNames: Partial<Record<Locale, Record<string, string>>> = {
 function fallbackTemplate(license: (typeof licenses)[number], lang: Locale) {
   const t = labels[lang]
   const f = fieldNames[lang] ?? fieldNames.en!
-  const lines = [`GMPL ${license.code} ${license.version} | ${license.id}`, `Game Mod Public License · ${noticeLabels[lang].title}`, '',
+  const heading = lang === 'zh' ? '游戏模组公共许可协议 · 作品授权声明' : `Game Mod Public License · ${noticeLabels[lang].title}`
+  const lines = [`GMPL ${license.code} ${license.version} | ${license.id}`, heading, '',
     `${f.name}: [[name]]`, `${f.licensor}: [[licensor]]`, `${f.date}: [[date]]`, `${f.material}: [[material]]`, `${f.exclusions}: [[exclusions]]`,
     `${f.author}: [[author]]`, `${f.url}: [[url]]`, `${f.upstream}: [[upstream]]`, `${f.changes}: [[changes]]`, '',
     `BY · ${lang === 'zh' ? '必须署名' : 'Attribution required'}`, `GMPL ${license.code} ${license.version}`, '']
   if (license.kind === 'template') lines.push(...rights.map(right => `${right}=NO    ${t[right]}`))
   else lines.push(...rights.map(right => `${right} · ${t[right]}: ${license.permissions?.[right] ? t.yes : t.no}`))
-  lines.push('', `${references[lang] ?? references.en} · ${license.links.authoritativeText}`, 'Legal Code: legalcode.zh-hans.md')
+  lines.push('', `${references[lang] ?? references.en} · ${license.links.authoritativeText}`, lang === 'zh' ? '法律文本：legalcode.zh-hans.md' : 'Legal Code: legalcode.zh-hans.md')
   return lines.join('\n') + '\n'
 }
 
 function templateFor(license: (typeof licenses)[number], lang: Locale) {
   const tag = fileTags[lang]
-  const base = `../../licenses/${license.slug}/${license.version}/`
-  if (lang === 'zh' && templates[base + 'GMPL-NOTICE.txt']) return { text: templates[base + 'GMPL-NOTICE.txt'], file: 'GMPL-NOTICE.txt' }
-  return { text: fallbackTemplate(license, lang), file: 'GMPL-NOTICE.' + (tag ?? 'en') + '.txt' }
+  if (lang === 'zh') return { text: fallbackTemplate(license, lang), file: 'license.txt' }
+  return { text: fallbackTemplate(license, lang), file: 'license.txt' }
 }
 
 function watchDate(update: () => void) {
